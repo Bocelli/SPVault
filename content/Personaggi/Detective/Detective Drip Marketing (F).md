@@ -18,4 +18,4 @@ Gli Artigli del Corvo
 ![[Detective F Profile Art.jpg]]
 
 ###### Tags
-#detective #stats #queen #queenassassination
+#detective #stats #queen #queenassassination #raven 

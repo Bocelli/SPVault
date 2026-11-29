@@ -21,4 +21,4 @@ Il Becco del Corvo
 
 ###### Tags
 
-#detective #stats #queen #queenassassination 
+#detective #stats #queen #queenassassination #raven 

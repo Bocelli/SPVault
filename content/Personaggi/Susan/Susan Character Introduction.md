@@ -8,7 +8,7 @@ A courier at the Sparrow Post, forever dashing about to deliver letters for othe
 Una corriera presso lo Sparrow Post, sempre di corsa per consegnare lettere per gli altri, eppure parla raramente di sé. Esprimere ciò che si intende davvero è una sfida per la maggior parte delle persone, e lo è specialmente per Susan. Lunghi periodi di silenzio hanno affievolito la sua capacità di esprimersi. Ora si sta impegnando molto per recuperare, ma si affida ancora al suo automavian per ricevere assistenza. Abbiate pazienza con lei.
 
 ###### Immagini e Link
-
+![[Susan Acquaintance Intel.webp]]
 ###### Tags
 #susan #sparrowpost
 

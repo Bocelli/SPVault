@@ -10,6 +10,8 @@ Un lizardkin che si aggira nell'ombra a [[Shadow's End]] su Middensea, impiegato
 
 ###### Immagini e Link
 
+![[Skink Acquaintance Intel.webp]]
+
 ###### Tags
 #skink #lizardkin #shadowsend #middensea #cragedgers 
 
