@@ -36,7 +36,9 @@ jobs:
             echo "main già allineato a upstream"
             exit 0
           fi
-          git merge --ff-only upstream/main
+          # non --ff-only: questo workflow è un commit che upstream non ha,
+          # quindi al primo avanzamento di upstream il fast-forward è impossibile
+          git merge --no-edit -m "chore(vault): allinea il fork a catalystzzz/SPVault" upstream/main
           git push origin main
           echo "merged=true" >> "$GITHUB_OUTPUT"
 
