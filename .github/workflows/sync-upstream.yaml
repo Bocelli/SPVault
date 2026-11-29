@@ -1,6 +1,7 @@
 name: Sync upstream vault
 
 # Il fork è la sorgente del sito: tiene il main allineato a catalystzzz/SPVault.
+# Non pubblica nulla: il sito Quartz vive a monte, il db del sito legga solo i file.
 on:
   schedule:
     - cron: "0 6,18 * * *"
@@ -8,7 +9,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: sync-upstream
@@ -17,8 +17,6 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    outputs:
-      merged: ${{ steps.merge.outputs.merged }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,12 +24,10 @@ jobs:
           fetch-depth: 0
 
       - name: Merge catalystzzz/SPVault main
-        id: merge
         run: |
           set -euo pipefail
           git remote add upstream https://github.com/catalystzzz/SPVault.git
           git fetch upstream main
-          echo "merged=false" >> "$GITHUB_OUTPUT"
           if git merge-base --is-ancestor upstream/main HEAD; then
             echo "main già allineato a upstream"
             exit 0
@@ -40,12 +36,3 @@ jobs:
           # quindi al primo avanzamento di upstream il fast-forward è impossibile
           git merge --no-edit -m "chore(vault): allinea il fork a catalystzzz/SPVault" upstream/main
           git push origin main
-          echo "merged=true" >> "$GITHUB_OUTPUT"
-
-      # un push fatto con GITHUB_TOKEN non fa partire altri workflow:
-      # il deploy delle Pages va richiesto esplicitamente
-      - name: Redeploy Pages
-        if: steps.merge.outputs.merged == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run deploy.yaml --ref main
