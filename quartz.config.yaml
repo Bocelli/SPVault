@@ -33,15 +33,15 @@ configuration:
         highlight: "rgba(153, 27, 27, 0.08)"
         textHighlight: "rgba(153, 27, 27, 0.15)"
       darkMode:
-        light: "#12141A"
-        lightgray: "#1B1E26"
-        gray: "#2D323E"
-        darkgray: "#A1A9B8"
-        dark: "#ECEFF4"
-        secondary: "#C9B29B"
-        tertiary: "#8E9BAE"
-        highlight: "rgba(201, 178, 155, 0.12)"
-        textHighlight: "rgba(201, 178, 155, 0.2)"
+        light: "#0B0D12"
+        lightgray: "#12141A"
+        gray: "#272D38"
+        darkgray: "#A8B3C4"
+        dark: "#F5F7FA"
+        secondary: "#D1DBE8"
+        tertiary: "#F5F7FF"
+        highlight: "rgba(209, 219, 232, 0.10)"
+        textHighlight: "rgba(209, 219, 232, 0.22)"
   links:
     markdownLinkResolution: shortest
   contentIndex:
