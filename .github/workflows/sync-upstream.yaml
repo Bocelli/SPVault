@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "0 6,18 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Merge anche se upstream è già allineato (prova il percorso di merge)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,6 +29,8 @@ jobs:
           fetch-depth: 0
 
       - name: Merge catalystzzz/SPVault main
+        env:
+          FORCE: ${{ inputs.force || 'false' }}
         run: |
           set -euo pipefail
           # senza identità il merge --no-edit muore con "empty ident name"
@@ -31,11 +38,35 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git remote add upstream https://github.com/catalystzzz/SPVault.git
           git fetch upstream main
+
           if git merge-base --is-ancestor upstream/main HEAD; then
-            echo "main già allineato a upstream"
-            exit 0
+            if [ "$FORCE" != "true" ]; then
+              echo "main già allineato a upstream"
+              exit 0
+            fi
+            # force: non c'è niente da unire, e git merge su un branch già
+            # contenuto non crea commit ("Already up to date", --allow-empty
+            # non esiste per merge). Il merge commit lo costruiamo a mano, così
+            # identità, creazione del commit e push vengono esercitati davvero.
+            echo "force: creo un merge vuoto"
+            tree=$(git rev-parse "HEAD^{tree}")
+            empty=$(git commit-tree "$tree" -p HEAD -p upstream/main -m "chore(vault): merge di prova (force)")
+            git reset --hard "$empty"
+          else
+            # non --ff-only: questo workflow è un commit che upstream non ha,
+            # quindi al primo avanzamento di upstream il fast-forward è impossibile
+            git merge --no-edit -m "chore(vault): allinea il fork a catalystzzz/SPVault" upstream/main
           fi
-          # non --ff-only: questo workflow è un commit che upstream non ha,
-          # quindi al primo avanzamento di upstream il fast-forward è impossibile
-          git merge --no-edit -m "chore(vault): allinea il fork a catalystzzz/SPVault" upstream/main
+
+          # un run force è verde solo se il commit di merge esiste davvero:
+          # altrimenti resterebbe verde senza provare niente
+          if [ "$FORCE" = "true" ]; then
+            words=$(git rev-list --parents -n1 HEAD | wc -w)
+            if [ "$words" -ne 3 ]; then
+              echo "::error::force non ha prodotto un commit di merge (rev-list --parents: $words parole)"
+              exit 1
+            fi
+            echo "merge commit verificato: $(git rev-parse --short HEAD)"
+          fi
+
           git push origin main
