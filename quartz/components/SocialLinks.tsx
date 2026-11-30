@@ -86,6 +86,27 @@ export default function SocialLinks(props: QuartzComponentProps) {
         dangerouslySetInnerHTML={{
           __html: `
 (function() {
+  function syncActiveTopFolders(explorerUl, currentPath) {
+    const items = explorerUl.querySelectorAll(":scope > li:not(.nav-home-item) > .folder-container");
+    for (const container of items) {
+      const link = container.querySelector("a.folder-button");
+      if (!link) continue;
+      let folderPath = "";
+      try {
+        folderPath = new URL(link.href, window.location.origin).pathname
+          .replace(/\\/index\\.html$/i, "")
+          .replace(/\\/+$/, "");
+      } catch {
+        continue;
+      }
+      if (!folderPath) continue;
+      const isSectionActive =
+        currentPath === folderPath || currentPath.startsWith(folderPath + "/");
+      container.classList.toggle("is-active", isSectionActive);
+      link.classList.toggle("active", isSectionActive);
+    }
+  }
+
   function ensureHomeNav() {
     const explorerUl = document.querySelector(".explorer ul.explorer-ul");
     if (!explorerUl) return;
@@ -106,6 +127,7 @@ export default function SocialLinks(props: QuartzComponentProps) {
           link.classList.remove("active");
         }
       }
+      syncActiveTopFolders(explorerUl, p);
       return;
     }
 
@@ -120,6 +142,7 @@ export default function SocialLinks(props: QuartzComponentProps) {
     \`;
 
     explorerUl.insertBefore(homeLi, explorerUl.firstChild);
+    syncActiveTopFolders(explorerUl, p);
   }
 
   document.addEventListener("nav", ensureHomeNav);
