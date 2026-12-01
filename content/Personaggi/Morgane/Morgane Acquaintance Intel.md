@@ -8,6 +8,7 @@ A mysterious woman who refers to herself as a gravekeeper. I first encountered h
 
 Una donna misteriosa che si definisce una guardiana di tombe. L'ho incontrata per la prima volta tre anni fa nel Cognito Sea. Tanto rimane sconosciuto: la sua vera identità, come si guadagni davvero da vivere, persino dove abiti. Tuttavia, posso almeno essere certo che non nutra cattive intenzioni. Sembra che si stia sforzando di tenere nascosto qualcosa, ma... cosa potrebbe essere?
 ###### Immagini e Link
+![[Morgane Acquaintance Intel.webp]]
 
 ###### Tags
 #morgane #cognitosea 
