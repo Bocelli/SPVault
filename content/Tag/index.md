@@ -66,16 +66,16 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
   <a href="#middensea" class="sp-tag-cloud-pill" data-no-popover="true">#middensea<span class="sp-tag-count">3</span></a>
   <a href="#midsummernightsballroom" class="sp-tag-cloud-pill" data-no-popover="true">#midsummernightsballroom<span class="sp-tag-count">2</span></a>
   <a href="#miss" class="sp-tag-cloud-pill" data-no-popover="true">#miss<span class="sp-tag-count">7</span></a>
-  <a href="#morgane" class="sp-tag-cloud-pill" data-no-popover="true">#morgane<span class="sp-tag-count">3</span></a>
+  <a href="#morgane" class="sp-tag-cloud-pill" data-no-popover="true">#morgane<span class="sp-tag-count">4</span></a>
   <a href="#morguestreet" class="sp-tag-cloud-pill" data-no-popover="true">#morguestreet<span class="sp-tag-count">1</span></a>
   <a href="#orderofthetide" class="sp-tag-cloud-pill" data-no-popover="true">#orderofthetide<span class="sp-tag-count">1</span></a>
-  <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">3</span></a>
+  <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">4</span></a>
   <a href="#peterpan" class="sp-tag-cloud-pill" data-no-popover="true">#peterpan<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
   <a href="#quartznet" class="sp-tag-cloud-pill" data-no-popover="true">#quartznet<span class="sp-tag-count">1</span></a>
   <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">10</span></a>
   <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">3</span></a>
-  <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">3</span></a>
+  <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">4</span></a>
   <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">2</span></a>
   <a href="#receptionist" class="sp-tag-cloud-pill" data-no-popover="true">#receptionist<span class="sp-tag-count">1</span></a>
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">7</span></a>
@@ -104,9 +104,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
   <a href="#thecornerclinic" class="sp-tag-cloud-pill" data-no-popover="true">#thecornerclinic<span class="sp-tag-count">3</span></a>
   <a href="#thehappyprince" class="sp-tag-cloud-pill" data-no-popover="true">#thehappyprince<span class="sp-tag-count">1</span></a>
   <a href="#thelittlemermaid" class="sp-tag-cloud-pill" data-no-popover="true">#thelittlemermaid<span class="sp-tag-count">1</span></a>
-  <a href="#tinsley" class="sp-tag-cloud-pill" data-no-popover="true">#tinsley<span class="sp-tag-count">1</span></a>
+  <a href="#tinsley" class="sp-tag-cloud-pill" data-no-popover="true">#tinsley<span class="sp-tag-count">3</span></a>
   <a href="#toroidspine" class="sp-tag-cloud-pill" data-no-popover="true">#toroidspine<span class="sp-tag-count">1</span></a>
-  <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">6</span></a>
+  <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">7</span></a>
   <a href="#unrulytrio" class="sp-tag-cloud-pill" data-no-popover="true">#unrulytrio<span class="sp-tag-count">1</span></a>
   </div>
 </details>
@@ -160,7 +160,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #cognitosea
-- [[Personaggi/Morgane/Morgane Character Introduction|Morgane Character Introduction]]
+- [[Personaggi/Morgane/Morgane Acquaintance Intel|Morgane Acquaintance Intel]]
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
 
 ### #cordelia
@@ -351,8 +351,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 
 ### #morgane
 - [[Mappe/Distretti ed Aree Menzionate/Silvernia/Pinchgate Cemetery|Pinchgate Cemetery]]
-- [[Personaggi/Morgane/Morgane Character Introduction|Morgane Character Introduction]]
+- [[Personaggi/Morgane/Morgane Acquaintance Intel|Morgane Acquaintance Intel]]
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
+- [[Personaggi/Morgane/Morgane Hidden Pages|Morgane Hidden Pages]]
 
 ### #morguestreet
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
@@ -363,6 +364,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 ### #ozschoolofmetallurgy
 - [[Personaggi/Cordelia/Cordelia Acquaintance Intel|Cordelia Acquaintance Intel]]
 - [[Personaggi/Cordelia/Cordelia Drip Marketing|Cordelia Drip Marketing]]
+- [[Personaggi/Tinsley/Tinsley Acquaintance Intel|Tinsley Acquaintance Intel]]
 - [[Personaggi/Tinsley/Tinsley Drip Marketing|Tinsley Drip Marketing]]
 
 ### #peterpan
@@ -395,6 +397,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 ### #raven
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
+- [[Personaggi/Morgane/Morgane Hidden Pages|Morgane Hidden Pages]]
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #reactor
@@ -531,7 +534,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #tinsley
+- [[Personaggi/Tinsley/Tinsley Acquaintance Intel|Tinsley Acquaintance Intel]]
 - [[Personaggi/Tinsley/Tinsley Drip Marketing|Tinsley Drip Marketing]]
+- [[Personaggi/Tinsley/Tinsley Hidden Pages|Tinsley Hidden Pages]]
 
 ### #toroidspine
 - [[Mappe/Distretti ed Aree Menzionate/Silvernia/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
@@ -543,6 +548,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (101 tag tota
 - [[Personaggi/Captain Kaboom/Captain Kaboom Character Introduction|Captain Kaboom Character Introduction]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Drip Marketing|Captain Kaboom Drip Marketing]]
 - [[Personaggi/Susan/Susan Drip Marketing|Susan Drip Marketing]]
+- [[Personaggi/Tinsley/Tinsley Acquaintance Intel|Tinsley Acquaintance Intel]]
 
 ### #unrulytrio
 - [[Personaggi/Cordelia/Cordelia Acquaintance Intel|Cordelia Acquaintance Intel]]
