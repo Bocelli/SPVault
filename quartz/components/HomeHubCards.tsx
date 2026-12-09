@@ -47,6 +47,11 @@ const CURATED_SECTIONS: Record<string, SectionMeta> = {
     title: "Concetti Chiave",
     description: "Concetti chiave, termini fondamentali ed elementi del mondo di gioco.",
   },
+  motives: {
+    order: 68,
+    title: "Motives",
+    description: "Descrizioni e trama relative ai Motives dei personaggi.",
+  },
   _multimedia: {
     order: 80,
     title: "Multimedia",

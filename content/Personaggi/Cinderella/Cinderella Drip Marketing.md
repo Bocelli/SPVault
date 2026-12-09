@@ -19,6 +19,7 @@ In passato si era alleata con il Detective, unita a lui da obiettivi comuni, ma 
 ![[Cinderella Drip Marketing.jpg]]
 
 ![[Cinderella Profile Art.jpg]]
+![[Cinderella Acquaintance Intel.webp]]
 
 ###### Tags
 

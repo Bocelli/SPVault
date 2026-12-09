@@ -33,9 +33,18 @@ Elenco dei personaggi di **Silver Palace**: seleziona un personaggio per acceder
   </div>
 </a>
 
+<a href="/personaggi/bunsen/" class="sp-roster-card">
+  <div class="sp-roster-img-box">
+    <img src="/static/roster-thumbs/bunsen-profile-art.webp" alt="Bunsen Profile Art" width="520" height="520" decoding="async" loading="eager" fetchpriority="high" />
+  </div>
+  <div class="sp-roster-body">
+    <div class="sp-roster-name">Bunsen</div>
+  </div>
+</a>
+
 <a href="/personaggi/captain-kaboom/" class="sp-roster-card">
   <div class="sp-roster-img-box">
-    <img src="/static/roster-thumbs/captain-kaboom-profile-art.webp" alt="Captain Kaboom Profile Art" width="520" height="520" decoding="async" loading="eager" fetchpriority="high" />
+    <img src="/static/roster-thumbs/captain-kaboom-profile-art.webp" alt="Captain Kaboom Profile Art" width="520" height="520" decoding="async" loading="lazy" />
   </div>
   <div class="sp-roster-body">
     <div class="sp-roster-name">Captain Kaboom</div>

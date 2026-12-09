@@ -98,11 +98,11 @@ def extract_tags(content):
     return deduped
 
 def fallback_slugify(seg):
-    # Riproduce esattamente lo slugifier di Quartz: preserva gli apostrofi '
-    s = seg.lower()
-    s = re.sub(r'[^a-z0-9\']+', '-', s)
-    s = s.strip('-')
-    return s
+    # Riproduce lo slugifier ufficiale di Quartz (preserva '.', ''', '(', ')', '-', '&'->'-and-', spazi->'-')
+    s = re.sub(r'\s', '-', seg)
+    s = s.replace('&', '-and-').replace('%', '-percent')
+    s = re.sub(r'[?#<>:"|*]', '', s)
+    return s.lower().strip('/')
 
 for root, dirs, files in os.walk(content_dir):
     rel_dir = os.path.relpath(root, content_dir).replace("\\", "/")

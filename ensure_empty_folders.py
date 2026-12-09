@@ -28,12 +28,13 @@ def process_directory(dir_path, rel_display):
         if f.endswith(".md") and f.lower() != "index.md"
     ]
 
-    index_path = os.path.join(dir_path, "index.md")
+    existing_index_name = next((f for f in entries if f.lower() == "index.md"), None)
+    index_path = os.path.join(dir_path, existing_index_name or "index.md")
     folder_name = os.path.basename(dir_path)
 
     # Caso 1: Cartella foglia completamente vuota (né note né sottocartelle)
     if len(md_notes) == 0 and len(subdirs) == 0:
-        if not os.path.exists(index_path):
+        if not existing_index_name:
             content = f"""---
 title: {folder_name}
 ---
@@ -45,7 +46,7 @@ title: {folder_name}
             print(f"[EmptyFolder] Creato placeholder per cartella vuota: {rel_display}")
     # Caso 2: Ora contiene note o sottocartelle -> rimuovi eventuale placeholder automatico
     else:
-        if os.path.exists(index_path):
+        if existing_index_name and os.path.exists(index_path):
             try:
                 with open(index_path, "r", encoding="utf-8") as f:
                     text = f.read()

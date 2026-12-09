@@ -19,6 +19,7 @@ Eppure, un pallido chiarore lunare e nebbie venefiche la avvolgono, lasciando ci
 
 ###### Immagini
 
+![[Red Rose Drip Marketing.webp]]
 ![[Red Rose Profile Art.jpg]]
 
 
