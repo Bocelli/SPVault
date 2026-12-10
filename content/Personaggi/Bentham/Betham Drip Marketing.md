@@ -21,4 +21,4 @@ Anche se tecnicamente è la segretaria dell'UMI Board Office, è del tutto possi
 ![[Bentham Profile Art.jpg]]
 
 ###### Tags
-#bentham #secretary #quartznet
+#bentham #secretary #quartznet #umi
