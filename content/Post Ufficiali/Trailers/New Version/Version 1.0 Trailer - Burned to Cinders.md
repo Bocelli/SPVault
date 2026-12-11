@@ -6,7 +6,7 @@ La città è una fornace, i suoi fuochi alimentati dal desiderio. L'argento scor
 
 ![](https://www.youtube.com/watch?v=Io-wGafft84)
 ###### Tags
-#silver #detective 
+#silver #detective #trailer
 
 *Data di creazione:*
 2026-12-06 22:35

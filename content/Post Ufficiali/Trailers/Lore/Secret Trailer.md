@@ -18,4 +18,4 @@ La traduzione del codice è: the golden age of detectives is about to begin stay
 
 
 ###### Tags
-#edgarallanpoe #thegoldbug #detective #fables 
+#edgarallanpoe #thegoldbug #detective #fables #trailer

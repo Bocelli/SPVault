@@ -11,7 +11,7 @@ Un autore invisibile ha tracciato il primo segno del destino. Quando l’atto fi
 
 ![](https://www.youtube.com/watch?v=ofTnT5Bk1_Y)
 ###### Tags
-#redrose #detective #eternalsummer
+#redrose #detective #eternalsummer #trailer
 
 *Data di creazione:*
 2026-11-17 10:58

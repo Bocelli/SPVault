@@ -9,7 +9,7 @@ Nel terzo anno del regno della regina Feliana, il detective fa ritorno. Silverni
 ![](https://www.youtube.com/watch?v=ELC4r7fbKEQ)
 
 ###### Tags
-#feliana #queen #detective #fables #fate #author
+#feliana #queen #detective #fables #fate #author #trailer
 
 *Data di creazione:*
 2026-11-17 10:52

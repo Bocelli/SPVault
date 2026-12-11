@@ -12,7 +12,7 @@ E, naturalmente, l'amico di oggi potrebbe diventare il nemico di domani.
 ![](https://www.youtube.com/watch?v=5kn2PqGuhY4)
 
 ###### Tags
-#silverium #detective #redrose #bentham #reactor #stats 
+#silverium #detective #redrose #bentham #reactor #stats #trailer
 
 *Data di creazione:*
 2026-11-17 10:57

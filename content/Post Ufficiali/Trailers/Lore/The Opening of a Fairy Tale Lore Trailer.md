@@ -121,7 +121,7 @@ Where the ravens roost... Lost, forevermore.
 è interessante come il riuniti ancora una volta, come sempre, da sempre, faccia pensare che in realtà Silver Palace sia un loop ricorrente, dove i protagonisti (i corvi) siano persi al suo interno ma stanno cercando di uscire fuori da questa serie di tragedie che si ripetono, cercando di cambiare la storia.
 
 ###### Tags
-#cinderella #raven #detective #sleepingbeauty #peterpan #thehappyprince #snowwhite #beautyandthebeast #littleredridinghood #thelittlemermaid #loop
+#cinderella #raven #detective #sleepingbeauty #peterpan #thehappyprince #snowwhite #beautyandthebeast #littleredridinghood #thelittlemermaid #loop #trailer
 
 *Data di creazione:*
 2026-11-29 14:48
