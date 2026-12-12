@@ -2,10 +2,10 @@
 title: Indice per Tag
 ---
 
-Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag totali):
+Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag totali):
 
 <details class="sp-tag-cloud-box">
-  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">119 tag</span></summary>
+  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">120 tag</span></summary>
   <div class="sp-tag-cloud">
   <a href="#airshipincident" class="sp-tag-cloud-pill" data-no-popover="true">#airshipincident<span class="sp-tag-count">1</span></a>
   <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">4</span></a>
@@ -13,7 +13,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
   <a href="#arena" class="sp-tag-cloud-pill" data-no-popover="true">#arena<span class="sp-tag-count">1</span></a>
   <a href="#argos" class="sp-tag-cloud-pill" data-no-popover="true">#argos<span class="sp-tag-count">4</span></a>
   <a href="#arte" class="sp-tag-cloud-pill" data-no-popover="true">#arte<span class="sp-tag-count">1</span></a>
-  <a href="#ashley" class="sp-tag-cloud-pill" data-no-popover="true">#ashley<span class="sp-tag-count">1</span></a>
+  <a href="#ashley" class="sp-tag-cloud-pill" data-no-popover="true">#ashley<span class="sp-tag-count">2</span></a>
   <a href="#author" class="sp-tag-cloud-pill" data-no-popover="true">#author<span class="sp-tag-count">1</span></a>
   <a href="#beautyandthebeast" class="sp-tag-cloud-pill" data-no-popover="true">#beautyandthebeast<span class="sp-tag-count">1</span></a>
   <a href="#bee" class="sp-tag-cloud-pill" data-no-popover="true">#bee<span class="sp-tag-count">1</span></a>
@@ -21,7 +21,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
   <a href="#bunsen" class="sp-tag-cloud-pill" data-no-popover="true">#bunsen<span class="sp-tag-count">3</span></a>
   <a href="#captainkaboom" class="sp-tag-cloud-pill" data-no-popover="true">#captainkaboom<span class="sp-tag-count">3</span></a>
   <a href="#chiefinspector" class="sp-tag-cloud-pill" data-no-popover="true">#chiefinspector<span class="sp-tag-count">1</span></a>
-  <a href="#cinderella" class="sp-tag-cloud-pill" data-no-popover="true">#cinderella<span class="sp-tag-count">3</span></a>
+  <a href="#cinderella" class="sp-tag-cloud-pill" data-no-popover="true">#cinderella<span class="sp-tag-count">6</span></a>
   <a href="#cognitosea" class="sp-tag-cloud-pill" data-no-popover="true">#cognitosea<span class="sp-tag-count">2</span></a>
   <a href="#collectivenightmares" class="sp-tag-cloud-pill" data-no-popover="true">#collectivenightmares<span class="sp-tag-count">1</span></a>
   <a href="#cordelia" class="sp-tag-cloud-pill" data-no-popover="true">#cordelia<span class="sp-tag-count">3</span></a>
@@ -30,18 +30,19 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
   <a href="#crown" class="sp-tag-cloud-pill" data-no-popover="true">#crown<span class="sp-tag-count">1</span></a>
   <a href="#cynthia" class="sp-tag-cloud-pill" data-no-popover="true">#cynthia<span class="sp-tag-count">7</span></a>
   <a href="#delinquent" class="sp-tag-cloud-pill" data-no-popover="true">#delinquent<span class="sp-tag-count">1</span></a>
-  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">15</span></a>
+  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">16</span></a>
   <a href="#doctor" class="sp-tag-cloud-pill" data-no-popover="true">#doctor<span class="sp-tag-count">1</span></a>
   <a href="#doppelganger" class="sp-tag-cloud-pill" data-no-popover="true">#doppelganger<span class="sp-tag-count">1</span></a>
   <a href="#edgarallanpoe" class="sp-tag-cloud-pill" data-no-popover="true">#edgarallanpoe<span class="sp-tag-count">1</span></a>
   <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">1</span></a>
   <a href="#eternalsummer" class="sp-tag-cloud-pill" data-no-popover="true">#eternalsummer<span class="sp-tag-count">1</span></a>
   <a href="#fableborn" class="sp-tag-cloud-pill" data-no-popover="true">#fableborn<span class="sp-tag-count">1</span></a>
-  <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">2</span></a>
+  <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">3</span></a>
   <a href="#fate" class="sp-tag-cloud-pill" data-no-popover="true">#fate<span class="sp-tag-count">1</span></a>
   <a href="#feliana" class="sp-tag-cloud-pill" data-no-popover="true">#feliana<span class="sp-tag-count">1</span></a>
   <a href="#feys" class="sp-tag-cloud-pill" data-no-popover="true">#feys<span class="sp-tag-count">3</span></a>
   <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">5</span></a>
+  <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
   <a href="#goldbud" class="sp-tag-cloud-pill" data-no-popover="true">#goldbud<span class="sp-tag-count">1</span></a>
   <a href="#gourmetmarket" class="sp-tag-cloud-pill" data-no-popover="true">#gourmetmarket<span class="sp-tag-count">1</span></a>
   <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">6</span></a>
@@ -120,7 +121,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
   <a href="#thelittlemermaid" class="sp-tag-cloud-pill" data-no-popover="true">#thelittlemermaid<span class="sp-tag-count">1</span></a>
   <a href="#tinsley" class="sp-tag-cloud-pill" data-no-popover="true">#tinsley<span class="sp-tag-count">3</span></a>
   <a href="#toroidspine" class="sp-tag-cloud-pill" data-no-popover="true">#toroidspine<span class="sp-tag-count">1</span></a>
-  <a href="#trailer" class="sp-tag-cloud-pill" data-no-popover="true">#trailer<span class="sp-tag-count">11</span></a>
+  <a href="#trailer" class="sp-tag-cloud-pill" data-no-popover="true">#trailer<span class="sp-tag-count">13</span></a>
   <a href="#twilightmorningstar" class="sp-tag-cloud-pill" data-no-popover="true">#twilightmorningstar<span class="sp-tag-count">1</span></a>
   <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">9</span></a>
   <a href="#unrulytrio" class="sp-tag-cloud-pill" data-no-popover="true">#unrulytrio<span class="sp-tag-count">1</span></a>
@@ -155,7 +156,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/index|index]]
 
 ### #ashley
-- [[Personaggi/Cinderella/Ashley Night of Enchantment|Ashley Night of Enchantment]]
+- [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
+- [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 
 ### #author
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
@@ -186,7 +188,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 
 ### #cinderella
 - [[Motives/The Burning Stone Mystery|The Burning Stone Mystery]]
+- [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
+- [[Personaggi/Cinderella/Cinderella DEMO|Cinderella DEMO]]
 - [[Personaggi/Cinderella/Cinderella Drip Marketing|Cinderella Drip Marketing]]
+- [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #cognitosea
@@ -228,6 +233,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 - [[Concetti Chiave/Mind Palace|Mind Palace]]
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
 - [[Motives/The Doppelganger Mystery|The Doppelganger Mystery]]
+- [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
 - [[Personaggi/Detective/Detective General Drip Marketing|Detective General Drip Marketing]]
@@ -259,6 +265,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 - [[Personaggi/Cinderella/Cinderella Drip Marketing|Cinderella Drip Marketing]]
 
 ### #fables
+- [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Post Ufficiali/Trailers/Lore/Secret Trailer|Secret Trailer]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
@@ -279,6 +286,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 - [[NPC & Menzionati/Erwing|Erwing]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 - [[Personaggi/Firtho/Firtho Drip Marketing|Firtho Drip Marketing]]
+
+### #gameguides
+- [[Post Ufficiali/Game Guides/Detective Field Manual|Detective Field Manual]]
+- [[Post Ufficiali/Game Guides/Detective Field Manual 2|Detective Field Manual 2]]
 
 ### #goldbud
 - [[Personaggi/Cynthia II/Cynthia Drip Marketing|Cynthia Drip Marketing]]
@@ -622,6 +633,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (119 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
 
 ### #trailer
+- [[Personaggi/Cinderella/Cinderella DEMO|Cinderella DEMO]]
+- [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Personaggi/Cynthia II/Cynthia II Character Trailer - To the Moonlit Court/Cynthia Trailer Link|Cynthia Trailer Link]]
 - [[Personaggi/Gratia/Gratia Character Trailer - The Foolish and the Brave/Gratia Trailer Descrizione e Link|Gratia Trailer Descrizione e Link]]
 - [[Post Ufficiali/Trailers/Lore/Secret Trailer|Secret Trailer]]

@@ -104,8 +104,8 @@ export default function ImageLightbox(props: QuartzComponentProps) {
       if (isImgFile || isMultimediaFile) {
         e.preventDefault();
         e.stopPropagation();
-        const alt = anchor.textContent ? anchor.textContent.trim() : "";
-        openLb(anchor.href || href, alt);
+        const caption = anchor.getAttribute("data-caption") || (anchor.textContent ? anchor.textContent.trim() : "");
+        openLb(anchor.href || href, caption);
         return;
       }
     }

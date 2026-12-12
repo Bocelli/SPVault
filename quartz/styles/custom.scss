@@ -132,6 +132,153 @@ a.internal[href*="tags/"]:hover,
 }
 
 /* ========================================================
+   ANTEPRIMA CALENDARIO PATCH ATTUALE (HOMEPAGE)
+   ======================================================== */
+.sp-patch-calendar {
+  margin: 1.35rem 0 1.45rem 0;
+  padding: 1rem 1.1rem 1.1rem 1.1rem;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+}
+
+.sp-patch-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.sp-patch-heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.sp-patch-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--secondary);
+}
+
+.sp-patch-title {
+  margin: 0 !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  color: var(--dark) !important;
+  line-height: 1.25 !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.sp-patch-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sp-patch-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--dark) !important;
+  background: var(--light);
+  border: 1px solid var(--gray);
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.sp-patch-link.is-muted {
+  color: var(--darkgray) !important;
+}
+
+.sp-patch-link:hover {
+  border-color: var(--secondary);
+  color: var(--secondary) !important;
+}
+
+.sp-patch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .sp-patch-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sp-patch-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--light);
+  border: 1px solid var(--gray);
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: var(--dark) !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.sp-patch-card:hover {
+  border-color: var(--secondary);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.sp-patch-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: var(--light);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-patch-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.sp-patch-card-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  border-top: 1px solid var(--gray);
+  background: var(--lightgray);
+  font-size: 0.78rem;
+}
+
+.sp-patch-card-label {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.sp-patch-zoom-hint {
+  color: var(--darkgray);
+  font-size: 0.74rem;
+}
+
+.sp-patch-card:hover .sp-patch-zoom-hint {
+  color: var(--secondary);
+}
+
+/* ========================================================
    GRIGLIA SEZIONI HUB (HOMEPAGE)
    ======================================================== */
 .sp-hub-grid {
@@ -849,7 +996,7 @@ body[data-slug="personaggi"] .section-ul {
 }
 
 /* ========================================================
-   ICONE SOCIAL (DISCORD, YOUTUBE, TWITCH) SOTTO IL TITOLO
+   ICONE SOCIAL (INSTAGRAM, YOUTUBE, TWITCH) SOTTO IL TITOLO
    ======================================================== */
 /* ========================================================
    STRUTTURA SIDEBAR SINISTRA DESKTOP (>= 801px)
@@ -870,7 +1017,7 @@ body[data-slug="personaggi"] .section-ul {
     display: none !important;
   }
 
-  /* 4 Icone perfettamente allineate: Discord, YouTube, Twitch, DarkMode */
+  /* 4 Icone perfettamente allineate: Instagram, YouTube, Twitch, DarkMode */
   .sp-social-links {
     order: 2 !important;
     display: flex !important;
@@ -1209,10 +1356,10 @@ body[data-slug="personaggi"] .section-ul {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
 }
 
-.sp-social-btn.discord:hover {
-  color: #5865F2 !important;
-  border-color: #5865F2 !important;
-  background: rgba(88, 101, 242, 0.15) !important;
+.sp-social-btn.instagram:hover {
+  color: #E4405F !important;
+  border-color: #E4405F !important;
+  background: rgba(228, 64, 95, 0.15) !important;
 }
 
 .sp-social-btn.youtube:hover {

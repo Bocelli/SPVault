@@ -7,6 +7,7 @@ import BacklinksPanel from "../BacklinksPanel"
 import DatabaseEnhancements from "../DatabaseEnhancements"
 import ComparePanel from "../ComparePanel"
 import HomeHubCards from "../HomeHubCards"
+import HomePatchCalendar from "../HomePatchCalendar"
 
 const Header = HeaderConstructor()
 
@@ -52,6 +53,7 @@ export const DefaultFrame: PageFrame = {
           </div>
           <CharacterBanner {...componentData} />
           <Content {...componentData} />
+          <HomePatchCalendar {...componentData} />
           <HomeHubCards {...componentData} />
           <hr />
           <div class="page-footer">
