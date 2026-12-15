@@ -10,7 +10,7 @@ tag_dict = {}
 # Regex per trovare i tag in stile Obsidian (es. #lore, #gacha/zz_zero)
 tag_regex = re.compile(r'(?<!\S)#([a-zA-Z0-9_\-/]+)')
 
-EXCLUDED_DIRS = {".obsidian", "template", "_multimedia", "note recenti", "tag"}
+EXCLUDED_DIRS = {".obsidian", "template", "_multimedia", "note recenti", "tag", "excalidraw"}
 
 for root, dirs, files in os.walk(content_dir):
     rel_dir = os.path.relpath(root, content_dir).replace("\\", "/")
@@ -19,7 +19,7 @@ for root, dirs, files in os.walk(content_dir):
         continue
 
     for file in files:
-        if file.endswith(".md"):
+        if file.endswith(".md") and not file.lower().endswith(".excalidraw.md"):
             file_path = os.path.join(root, file)
             
             # Ignora il file di indice stesso per evitare loop
@@ -32,7 +32,9 @@ for root, dirs, files in os.walk(content_dir):
             try:
                 with open(file_path, "r", encoding="utf-8") as f:
                     content = f.read()
-                    
+                    if re.search(r"^excalidraw-plugin\s*:", content, re.MULTILINE):
+                        continue
+
                     found_tags = tag_regex.findall(content)
                     
                     for tag in set(found_tags):

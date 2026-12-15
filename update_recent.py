@@ -11,7 +11,7 @@ content_index_path = os.path.join(script_dir, "public", "static", "contentIndex.
 max_files = 15
 
 file_list = []
-EXCLUDED_ROOT_DIRS = {".obsidian", "template", "_multimedia", "note recenti", "tag"}
+EXCLUDED_ROOT_DIRS = {".obsidian", "template", "_multimedia", "note recenti", "tag", "excalidraw"}
 
 # Regex per estrarre i tag stile Obsidian
 tag_regex = re.compile(r'(?<!\S)#([a-zA-Z0-9_\-/]+)')
@@ -81,18 +81,19 @@ def extract_tags(content):
                     t = re.sub(r'^\s*-\s*', '', line).strip().strip('"\'')
                     if t:
                         tags.append(t)
-    # Inline tags (#tag)
-    for tag in tag_regex.findall(content):
-        t_clean = tag.strip().lower()
-        if not t_clean.isdigit() and len(t_clean) > 1 and t_clean not in ['tags', 'tag', 'traduzione']:
-            tags.append(t_clean)
+    # Inline tags (#tag) — salta i sorgenti Excalidraw (contengono JSON/blocchi dati)
+    if not re.search(r'^excalidraw-plugin\s*:', content, re.MULTILINE):
+        for tag in tag_regex.findall(content):
+            t_clean = tag.strip().lower()
+            if not t_clean.isdigit() and len(t_clean) > 1 and t_clean not in ['tags', 'tag', 'traduzione', 'excalidraw']:
+                tags.append(t_clean)
             
     # Deduplica preservando l'ordine
     seen = set()
     deduped = []
     for t in tags:
         clean = t.lstrip('#').lower()
-        if clean and clean not in seen:
+        if clean and clean != 'excalidraw' and clean not in seen:
             seen.add(clean)
             deduped.append(clean)
     return deduped
@@ -111,7 +112,7 @@ for root, dirs, files in os.walk(content_dir):
         continue
 
     for file in files:
-        if file.endswith(".md"):
+        if file.endswith(".md") and not file.lower().endswith(".excalidraw.md"):
             file_base = os.path.splitext(file)[0]
             file_lower = file_base.lower()
 

@@ -4,7 +4,7 @@ script_dir = os.path.dirname(os.path.abspath(__file__))
 content_dir = os.path.join(script_dir, "content")
 
 # Directory speciali gestite da altri script o che non devono mai ricevere placeholder
-EXCLUDED_TOP_DIRS = {".obsidian", "Template", "_Multimedia", "Note Recenti", "Tag"}
+EXCLUDED_TOP_DIRS = {".obsidian", "Template", "_Multimedia", "Note Recenti", "Tag", "Excalidraw"}
 PLACEHOLDER_MARKER = "*Nessuna nota presente in questa sezione.*"
 
 
@@ -25,7 +25,7 @@ def process_directory(dir_path, rel_display):
     ]
     md_notes = [
         f for f in entries
-        if f.endswith(".md") and f.lower() != "index.md"
+        if f.endswith(".md") and f.lower() != "index.md" and not f.lower().endswith(".excalidraw.md")
     ]
 
     existing_index_name = next((f for f in entries if f.lower() == "index.md"), None)
