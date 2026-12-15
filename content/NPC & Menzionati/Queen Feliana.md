@@ -1,12 +1,12 @@
-Regina di Silvernia, cugina di Cynthia
+Regina di Silvernia, cugina di Cynthia.
+È ancora giovane e sta per arrivare al potere dopo l'assassinio della precedente [[Queen Auguria]]
 
-###### Traduzione
+![[Queen Feliana-1797326271434.webp]]![[Queen Feliana-1797326271436.webp]]
 
-###### Immagini e Link
 
 ###### Tags
 
-#silvernia #queen #royaltyandaristocracy #queenassassination 
+#silvernia #queen #royaltyandaristocracy #queenassassination #feliana 
 
 *Data di creazione:*
 2026-11-23 14:07

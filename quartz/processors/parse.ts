@@ -10,6 +10,7 @@ import { read } from "to-vfile"
 import { FilePath, QUARTZ } from "../util/path"
 import { slugForFile } from "../util/permalinks"
 import path from "path"
+import fs from "fs"
 import workerpool, { Promise as WorkerPromise } from "workerpool"
 import { QuartzLogger } from "../util/log"
 import { trace } from "../util/trace"
@@ -108,6 +109,49 @@ export async function readContentFile(fp: FilePath) {
   }
 }
 
+function transformExcalidrawToPngNote(fp: string, raw: string): string {
+  const fmMatch = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(raw)
+  if (!fmMatch) return raw
+
+  const fmBody = fmMatch[1]
+  if (!/^excalidraw-plugin\s*:/m.test(fmBody)) return raw
+
+  const cleanedFmLines = fmBody
+    .split(/\r?\n/)
+    .filter((line) => !/^\s*excalidraw-plugin\s*:/i.test(line))
+    .map((line) => {
+      if (/^\s*tags\s*:\s*\[/i.test(line)) {
+        const inner = line.replace(/^\s*tags\s*:\s*\[(.*)\]\s*$/i, "$1")
+        const kept = inner
+          .split(",")
+          .map((t) => t.trim())
+          .filter((t) => t && t.toLowerCase() !== "excalidraw")
+        return kept.length > 0 ? `tags: [${kept.join(", ")}]` : ""
+      }
+      return line
+    })
+    .filter((line, idx, arr) => line.trim() !== "" || (idx > 0 && arr[idx - 1].trim() !== ""))
+
+  const resolvedFp = path.resolve(fp)
+  const dir = path.dirname(resolvedFp)
+  const fileName = path.basename(fp)
+  const baseNoExt = fileName.replace(/\.excalidraw\.md$/i, "").replace(/\.md$/i, "")
+  const candidates = [
+    `${baseNoExt}.png`,
+    `${baseNoExt}.excalidraw.png`,
+    `${baseNoExt}.webp`,
+    `${baseNoExt}.jpg`,
+  ]
+  const foundImg = candidates.find((cand) => fs.existsSync(path.join(dir, cand)))
+
+  const fmBlock = cleanedFmLines.length > 0 ? `---\n${cleanedFmLines.join("\n")}\n---\n\n` : ""
+  const body = foundImg
+    ? `![[${foundImg}]]`
+    : "*Disegno Excalidraw non ancora esportato in PNG.*"
+
+  return `${fmBlock}${body}`
+}
+
 export function createFileParser(ctx: BuildCtx, fps: FilePath[]) {
   const { argv, cfg } = ctx
   return async (processor: QuartzMdProcessor) => {
@@ -117,8 +161,8 @@ export function createFileParser(ctx: BuildCtx, fps: FilePath[]) {
         const perf = new PerfTimer()
         const file = await readContentFile(fp)
 
-        // strip leading and trailing whitespace
-        file.value = file.value.toString().trim()
+        // strip leading and trailing whitespace, and replace Excalidraw source notes with exported PNG
+        file.value = transformExcalidrawToPngNote(fp, file.value.toString().trim())
 
         // Text -> Text transforms
         for (const plugin of cfg.plugins.transformers.filter((p) => p.textTransform)) {

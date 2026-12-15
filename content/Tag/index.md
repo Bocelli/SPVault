@@ -2,10 +2,10 @@
 title: Indice per Tag
 ---
 
-Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag totali):
+Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag totali):
 
 <details class="sp-tag-cloud-box">
-  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">120 tag</span></summary>
+  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">124 tag</span></summary>
   <div class="sp-tag-cloud">
   <a href="#airshipincident" class="sp-tag-cloud-pill" data-no-popover="true">#airshipincident<span class="sp-tag-count">1</span></a>
   <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">4</span></a>
@@ -30,16 +30,17 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
   <a href="#crown" class="sp-tag-cloud-pill" data-no-popover="true">#crown<span class="sp-tag-count">1</span></a>
   <a href="#cynthia" class="sp-tag-cloud-pill" data-no-popover="true">#cynthia<span class="sp-tag-count">7</span></a>
   <a href="#delinquent" class="sp-tag-cloud-pill" data-no-popover="true">#delinquent<span class="sp-tag-count">1</span></a>
-  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">16</span></a>
+  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">18</span></a>
   <a href="#doctor" class="sp-tag-cloud-pill" data-no-popover="true">#doctor<span class="sp-tag-count">1</span></a>
   <a href="#doppelganger" class="sp-tag-cloud-pill" data-no-popover="true">#doppelganger<span class="sp-tag-count">1</span></a>
   <a href="#edgarallanpoe" class="sp-tag-cloud-pill" data-no-popover="true">#edgarallanpoe<span class="sp-tag-count">1</span></a>
   <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">1</span></a>
   <a href="#eternalsummer" class="sp-tag-cloud-pill" data-no-popover="true">#eternalsummer<span class="sp-tag-count">1</span></a>
+  <a href="#evermore" class="sp-tag-cloud-pill" data-no-popover="true">#evermore<span class="sp-tag-count">2</span></a>
   <a href="#fableborn" class="sp-tag-cloud-pill" data-no-popover="true">#fableborn<span class="sp-tag-count">1</span></a>
   <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">3</span></a>
   <a href="#fate" class="sp-tag-cloud-pill" data-no-popover="true">#fate<span class="sp-tag-count">1</span></a>
-  <a href="#feliana" class="sp-tag-cloud-pill" data-no-popover="true">#feliana<span class="sp-tag-count">1</span></a>
+  <a href="#feliana" class="sp-tag-cloud-pill" data-no-popover="true">#feliana<span class="sp-tag-count">2</span></a>
   <a href="#feys" class="sp-tag-cloud-pill" data-no-popover="true">#feys<span class="sp-tag-count">3</span></a>
   <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">5</span></a>
   <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
@@ -68,6 +69,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
   <a href="#maid" class="sp-tag-cloud-pill" data-no-popover="true">#maid<span class="sp-tag-count">1</span></a>
   <a href="#maid49" class="sp-tag-cloud-pill" data-no-popover="true">#maid49<span class="sp-tag-count">1</span></a>
   <a href="#maid85" class="sp-tag-cloud-pill" data-no-popover="true">#maid85<span class="sp-tag-count">1</span></a>
+  <a href="#marchio" class="sp-tag-cloud-pill" data-no-popover="true">#marchio<span class="sp-tag-count">1</span></a>
   <a href="#mcbarley" class="sp-tag-cloud-pill" data-no-popover="true">#mcbarley<span class="sp-tag-count">1</span></a>
   <a href="#memoirbar" class="sp-tag-cloud-pill" data-no-popover="true">#memoirbar<span class="sp-tag-count">1</span></a>
   <a href="#messenger" class="sp-tag-cloud-pill" data-no-popover="true">#messenger<span class="sp-tag-count">1</span></a>
@@ -82,19 +84,21 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
   <a href="#pegasus" class="sp-tag-cloud-pill" data-no-popover="true">#pegasus<span class="sp-tag-count">1</span></a>
   <a href="#peterpan" class="sp-tag-cloud-pill" data-no-popover="true">#peterpan<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
+  <a href="#proiettile" class="sp-tag-cloud-pill" data-no-popover="true">#proiettile<span class="sp-tag-count">1</span></a>
   <a href="#purists" class="sp-tag-cloud-pill" data-no-popover="true">#purists<span class="sp-tag-count">1</span></a>
   <a href="#quartznet" class="sp-tag-cloud-pill" data-no-popover="true">#quartznet<span class="sp-tag-count">1</span></a>
   <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">11</span></a>
-  <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">3</span></a>
+  <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">5</span></a>
+  <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">3</span></a>
   <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">4</span></a>
-  <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">3</span></a>
+  <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">4</span></a>
   <a href="#receptionist" class="sp-tag-cloud-pill" data-no-popover="true">#receptionist<span class="sp-tag-count">1</span></a>
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">8</span></a>
   <a href="#rex" class="sp-tag-cloud-pill" data-no-popover="true">#rex<span class="sp-tag-count">4</span></a>
   <a href="#riverconstabulary" class="sp-tag-cloud-pill" data-no-popover="true">#riverconstabulary<span class="sp-tag-count">5</span></a>
   <a href="#royalacademy" class="sp-tag-cloud-pill" data-no-popover="true">#royalacademy<span class="sp-tag-count">2</span></a>
   <a href="#royalnavy" class="sp-tag-cloud-pill" data-no-popover="true">#royalnavy<span class="sp-tag-count">1</span></a>
-  <a href="#royaltyandaristocracy" class="sp-tag-cloud-pill" data-no-popover="true">#royaltyandaristocracy<span class="sp-tag-count">6</span></a>
+  <a href="#royaltyandaristocracy" class="sp-tag-cloud-pill" data-no-popover="true">#royaltyandaristocracy<span class="sp-tag-count">8</span></a>
   <a href="#sanitiser" class="sp-tag-cloud-pill" data-no-popover="true">#sanitiser<span class="sp-tag-count">1</span></a>
   <a href="#secretary" class="sp-tag-cloud-pill" data-no-popover="true">#secretary<span class="sp-tag-count">1</span></a>
   <a href="#shadowsend" class="sp-tag-cloud-pill" data-no-popover="true">#shadowsend<span class="sp-tag-count">2</span></a>
@@ -123,7 +127,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
   <a href="#toroidspine" class="sp-tag-cloud-pill" data-no-popover="true">#toroidspine<span class="sp-tag-count">1</span></a>
   <a href="#trailer" class="sp-tag-cloud-pill" data-no-popover="true">#trailer<span class="sp-tag-count">13</span></a>
   <a href="#twilightmorningstar" class="sp-tag-cloud-pill" data-no-popover="true">#twilightmorningstar<span class="sp-tag-count">1</span></a>
-  <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">9</span></a>
+  <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">12</span></a>
   <a href="#unrulytrio" class="sp-tag-cloud-pill" data-no-popover="true">#unrulytrio<span class="sp-tag-count">1</span></a>
   <a href="#verdantvale" class="sp-tag-cloud-pill" data-no-popover="true">#verdantvale<span class="sp-tag-count">1</span></a>
   <a href="#vittoriano" class="sp-tag-cloud-pill" data-no-popover="true">#vittoriano<span class="sp-tag-count">1</span></a>
@@ -230,8 +234,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 
 ### #detective
 - [[Concetti Chiave/Cognito Sea|Cognito Sea]]
+- [[Concetti Chiave/Marchio|Marchio]]
 - [[Concetti Chiave/Mind Palace|Mind Palace]]
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Motives/The Doppelganger Mystery|The Doppelganger Mystery]]
 - [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
@@ -261,6 +267,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 ### #eternalsummer
 - [[Post Ufficiali/Trailers/Presentazione Gioco/Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose|Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose]]
 
+### #evermore
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
+- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
+
 ### #fableborn
 - [[Personaggi/Cinderella/Cinderella Drip Marketing|Cinderella Drip Marketing]]
 
@@ -273,6 +283,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #feliana
+- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #feys
@@ -386,6 +397,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 ### #maid85
 - [[Personaggi/Feys/Feys Acquaintance Intel|Feys Acquaintance Intel]]
 
+### #marchio
+- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+
 ### #mcbarley
 - [[Personaggi/Cynthia II/Cinthyia Sky|Cinthyia Sky]]
 
@@ -445,6 +459,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery|Pinchgate Cemetery]]
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
 
+### #proiettile
+- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+
 ### #purists
 - [[Concetti Chiave/Collective Nightmares/index|index]]
 
@@ -465,9 +482,16 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #queenassassination
+- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
+
+### #queenauguria
+- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
+- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
 
 ### #raven
 - [[Motives/The Love and Death Mystery|The Love and Death Mystery]]
@@ -476,6 +500,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #reactor
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/Dichotomy Beta Test Trailer - Black Knights' Tango|Dichotomy Beta Test Trailer - Black Knights' Tango]]
@@ -516,6 +541,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 ### #royaltyandaristocracy
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Luna|House Luna]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Navy|Royal Navy]]
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
+- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
 - [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
 - [[Personaggi/Cynthia II/Cynthia Drip Marketing|Cynthia Drip Marketing]]
 - [[Personaggi/Gratia/Gratia Drip Marketing|Gratia Drip Marketing]]
@@ -651,9 +678,12 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (120 tag tota
 - [[Personaggi/Bunsen/Bunsen Drip Marketing|Bunsen Drip Marketing]]
 
 ### #umi
+- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Fazioni/RIVER CONSTABULARY/ATOTS River Constabulary|ATOTS River Constabulary]]
-- [[Fazioni/UMI/Acronimo UMI|Acronimo UMI]]
+- [[Fazioni/UMI/index|index]]
+- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Motives/The Office Mystery|The Office Mystery]]
+- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
 - [[Personaggi/Bunsen/Bunsen Acquaintance Intel|Bunsen Acquaintance Intel]]
 - [[Personaggi/Bunsen/Bunsen Drip Marketing|Bunsen Drip Marketing]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Character Introduction|Captain Kaboom Character Introduction]]

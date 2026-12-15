@@ -9,7 +9,7 @@ interface SectionMeta {
   description: string
 }
 
-const EXCLUDED_TOP_FOLDERS = new Set(["template", "templates", "private", "dizionario"])
+const EXCLUDED_TOP_FOLDERS = new Set(["template", "templates", "private", "dizionario", "excalidraw"])
 
 const CURATED_SECTIONS: Record<string, SectionMeta> = {
   "note-recenti": {
@@ -41,6 +41,16 @@ const CURATED_SECTIONS: Record<string, SectionMeta> = {
     order: 60,
     title: "Post Ufficiali & Trailer",
     description: "Presentazioni, video ufficiali e comunicazioni.",
+  },
+  "eventi-importanti": {
+    order: 62,
+    title: "Eventi Importanti",
+    description: "Note sugli eventi importanti della trama.",
+  },
+  "sintesi-patch": {
+    order: 63,
+    title: "Sintesi Patch",
+    description: "Sintesi a punti della trama.",
   },
   "concetti-chiave": {
     order: 65,
