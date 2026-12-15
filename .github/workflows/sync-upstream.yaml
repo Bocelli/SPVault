@@ -4,7 +4,10 @@ name: Sync upstream vault
 # Non pubblica nulla: il sito Quartz vive a monte, il db del sito legga solo i file.
 on:
   schedule:
-    - cron: "0 6,18 * * *"
+    # ogni ora, due tentativi (:10 e :40): il sito legge il fork, quindi un
+    # merge in ritardo tiene indietro il sito. Il sync del sito gira a :20 e :50.
+    - cron: "10 * * * *"
+    - cron: "40 * * * *"
   workflow_dispatch:
     inputs:
       force:
