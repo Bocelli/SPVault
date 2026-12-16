@@ -13,7 +13,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
   <a href="#arena" class="sp-tag-cloud-pill" data-no-popover="true">#arena<span class="sp-tag-count">1</span></a>
   <a href="#argos" class="sp-tag-cloud-pill" data-no-popover="true">#argos<span class="sp-tag-count">4</span></a>
   <a href="#arte" class="sp-tag-cloud-pill" data-no-popover="true">#arte<span class="sp-tag-count">1</span></a>
-  <a href="#ashley" class="sp-tag-cloud-pill" data-no-popover="true">#ashley<span class="sp-tag-count">2</span></a>
+  <a href="#ashley" class="sp-tag-cloud-pill" data-no-popover="true">#ashley<span class="sp-tag-count">3</span></a>
   <a href="#author" class="sp-tag-cloud-pill" data-no-popover="true">#author<span class="sp-tag-count">1</span></a>
   <a href="#beautyandthebeast" class="sp-tag-cloud-pill" data-no-popover="true">#beautyandthebeast<span class="sp-tag-count">1</span></a>
   <a href="#bee" class="sp-tag-cloud-pill" data-no-popover="true">#bee<span class="sp-tag-count">1</span></a>
@@ -46,7 +46,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
   <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
   <a href="#goldbud" class="sp-tag-cloud-pill" data-no-popover="true">#goldbud<span class="sp-tag-count">1</span></a>
   <a href="#gourmetmarket" class="sp-tag-cloud-pill" data-no-popover="true">#gourmetmarket<span class="sp-tag-count">1</span></a>
-  <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">6</span></a>
+  <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">7</span></a>
   <a href="#gravekeeper" class="sp-tag-cloud-pill" data-no-popover="true">#gravekeeper<span class="sp-tag-count">1</span></a>
   <a href="#gravelkin" class="sp-tag-cloud-pill" data-no-popover="true">#gravelkin<span class="sp-tag-count">3</span></a>
   <a href="#grimm" class="sp-tag-cloud-pill" data-no-popover="true">#grimm<span class="sp-tag-count">2</span></a>
@@ -162,6 +162,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 ### #ashley
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
 - [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
+- [[Post Ufficiali/Extra Multimediali/Annunci/Silver Palace launch celebration|Silver Palace launch celebration]]
 
 ### #author
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
@@ -315,6 +316,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 - [[Personaggi/Gratia/Gratia Character Trailer - The Foolish and the Brave/Gratia Trailer Descrizione e Link|Gratia Trailer Descrizione e Link]]
 - [[Personaggi/Gratia/Gratia Drip Marketing|Gratia Drip Marketing]]
 - [[Personaggi/Gratia/Gratia Moonlight|Gratia Moonlight]]
+- [[Post Ufficiali/Extra Multimediali/Annunci/Silver Palace launch celebration|Silver Palace launch celebration]]
 
 ### #gravekeeper
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
