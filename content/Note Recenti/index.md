@@ -9,24 +9,48 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
 <li class="section-li">
   <div class="section">
     <div class="desc">
-      <h3><a href="/post-ufficiali/extra-multimediali/annunci/silver-palace-launch-celebration" class="internal">Silver Palace launch celebration</a></h3>
+      <h3><a href="/sintesi-patch/sintesi-1.0-parte-1" class="internal">Sintesi 1.0 Parte 1</a></h3>
     </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/ashley">ashley</a></li><li><a class="internal tag-link" href="/tags/gratia">gratia</a></li></ul>
+    <ul class="tags"></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>16/12/2026</span>
+      <span>18/12/2026</span>
     </div>
   </div>
 </li>
 <li class="section-li">
   <div class="section">
     <div class="desc">
-      <h3><a href="/sintesi-patch/sintesi-1.0-parte-1" class="internal">Sintesi 1.0 Parte 1</a></h3>
+      <h3><a href="/post-ufficiali/extra-multimediali/annunci/silver-palace-launch-celebration" class="internal">Silver Palace launch celebration</a></h3>
+    </div>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/ashley">ashley</a></li><li><a class="internal tag-link" href="/tags/gratia">gratia</a></li><li><a class="internal tag-link" href="/tags/rex">rex</a></li></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>17/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/personaggi/gratia/gratia-quest" class="internal">Gratia Quest</a></h3>
     </div>
     <ul class="tags"></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>15/12/2026</span>
+      <span>17/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/fazioni/oz-school-of-metallurgy/atots---oz-school-of-metallurgy" class="internal">Atots - Oz School of Metallurgy</a></h3>
+    </div>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/ozschoolofmetallurgy">ozschoolofmetallurgy</a></li><li><a class="internal tag-link" href="/tags/queenmary">queenmary</a></li><li><a class="internal tag-link" href="/tags/silverium">silverium</a></li></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>17/12/2026</span>
     </div>
   </div>
 </li>
@@ -156,30 +180,6 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
       <h3><a href="/personaggi/cinderella/ashley-night-of-enchantment-demo" class="internal">Ashley Night of Enchantment Demo</a></h3>
     </div>
     <ul class="tags"><li><a class="internal tag-link" href="/tags/ashley">ashley</a></li><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>12/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/cinderella/cinderella-demo" class="internal">Cinderella DEMO</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li><li><a class="internal tag-link" href="/tags/trailer">trailer</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>12/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/post-ufficiali/calendario/patch-1.0" class="internal">Patch 1.0</a></h3>
-    </div>
-    <ul class="tags"></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
       <span>12/12/2026</span>
