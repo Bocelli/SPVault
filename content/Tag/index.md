@@ -2,10 +2,10 @@
 title: Indice per Tag
 ---
 
-Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag totali):
+Elenco dinamico di tutti i contenuti del vault organizzati per tag (125 tag totali):
 
 <details class="sp-tag-cloud-box">
-  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">124 tag</span></summary>
+  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">125 tag</span></summary>
   <div class="sp-tag-cloud">
   <a href="#airshipincident" class="sp-tag-cloud-pill" data-no-popover="true">#airshipincident<span class="sp-tag-count">1</span></a>
   <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">4</span></a>
@@ -80,7 +80,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
   <a href="#morgane" class="sp-tag-cloud-pill" data-no-popover="true">#morgane<span class="sp-tag-count">5</span></a>
   <a href="#morguestreet" class="sp-tag-cloud-pill" data-no-popover="true">#morguestreet<span class="sp-tag-count">1</span></a>
   <a href="#orderofthetide" class="sp-tag-cloud-pill" data-no-popover="true">#orderofthetide<span class="sp-tag-count">1</span></a>
-  <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">4</span></a>
+  <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">5</span></a>
   <a href="#pegasus" class="sp-tag-cloud-pill" data-no-popover="true">#pegasus<span class="sp-tag-count">1</span></a>
   <a href="#peterpan" class="sp-tag-cloud-pill" data-no-popover="true">#peterpan<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
@@ -90,11 +90,12 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
   <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">11</span></a>
   <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">5</span></a>
   <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">3</span></a>
+  <a href="#queenmary" class="sp-tag-cloud-pill" data-no-popover="true">#queenmary<span class="sp-tag-count">1</span></a>
   <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">4</span></a>
   <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">4</span></a>
   <a href="#receptionist" class="sp-tag-cloud-pill" data-no-popover="true">#receptionist<span class="sp-tag-count">1</span></a>
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">8</span></a>
-  <a href="#rex" class="sp-tag-cloud-pill" data-no-popover="true">#rex<span class="sp-tag-count">4</span></a>
+  <a href="#rex" class="sp-tag-cloud-pill" data-no-popover="true">#rex<span class="sp-tag-count">5</span></a>
   <a href="#riverconstabulary" class="sp-tag-cloud-pill" data-no-popover="true">#riverconstabulary<span class="sp-tag-count">5</span></a>
   <a href="#royalacademy" class="sp-tag-cloud-pill" data-no-popover="true">#royalacademy<span class="sp-tag-count">2</span></a>
   <a href="#royalnavy" class="sp-tag-cloud-pill" data-no-popover="true">#royalnavy<span class="sp-tag-count">1</span></a>
@@ -103,7 +104,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
   <a href="#secretary" class="sp-tag-cloud-pill" data-no-popover="true">#secretary<span class="sp-tag-count">1</span></a>
   <a href="#shadowsend" class="sp-tag-cloud-pill" data-no-popover="true">#shadowsend<span class="sp-tag-count">2</span></a>
   <a href="#silver" class="sp-tag-cloud-pill" data-no-popover="true">#silver<span class="sp-tag-count">1</span></a>
-  <a href="#silverium" class="sp-tag-cloud-pill" data-no-popover="true">#silverium<span class="sp-tag-count">6</span></a>
+  <a href="#silverium" class="sp-tag-cloud-pill" data-no-popover="true">#silverium<span class="sp-tag-count">7</span></a>
   <a href="#silveriumdevice" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumdevice<span class="sp-tag-count">1</span></a>
   <a href="#silveriumlifeforms" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumlifeforms<span class="sp-tag-count">2</span></a>
   <a href="#silvernia" class="sp-tag-cloud-pill" data-no-popover="true">#silvernia<span class="sp-tag-count">5</span></a>
@@ -446,6 +447,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 - [[Personaggi/Gratia/Gratia Character Introduction|Gratia Character Introduction]]
 
 ### #ozschoolofmetallurgy
+- [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
 - [[Personaggi/Cordelia/Cordelia Acquaintance Intel|Cordelia Acquaintance Intel]]
 - [[Personaggi/Cordelia/Cordelia Drip Marketing|Cordelia Drip Marketing]]
 - [[Personaggi/Tinsley/Tinsley Acquaintance Intel|Tinsley Acquaintance Intel]]
@@ -495,6 +497,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
 
+### #queenmary
+- [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
+
 ### #raven
 - [[Motives/The Love and Death Mystery|The Love and Death Mystery]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
@@ -525,6 +530,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 - [[Motives/The Ordinance Mystery|The Ordinance Mystery]]
 - [[Personaggi/Rex/Rex Character Introduction|Rex Character Introduction]]
 - [[Personaggi/Rex/Rex Drip Marketing|Rex Drip Marketing]]
+- [[Post Ufficiali/Extra Multimediali/Annunci/Silver Palace launch celebration|Silver Palace launch celebration]]
 
 ### #riverconstabulary
 - [[Fazioni/RIVER CONSTABULARY/ATOTS River Constabulary|ATOTS River Constabulary]]
@@ -565,6 +571,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (124 tag tota
 
 ### #silverium
 - [[Concetti Chiave/Silverium|Silverium]]
+- [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes|Footnotes]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
