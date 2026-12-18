@@ -1082,9 +1082,10 @@ body[data-slug="personaggi"] .section-ul {
   .sidebar.left > .page-title a.sp-brand-chibi-link {
     display: inline-flex !important;
     align-items: center !important;
-    padding: 0.15rem 0 !important;
+    padding: 0.15rem 0.25rem 0.15rem 0.15rem !important;
     border-radius: 10px !important;
     text-decoration: none !important;
+    background: transparent !important;
   }
 
   .sidebar.left > .page-title .sp-brand-chibi {
@@ -1092,13 +1093,12 @@ body[data-slug="personaggi"] .section-ul {
     width: auto !important;
     display: block !important;
     object-fit: contain !important;
-    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45)) !important;
-    transition: transform 0.18s ease, filter 0.18s ease !important;
+    transform-origin: left center !important;
+    transition: transform 0.18s ease !important;
   }
 
   .sidebar.left > .page-title a.sp-brand-chibi-link:hover .sp-brand-chibi {
-    transform: translateY(-1px) scale(1.04) !important;
-    filter: drop-shadow(0 8px 18px rgba(209, 219, 232, 0.22)) !important;
+    transform: scale(1.05) !important;
   }
 
   /* Nasconde la vecchia toolbar con i bottoni spogli */
