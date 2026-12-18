@@ -2,11 +2,13 @@ import { QuartzComponentProps } from "./types"
 import { isFolderPath } from "../util/path"
 
 /**
- * Computes recursive non-index note counts per folder slug at build time,
- * and injects lightweight progressive UI enhancements:
- * - Folder badges ("Vuota" / "N note") on folder listing cards
+ * Computes recursive non-index note counts per slug at build time,
+ * and injects progressive UI enhancements:
+ * - Folder badges ("Vuota" / "N note") on listing cards
  * - Local instant filter bar on large lists (>= 6 items), /tag/, and /_multimedia/
+ * - Automatic archive framing around "Traduzione" sections
  * - Automatic collapsible inline Table of Contents on long notes (>= 3 headings)
+ * - Discrete chibi empty states for Search (Ctrl+K) and placeholder notes
  */
 export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps) {
   const folderCounts: Record<string, number> = {}
@@ -78,6 +80,134 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
         li.classList.add("sp-folder-is-empty");
       }
       section.appendChild(badge);
+    }
+  }
+
+  function getStaticPrefix() {
+    if (typeof window.quartzStaticUrl === "string" && window.quartzStaticUrl) {
+      return window.quartzStaticUrl.replace(/\\/+$/, "") + "/";
+    }
+    const base = (document.body?.dataset?.basepath || "").replace(/\\/+$/, "");
+    return (base ? base : "") + "/static/";
+  }
+
+  function initSearchAndEmptyChibis() {
+    const staticBase = getStaticPrefix();
+
+    // 1. Stato vuoto e zero-risultati nella modale Ricerca (Ctrl+K)
+    const searchSpace = document.querySelector(".search > .search-container > .search-space");
+    if (searchSpace && searchSpace.dataset.spChibiBound !== "1") {
+      searchSpace.dataset.spChibiBound = "1";
+      const input = searchSpace.querySelector("input.search-bar");
+      const layout = searchSpace.querySelector(".search-layout");
+
+      let hint = searchSpace.querySelector(".sp-search-chibi-hint");
+      if (!hint && layout) {
+        hint = document.createElement("div");
+        hint.className = "sp-search-chibi-hint";
+        hint.innerHTML = \`
+          <img src="\${staticBase}chibi/detective-magnifier.png" alt="" class="sp-search-chibi-img" />
+          <div class="sp-search-chibi-text">
+            <strong>Cerca nell'archivio</strong>
+            <span>Personaggi, fazioni, concetti chiave, eventi o <code>#tag</code>...</span>
+          </div>
+        \`;
+        searchSpace.insertBefore(hint, layout);
+      }
+
+      const syncSearchHint = () => {
+        if (!hint || !input || !layout) return;
+        const hasQuery = input.value.trim().length > 0;
+        const hasResults = layout.classList.contains("display-results");
+        hint.style.display = (!hasQuery && !hasResults) ? "flex" : "none";
+
+        const noMatch = layout.querySelector(".result-card.no-match");
+        if (noMatch && !noMatch.querySelector(".sp-no-match-chibi")) {
+          const img = document.createElement("img");
+          img.src = staticBase + "chibi/detective-question.png";
+          img.alt = "";
+          img.className = "sp-no-match-chibi";
+          noMatch.insertBefore(img, noMatch.firstChild);
+        }
+      };
+
+      if (input) input.addEventListener("input", syncSearchHint);
+      if (layout) {
+        const mo = new MutationObserver(syncSearchHint);
+        mo.observe(layout, { attributes: true, attributeFilter: ["class"], childList: true, subtree: true });
+      }
+      syncSearchHint();
+    }
+
+    // 2. Cartelle / note ancora vuote (solo placeholder automatico o nota foglia vuota)
+    const preview = document.querySelector("article .markdown-preview-view");
+    if (!preview || preview.querySelector(".sp-empty-state")) return;
+
+    const slug = document.body?.dataset?.slug || "";
+    const placeholderP = Array.from(preview.querySelectorAll("p")).find((p) =>
+      /nessuna nota presente in questa sezione/i.test(p.textContent || "")
+    );
+    const hasListingItems = Boolean(document.querySelector(".page-listing li.section-li"));
+
+    if (placeholderP && !hasListingItems) {
+      placeholderP.className = "sp-empty-state";
+      placeholderP.innerHTML = \`
+        <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
+        <div class="sp-empty-copy">
+          <strong>Sezione in preparazione</strong>
+          <span>Nessuna nota presente al momento in questa cartella.</span>
+        </div>
+      \`;
+      return;
+    }
+
+    const isLeafNote = Boolean(slug) && slug !== "index" && !slug.endsWith("/index") && !slug.startsWith("tags/") && slug !== "404";
+    if (isLeafNote && !hasListingItems) {
+      const hasMedia = Boolean(preview.querySelector("img, video, iframe, blockquote, ul, ol, pre, table, figure, embed, object, .external-embed, .sp-translation-box"));
+      const hasText = (preview.textContent || "").trim().length > 0;
+      if (!hasMedia && !hasText) {
+        const emptyBox = document.createElement("div");
+        emptyBox.className = "sp-empty-state";
+        emptyBox.innerHTML = \`
+          <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
+          <div class="sp-empty-copy">
+            <strong>Nota in preparazione</strong>
+            <span>Nessun contenuto inserito al momento.</span>
+          </div>
+        \`;
+        preview.appendChild(emptyBox);
+      }
+    }
+  }
+
+  function initTranslationBlocks() {
+    const previews = document.querySelectorAll("article .markdown-preview-view");
+    for (const preview of previews) {
+      const h6s = Array.from(preview.querySelectorAll(":scope > h6"));
+      for (const h6 of h6s) {
+        const label = (h6.textContent || "").trim().toLowerCase();
+        if (label !== "traduzione" && label !== "translation") continue;
+        if (h6.nextElementSibling?.classList.contains("sp-translation-box")) continue;
+
+        const nodesToWrap = [];
+        let cur = h6.nextElementSibling;
+        while (cur && !/^H[1-6]$/.test(cur.tagName) && cur.tagName !== "HR") {
+          nodesToWrap.push(cur);
+          cur = cur.nextElementSibling;
+        }
+        if (nodesToWrap.length === 0) continue;
+
+        // Salta se dentro c'è solo testo vuoto/immagini
+        const hasRealText = nodesToWrap.some((el) => (el.textContent || "").trim().length > 0);
+        if (!hasRealText) continue;
+
+        const box = document.createElement("div");
+        box.className = "sp-translation-box";
+        h6.parentNode.insertBefore(box, nodesToWrap[0]);
+        for (const el of nodesToWrap) {
+          box.appendChild(el);
+        }
+      }
     }
   }
 
@@ -357,10 +487,12 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
 
   function runEnhancements() {
     enhanceFolderBadges();
+    initTranslationBlocks();
     initLocalFilter();
     initAutoToc();
     initTwitterEmbeds();
     initPopoverPositionClamp();
+    initSearchAndEmptyChibis();
   }
 
   document.addEventListener("DOMContentLoaded", runEnhancements);

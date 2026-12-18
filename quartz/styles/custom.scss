@@ -515,7 +515,7 @@ ul.overflow,
   -webkit-mask-image: none !important;
 }
 
-/* 3. Ogni cartella di riferimento diventa un Tasto solido */
+/* 3. Voci pulite stile navigazione editoriale (con icone e micro-gruppi) */
 .explorer ul.explorer-ul > li {
   margin: 0 !important;
   list-style: none !important;
@@ -524,51 +524,100 @@ ul.overflow,
   box-sizing: border-box !important;
 }
 
+.explorer ul.explorer-ul > li.sp-nav-group-label {
+  font-size: 0.68rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: var(--darkgray) !important;
+  opacity: 0.72 !important;
+  padding: 0.7rem 0.6rem 0.25rem 0.6rem !important;
+  margin-top: 0.25rem !important;
+  border-top: 1px solid var(--gray) !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+.explorer ul.explorer-ul > li.sp-nav-group-lore {
+  order: 9 !important;
+}
+
+.explorer ul.explorer-ul > li.sp-nav-group-archivio {
+  order: 48 !important;
+}
+
 .explorer ul.explorer-ul > li > .folder-container {
   display: flex !important;
   align-items: center !important;
   justify-content: space-between !important;
   width: 100% !important;
-  padding: 0.45rem 0.78rem !important;
-  background: var(--lightgray) !important;
-  border: 1px solid var(--gray) !important;
-  border-radius: 8px !important;
-  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease !important;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+  padding: 0.42rem 0.65rem !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-left: 2px solid transparent !important;
+  border-radius: 7px !important;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease !important;
+  box-shadow: none !important;
   box-sizing: border-box !important;
   position: relative !important;
   cursor: pointer !important;
 }
 
 .explorer ul.explorer-ul > li > .folder-container:hover {
-  background: var(--light) !important;
-  border-color: var(--secondary) !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+  background: var(--lightgray) !important;
+  border-color: transparent !important;
+  border-left-color: var(--gray) !important;
+  box-shadow: none !important;
   transform: none !important;
 }
 
-/* Tasto della cartella attiva */
+/* Voce della cartella attiva */
 .explorer ul.explorer-ul > li > .folder-container:has(a.active),
 .explorer ul.explorer-ul > li > .folder-container.is-active {
-  border-color: var(--secondary) !important;
-  background: var(--light) !important;
+  background: var(--highlight) !important;
+  border-color: transparent !important;
+  border-left: 2px solid var(--secondary) !important;
 }
 
-/* 4. Il link del testo dentro il tasto: stretched-link su tutto il riquadro */
+/* 4. Testo + icona nella voce */
 .explorer ul.explorer-ul > li > .folder-container a.folder-button,
 .explorer ul.explorer-ul > li > .folder-container button.folder-button {
-  font-size: 0.95rem !important;
-  font-weight: 600 !important;
-  line-height: 1.5rem !important;
-  color: var(--dark) !important;
+  font-size: 0.91rem !important;
+  font-weight: 500 !important;
+  line-height: 1.45rem !important;
+  color: var(--darkgray) !important;
   text-decoration: none !important;
   display: flex !important;
   align-items: center !important;
+  gap: 0.55rem !important;
   flex-grow: 1 !important;
+  min-width: 0 !important;
   background: transparent !important;
   border: none !important;
   cursor: pointer !important;
   padding: 0 !important;
+}
+
+.explorer ul.explorer-ul > li > .folder-container .sp-nav-icon {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0 !important;
+  opacity: 0.78 !important;
+  transition: opacity 0.14s ease, color 0.14s ease !important;
+}
+
+.explorer ul.explorer-ul > li > .folder-container:hover a.folder-button,
+.explorer ul.explorer-ul > li > .folder-container.is-active a.folder-button,
+.explorer ul.explorer-ul > li > .folder-container:has(a.active) a.folder-button {
+  color: var(--dark) !important;
+  font-weight: 600 !important;
+}
+
+.explorer ul.explorer-ul > li > .folder-container:hover .sp-nav-icon,
+.explorer ul.explorer-ul > li > .folder-container.is-active .sp-nav-icon,
+.explorer ul.explorer-ul > li > .folder-container:has(a.active) .sp-nav-icon {
+  color: var(--secondary) !important;
+  opacity: 1 !important;
 }
 
 /* Pseudo-elemento che estende l'area cliccabile del link a 360° su tutto il pulsante */
@@ -649,7 +698,7 @@ ul.overflow,
   font-weight: 600 !important;
 }
 
-/* Ordine personalizzato pulsanti menu laterale */
+/* Ordine personalizzato voci menu laterale */
 .explorer ul.explorer-ul > li.nav-home-item {
   order: 0 !important;
 }
@@ -657,25 +706,31 @@ ul.overflow,
   order: 1 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="personaggi"]) {
-  order: 2 !important;
+  order: 10 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="npc--and--menzionati"]) {
-  order: 3 !important;
+  order: 11 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="/fazioni"]) {
-  order: 4 !important;
+  order: 12 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="/mappe"]) {
-  order: 5 !important;
-}
-.explorer ul.explorer-ul > li:has(a[href*="/post-ufficiali"]) {
-  order: 6 !important;
+  order: 13 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="concetti-chiave"]) {
-  order: 7 !important;
+  order: 14 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="motives"]) {
-  order: 8 !important;
+  order: 15 !important;
+}
+.explorer ul.explorer-ul > li:has(a[href*="eventi-importanti"]) {
+  order: 16 !important;
+}
+.explorer ul.explorer-ul > li:has(a[href*="sintesi-patch"]) {
+  order: 17 !important;
+}
+.explorer ul.explorer-ul > li:has(a[href*="/post-ufficiali"]) {
+  order: 49 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="/_multimedia"]),
 .explorer ul.explorer-ul > li:has(a[href*="/multimedia"]) {
@@ -713,7 +768,7 @@ body[data-slug="personaggi"] .section-ul {
    - COLONNA CENTRALE ESPANSA PER COPRIRE TUTTO LO SPAZIO A DESTRA
    ======================================================== */
 @media (min-width: 801px) {
-  #quartz-body {
+  .page:not([data-frame="minimal"]) > #quartz-body {
     display: grid !important;
     grid-template-columns: 290px minmax(0, 1fr) !important;
     grid-template-areas:
@@ -727,11 +782,22 @@ body[data-slug="personaggi"] .section-ul {
     box-sizing: border-box !important;
   }
 
+  .page[data-frame="minimal"] > #quartz-body {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    max-width: 960px !important;
+    margin: 0 auto !important;
+    padding: 2rem 1.5rem !important;
+    box-sizing: border-box !important;
+  }
+
   .sidebar.left {
     width: 290px !important;
     min-width: 290px !important;
     max-width: 290px !important;
-    padding: 3.5rem 0.75rem 2rem 0 !important;
+    padding: 2.2rem 1.25rem 2rem 0 !important;
+    border-right: 1px solid var(--gray) !important;
     box-sizing: border-box !important;
   }
 
@@ -1009,7 +1075,30 @@ body[data-slug="personaggi"] .section-ul {
 
   .sidebar.left > .page-title {
     order: 1 !important;
-    margin-bottom: 0.25rem !important;
+    margin: 0 0 0.25rem 0 !important;
+    line-height: 1 !important;
+  }
+
+  .sidebar.left > .page-title a.sp-brand-chibi-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 0.15rem 0 !important;
+    border-radius: 10px !important;
+    text-decoration: none !important;
+  }
+
+  .sidebar.left > .page-title .sp-brand-chibi {
+    height: 76px !important;
+    width: auto !important;
+    display: block !important;
+    object-fit: contain !important;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45)) !important;
+    transition: transform 0.18s ease, filter 0.18s ease !important;
+  }
+
+  .sidebar.left > .page-title a.sp-brand-chibi-link:hover .sp-brand-chibi {
+    transform: translateY(-1px) scale(1.04) !important;
+    filter: drop-shadow(0 8px 18px rgba(209, 219, 232, 0.22)) !important;
   }
 
   /* Nasconde la vecchia toolbar con i bottoni spogli */
@@ -1097,6 +1186,15 @@ body[data-slug="personaggi"] .section-ul {
     color: var(--dark) !important;
     text-decoration: none !important;
     font-weight: 800 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  .sidebar.left > .page-title .sp-brand-chibi {
+    height: 38px !important;
+    width: auto !important;
+    display: block !important;
+    object-fit: contain !important;
   }
 
   /* Contenitore pulsanti a destra: Social + DarkMode + Menu Hamburger */
@@ -1133,7 +1231,9 @@ body[data-slug="personaggi"] .section-ul {
     margin: 0 0 0 0.35rem !important;
     display: flex !important;
     align-items: center !important;
-    height: auto !important;
+    align-self: center !important;
+    flex: 0 0 auto !important;
+    height: 32px !important;
   }
 
   .explorer .mobile-explorer {
@@ -1184,7 +1284,7 @@ body[data-slug="personaggi"] .section-ul {
      RISOLUZIONE SOVRAPPOSIZIONE E SPAZIATURA PULITA
      ======================================================== */
   /* Quando il menù è aperto */
-  .explorer:not(.collapsed) .explorer-content {
+  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .explorer-content {
     position: fixed !important;
     inset: 0 !important;
     width: 100vw !important;
@@ -1215,7 +1315,7 @@ body[data-slug="personaggi"] .section-ul {
 
   /* Spostiamo il pulsante di chiusura (le 3 linee che cliccate chiudono)
      IN ALTO A DESTRA in posizione fissa, separato dalle card! */
-  .explorer:not(.collapsed) .mobile-explorer {
+  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .mobile-explorer {
     position: fixed !important;
     top: 1.1rem !important;
     right: 1.25rem !important;
@@ -1466,14 +1566,87 @@ body[data-slug="personaggi"] .section-ul {
   display: block !important;
 }
 
-.sp-lightbox-caption {
+.sp-lightbox-nav {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 1000001 !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: rgba(30, 34, 45, 0.82) !important;
+  border: 1px solid var(--gray) !important;
+  color: var(--dark) !important;
+  display: none !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45) !important;
+}
+
+.sp-lightbox.has-gallery .sp-lightbox-nav {
+  display: flex !important;
+}
+
+.sp-lightbox-prev {
+  left: 1.25rem !important;
+}
+
+.sp-lightbox-next {
+  right: 1.25rem !important;
+}
+
+.sp-lightbox-nav:hover {
+  background: var(--secondary) !important;
+  border-color: var(--secondary) !important;
+  color: #0b0d12 !important;
+  transform: translateY(-50%) scale(1.08) !important;
+}
+
+.sp-lightbox-footer {
   margin-top: 0.85rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.75rem !important;
+  max-width: 85vw !important;
+}
+
+.sp-lightbox-caption {
+  margin-top: 0 !important;
   color: #F5F7FA !important;
   font-size: 0.95rem !important;
   font-weight: 600 !important;
   text-align: center !important;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8) !important;
-  max-width: 80vw !important;
+}
+
+.sp-lightbox-counter {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.55rem;
+  border-radius: 5px;
+  font-family: var(--codeFont), monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #D1DBE8;
+  background: rgba(18, 20, 26, 0.85);
+  border: 1px solid var(--gray);
+}
+
+@media (max-width: 640px) {
+  .sp-lightbox-prev {
+    left: 0.5rem !important;
+  }
+  .sp-lightbox-next {
+    right: 0.5rem !important;
+  }
+  .sp-lightbox-nav {
+    width: 36px !important;
+    height: 36px !important;
+  }
 }
 
 /* Cursore per immagini cliccabili */
@@ -2121,6 +2294,54 @@ article .markdown-preview-view h6 {
   margin-bottom: 0.75rem !important;
 }
 
+/* Fascia automatica per le sezioni ###### Traduzione */
+.sp-translation-box {
+  margin: 0.35rem 0 1.25rem 0 !important;
+  padding: 0.75rem 1rem !important;
+  background: var(--lightgray) !important;
+  border: 1px solid var(--gray) !important;
+  border-left: 2px solid var(--secondary) !important;
+  border-radius: 0 8px 8px 0 !important;
+}
+
+.sp-translation-box > p:first-child {
+  margin-top: 0 !important;
+}
+
+.sp-translation-box > p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Griglia compatta automatica a 3-4 colonne quando ci sono 3+ screenshot nello stesso blocco */
+article .markdown-preview-view p:has(> img:nth-of-type(3)) {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)) !important;
+  gap: 0.65rem !important;
+  margin: 0.5rem 0 1.15rem 0 !important;
+}
+
+article .markdown-preview-view p:has(> img:nth-of-type(3)) > br {
+  display: none !important;
+}
+
+article .markdown-preview-view p:has(> img:nth-of-type(3)) > img {
+  width: 100% !important;
+  max-width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  margin: 0 !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--gray) !important;
+  transition: border-color 0.15s ease, transform 0.15s ease !important;
+}
+
+article .markdown-preview-view p:has(> img:nth-of-type(3)) > img:hover {
+  border-color: var(--secondary) !important;
+  transform: translateY(-1px) !important;
+}
+
 /* Più immagini consecutive in una nota disposte affiancate su desktop (sia su <p> separati sia nello stesso <p>) */
 article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
 article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
@@ -2131,11 +2352,11 @@ article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child)
   box-sizing: border-box !important;
 }
 
-article .markdown-preview-view p:has(img ~ img) > img + br {
+article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img + br {
   display: none !important;
 }
 
-article .markdown-preview-view p:has(img ~ img) > img {
+article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img {
   display: inline-block !important;
   width: auto !important;
   height: auto !important;
@@ -2236,7 +2457,12 @@ article .markdown-preview-view p:has(> img:only-child) img {
     margin: 0.5rem 0 !important;
   }
 
-  article .markdown-preview-view p:has(img ~ img) > img {
+  article .markdown-preview-view p:has(> img:nth-of-type(3)) {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem !important;
+  }
+
+  article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img {
     display: block !important;
     max-width: 100% !important;
     margin: 0.5rem 0 !important;
@@ -2262,6 +2488,10 @@ article .markdown-preview-view p:has(> img:only-child) img {
     flex: 1 1 auto !important;
     min-width: 0 !important;
     padding: 0 !important;
+  }
+
+  .page-listing li.section-li:has(a[href$="/"]) .sp-folder-badge {
+    order: 2 !important;
   }
 }
 
@@ -2786,6 +3016,160 @@ blockquote.twitter-tweet.external-embed.twitter p {
     color: var(--secondary);
     font-weight: 600;
   }
+}
+
+/* ========================================================
+   9. CHIBI ACCENTI DISCRETI (RICERCA, 404, STATI VUOTI)
+   ======================================================== */
+.sp-search-chibi-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.sp-search-chibi-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
+}
+
+.sp-search-chibi-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.sp-search-chibi-text strong {
+  font-size: 0.9rem;
+  color: var(--dark);
+}
+
+.sp-search-chibi-text span {
+  font-size: 0.8rem;
+  color: var(--darkgray);
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card.no-match {
+  display: grid !important;
+  grid-template-columns: 54px minmax(0, 1fr) !important;
+  grid-template-rows: auto auto !important;
+  align-items: center !important;
+  column-gap: 0.85rem !important;
+  row-gap: 0.15rem !important;
+  padding: 0.95rem 1rem !important;
+}
+
+.sp-no-match-chibi {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  grid-row: 1 / span 2;
+  grid-column: 1;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card.no-match > h3 {
+  grid-column: 2;
+  margin: 0 !important;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card.no-match > p {
+  grid-column: 2;
+  margin: 0 !important;
+  font-size: 0.8rem !important;
+  color: var(--darkgray) !important;
+}
+
+.sp-empty-state {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  margin: 0.85rem 0 1.25rem 0;
+  padding: 0.95rem 1.15rem;
+  background: var(--lightgray);
+  border: 1px dashed var(--gray);
+  border-radius: 10px;
+}
+
+.sp-empty-chibi {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+}
+
+.sp-empty-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.sp-empty-copy strong {
+  font-size: 0.92rem;
+  color: var(--dark);
+}
+
+.sp-empty-copy span {
+  font-size: 0.83rem;
+  color: var(--darkgray);
+}
+
+.sp-404-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  max-width: 440px;
+  margin: 2.5rem auto;
+  background: var(--lightgray);
+  border: 1px solid var(--gray);
+  border-radius: 12px;
+}
+
+.sp-404-chibi {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  margin-bottom: 0.65rem;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.38));
+}
+
+.sp-404-wrap h1 {
+  margin: 0 0 0.35rem 0 !important;
+  font-size: 2.4rem !important;
+  color: var(--secondary) !important;
+}
+
+.sp-404-wrap p {
+  margin: 0 0 1.25rem 0;
+  color: var(--darkgray);
+}
+
+.sp-404-home-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 1rem;
+  border-radius: 7px;
+  border: 1px solid var(--gray);
+  background: var(--light);
+  color: var(--secondary) !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.sp-404-home-btn:hover {
+  border-color: var(--secondary);
+  background: var(--highlight);
 }
 
 

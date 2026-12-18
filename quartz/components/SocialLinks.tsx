@@ -86,6 +86,63 @@ export default function SocialLinks(props: QuartzComponentProps) {
         dangerouslySetInnerHTML={{
           __html: `
 (function() {
+  const ICONS = {
+    home: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
+    recent: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>',
+    personaggi: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+    npc: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+    fazioni: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+    mappe: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>',
+    concetti: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
+    motives: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+    eventi: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+    sintesi: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4"/><path d="M17.5 10v4"/></svg>',
+    post: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>',
+    media: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>',
+    folder: '<svg class="sp-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>',
+  };
+
+  function pickNavIcon(hrefPath) {
+    if (hrefPath === "" || hrefPath === "/") return ICONS.home;
+    if (hrefPath.includes("/note-recenti")) return ICONS.recent;
+    if (hrefPath.includes("/personaggi")) return ICONS.personaggi;
+    if (hrefPath.includes("npc--and--menzionati")) return ICONS.npc;
+    if (hrefPath.includes("/fazioni")) return ICONS.fazioni;
+    if (hrefPath.includes("/mappe")) return ICONS.mappe;
+    if (hrefPath.includes("concetti-chiave")) return ICONS.concetti;
+    if (hrefPath.includes("/motives")) return ICONS.motives;
+    if (hrefPath.includes("eventi-importanti")) return ICONS.eventi;
+    if (hrefPath.includes("sintesi-patch")) return ICONS.sintesi;
+    if (hrefPath.includes("post-ufficiali")) return ICONS.post;
+    if (hrefPath.includes("multimedia")) return ICONS.media;
+    return ICONS.folder;
+  }
+
+  function enhanceNavIconsAndGroups(explorerUl) {
+    const links = explorerUl.querySelectorAll(":scope > li > .folder-container a.folder-button");
+    for (const link of links) {
+      if (link.querySelector(".sp-nav-icon")) continue;
+      let path = "/";
+      try {
+        path = new URL(link.getAttribute("href") || "/", window.location.origin).pathname.toLowerCase();
+      } catch {}
+      link.insertAdjacentHTML("afterbegin", pickNavIcon(path));
+    }
+
+    if (!explorerUl.querySelector(".sp-nav-group-lore")) {
+      const loreLbl = document.createElement("li");
+      loreLbl.className = "sp-nav-group-label sp-nav-group-lore";
+      loreLbl.textContent = "Lore";
+      explorerUl.appendChild(loreLbl);
+    }
+    if (!explorerUl.querySelector(".sp-nav-group-archivio")) {
+      const archLbl = document.createElement("li");
+      archLbl.className = "sp-nav-group-label sp-nav-group-archivio";
+      archLbl.textContent = "Media e Social";
+      explorerUl.appendChild(archLbl);
+    }
+  }
+
   function syncActiveTopFolders(explorerUl, currentPath) {
     const items = explorerUl.querySelectorAll(":scope > li:not(.nav-home-item) > .folder-container");
     for (const container of items) {
@@ -107,7 +164,19 @@ export default function SocialLinks(props: QuartzComponentProps) {
     }
   }
 
+  function replaceBrandWithChibi() {
+    const brandLink = document.querySelector(".sidebar.left > .page-title a");
+    if (!brandLink || brandLink.querySelector(".sp-brand-chibi")) return;
+    const base = (document.body?.dataset?.basepath || "").replace(/\\/+$/, "");
+    const src = (base ? base : "") + "/static/chibi/detective-camera.png";
+    brandLink.classList.add("sp-brand-chibi-link");
+    brandLink.setAttribute("aria-label", "silveriumdb — Torna alla Home");
+    brandLink.setAttribute("title", "silveriumdb — Torna alla Home");
+    brandLink.innerHTML = '<img src="' + src + '" alt="silveriumdb" class="sp-brand-chibi" />';
+  }
+
   function ensureHomeNav() {
+    replaceBrandWithChibi();
     const explorerUl = document.querySelector(".explorer ul.explorer-ul");
     if (!explorerUl) return;
 
@@ -128,6 +197,7 @@ export default function SocialLinks(props: QuartzComponentProps) {
         }
       }
       syncActiveTopFolders(explorerUl, p);
+      enhanceNavIconsAndGroups(explorerUl);
       return;
     }
 
@@ -136,15 +206,17 @@ export default function SocialLinks(props: QuartzComponentProps) {
     homeLi.innerHTML = \`
       <div class="folder-container \${isHome ? "is-active" : ""}">
         <a href="/" class="folder-button nav-home-link \${isHome ? "active" : ""}">
-          <span>Home</span>
+          \${ICONS.home}<span>Home</span>
         </a>
       </div>
     \`;
 
     explorerUl.insertBefore(homeLi, explorerUl.firstChild);
     syncActiveTopFolders(explorerUl, p);
+    enhanceNavIconsAndGroups(explorerUl);
   }
 
+  replaceBrandWithChibi();
   document.addEventListener("nav", ensureHomeNav);
   document.addEventListener("render", ensureHomeNav);
   if (document.readyState === "loading") {
