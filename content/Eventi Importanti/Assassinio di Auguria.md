@@ -25,4 +25,4 @@ Dopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara co
 
 
 ###### Tags
-#queenauguria #queenassassination #proiettile #marchio #umi
+#queenauguria #queenassassination #bullet #marchio #umi

@@ -10,6 +10,6 @@ Le strutture sotterranee dell'inceneritore, situato in periferia, sono collegate
 
 ![[Incinerator Abyss.jpg]]
 
-Tags
+###### Tags
 
-#incinerator #crematorio #cinderellacase #cinderella 
+#crematorium #cinderellacase #cinderella 

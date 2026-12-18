@@ -22,7 +22,7 @@ Grandi aspettative
 ![[Tinsley Profile Art.webp]]
 
 ###### Tags
-#ozschoolofmetallurgy #tinsley #starstudent
+#ozschoolofmetallurgy #tinsley 
 
 *Data di creazione:*
 2026-11-18 12:06

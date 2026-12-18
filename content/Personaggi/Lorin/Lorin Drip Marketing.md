@@ -24,4 +24,4 @@ Un ispettore capo degno della vostra fiducia: un’anima buona, sempre in movime
 ![[Lorin Profile Art.jpg]]
 
 ###### Tags
-#riverconstabulary #lorin #chiefinspector
+#riverconstabulary #lorin

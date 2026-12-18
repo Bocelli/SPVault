@@ -20,4 +20,4 @@ Immagini
 ![[Firtho Profile Art.jpg]]
 
 Tags
-#firtho #doctor #thecornerclinic #stats 
+#firtho #thecornerclinic #stats

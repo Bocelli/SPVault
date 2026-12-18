@@ -11,15 +11,36 @@
   "user_scripts_folder": "",
   "folder_templates": [
     {
-      "folder": "/",
+      "folder": "content/Post Ufficiali",
       "template": "Template/Modello Base.md"
+    },
+    {
+      "folder": "content/Motives",
+      "template": "Template/Modello Base.md"
+    },
+    {
+      "folder": "/",
+      "template": "Template/Modello Tags.md"
     }
   ],
   "file_templates": [],
   "syntax_highlighting": true,
   "syntax_highlighting_mobile": false,
-  "enabled_templates_hotkeys": [],
+  "enabled_templates_hotkeys": [
+    "Template/Modello Tags.md",
+    "Template/Modello Base.md"
+  ],
   "startup_templates": [],
   "intellisense_render": "1",
-  "ignore_folders_on_creation": []
+  "ignore_folders_on_creation": [
+    {
+      "folder": "content/Sintesi Patch"
+    },
+    {
+      "folder": "content/_Multimedia"
+    },
+    {
+      "folder": "content/Post Ufficiali/Calendario"
+    }
+  ]
 }

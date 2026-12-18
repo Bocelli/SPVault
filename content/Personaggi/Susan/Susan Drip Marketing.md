@@ -19,4 +19,4 @@ Una messaggera silenziosa, un uccello meccanico che reca ordini. Fedele ai desid
 ![[Susan Drip Marketing.jpg]]![[Susan Profile Art.jpg|640]]
 
 ###### Tags
-#susan #messenger #umi 
+#susan #umi

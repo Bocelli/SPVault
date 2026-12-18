@@ -15,4 +15,4 @@ Rispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche,
 
 
 ###### Tags
-#italia #gravelkin #highpeers
+#gravelkin #highpeers

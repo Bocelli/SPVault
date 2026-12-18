@@ -18,4 +18,4 @@ Giovane giornalista nato negli strati più umili della società, è un uomo ambi
 ![[Grimm Profile Art.jpg]]
 
 ###### Tags
-#grimm #journalist #stats 
+#grimm #stats

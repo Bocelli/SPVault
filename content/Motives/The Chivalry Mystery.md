@@ -16,5 +16,5 @@ Un cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane do
 
 ![](https://x.com/SilverPalace_EN/status/2116017248725086680)
 
-Tags
-#gratia #airshipincident
+###### Tags
+#gratia #queenassassination
