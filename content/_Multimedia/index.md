@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (224 file in 29 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (255 file in 30 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -840,6 +840,135 @@ Raccolta organizzata dei file multimediali presenti nel database (224 file in 29
     <a href="/_multimedia/post-ufficiali-festività/halloween-2026.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/post-ufficiali-festività/halloween-2026.jpg" alt="Halloween 2026.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Halloween 2026.jpg">Halloween 2026.jpg</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Quest/Cynthia</span><span class="sp-media-count">31 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/quest/cynthia/morgue-street-1797617605990.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/morgue-street-1797617605990.webp" alt="Morgue Street-1797617605990.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Morgue Street-1797617605990.webp">Morgue Street-1797617605990.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613008358.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613008358.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613008358.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613008358.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613008358.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613008360.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613008360.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613008360.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613008360.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613008360.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613139036.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613139036.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613139036.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613139036.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613139036.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613172798.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613172798.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613172798.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613172798.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613172798.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613268822.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613268822.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613268822.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613268822.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613268822.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613753046.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797613753046.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797613753046.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797613753046.webp">The New Moon&#x27;s Secret Friends (Quest)-1797613753046.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614503447.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614503447.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614503447.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614503447.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614503447.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614525935.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614525935.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614525935.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614525935.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614525935.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614715693.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614715693.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614715693.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614715693.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614715693.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614724302.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614724302.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614724302.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614724302.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614724302.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614821427.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614821427.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614821427.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614821427.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614821427.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614845696.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614845696.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614845696.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614845696.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614845696.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614990902.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797614990902.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797614990902.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797614990902.webp">The New Moon&#x27;s Secret Friends (Quest)-1797614990902.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615318386.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615318386.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797615318386.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797615318386.webp">The New Moon&#x27;s Secret Friends (Quest)-1797615318386.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615569603.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615569603.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797615569603.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797615569603.webp">The New Moon&#x27;s Secret Friends (Quest)-1797615569603.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615580430.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615580430.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797615580430.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797615580430.webp">The New Moon&#x27;s Secret Friends (Quest)-1797615580430.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615778105.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615778105.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797615778105.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797615778105.webp">The New Moon&#x27;s Secret Friends (Quest)-1797615778105.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615785172.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797615785172.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797615785172.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797615785172.webp">The New Moon&#x27;s Secret Friends (Quest)-1797615785172.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616077234.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616077234.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616077234.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616077234.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616077234.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616084327.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616084327.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616084327.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616084327.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616084327.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616095188.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616095188.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616095188.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616095188.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616095188.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616128047.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616128047.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616128047.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616128047.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616128047.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616173086.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616173086.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616173086.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616173086.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616173086.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616338349.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616338349.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616338349.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616338349.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616338349.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616346305.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616346305.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616346305.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616346305.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616346305.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616517567.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616517567.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616517567.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616517567.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616517567.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616517568.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797616517568.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797616517568.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797616517568.webp">The New Moon&#x27;s Secret Friends (Quest)-1797616517568.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617137644.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617137644.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797617137644.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797617137644.webp">The New Moon&#x27;s Secret Friends (Quest)-1797617137644.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617147105.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617147105.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797617147105.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797617147105.webp">The New Moon&#x27;s Secret Friends (Quest)-1797617147105.webp</div>
+    </a>
+    <a href="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617160069.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/cynthia/the-new-moon's-secret-friends-(quest)-1797617160069.webp" alt="The New Moon&#x27;s Secret Friends (Quest)-1797617160069.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The New Moon&#x27;s Secret Friends (Quest)-1797617160069.webp">The New Moon&#x27;s Secret Friends (Quest)-1797617160069.webp</div>
     </a>
   </div>
 </details>

@@ -7,7 +7,7 @@
 ![[Gravelkin Live 4.webp]]
 
 
-Distretto a valle lungo il fiume che scorre verso il nord di #highpeers 
+Distretto a valle lungo il fiume che scorre verso il nord di [[High Peers]]
 che viene ancora usato come mezzo di trasporto da molti.
 
 Rispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche, che la inquinano in misura notevole.
@@ -15,4 +15,4 @@ Rispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche,
 
 
 ###### Tags
-#italia #gravelkin
+#italia #gravelkin #highpeers

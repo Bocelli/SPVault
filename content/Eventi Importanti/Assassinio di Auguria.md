@@ -1,4 +1,4 @@
-[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con #umi sulla [[Evermore]]
+[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con [[UMI]] sulla [[Evermore]]
 
 ![[Assassinio di Auguria-1797327462389.webp|493]]
 
@@ -25,4 +25,4 @@ Dopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara co
 
 
 ###### Tags
-#queenauguria #queenassassination #proiettile #marchio
+#queenauguria #queenassassination #proiettile #marchio #umi

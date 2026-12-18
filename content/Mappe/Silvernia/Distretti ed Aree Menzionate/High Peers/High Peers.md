@@ -12,8 +12,8 @@
 
 ![[High Peers live 7.webp]]
 
-Distretto dell'arte e della Nobiltà di #silvernia 
+Distretto dell'arte e della Nobiltà di [[Silvernia]] 
 è la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.
-I residenti sono appassionati di #arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.
+I residenti sono appassionati di arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.
 ###### Tags
-#highpeers #arte 
+#highpeers #arte #silvernia

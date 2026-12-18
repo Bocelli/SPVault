@@ -2002,6 +2002,110 @@ body[data-slug="tag/index"] article h3 + ul li a:hover {
   color: var(--secondary);
 }
 
+.sp-backlink-item {
+  background: var(--light);
+  border: 1px solid var(--gray);
+  border-radius: 7px;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.sp-backlink-item:hover,
+.sp-backlink-item.is-open {
+  border-color: var(--secondary);
+}
+
+.sp-backlink-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.45rem 0.65rem 0.45rem 0.85rem;
+}
+
+.sp-backlink-title-link {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--dark) !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sp-backlink-title-link:hover {
+  color: var(--secondary) !important;
+}
+
+.sp-backlink-toggle {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 5px;
+  border: 1px solid var(--gray);
+  background: var(--lightgray);
+  color: var(--darkgray);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.sp-backlink-toggle:hover,
+.sp-backlink-item.is-open .sp-backlink-toggle {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+.sp-backlink-chevron {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.sp-backlink-item.is-open .sp-backlink-chevron {
+  transform: rotate(180deg);
+}
+
+.sp-backlink-snippets {
+  border-top: 1px solid var(--gray);
+  background: var(--lightgray);
+  padding: 0.55rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.sp-backlink-snippets[hidden] {
+  display: none !important;
+}
+
+.sp-backlink-quote {
+  margin: 0 !important;
+  padding-left: 0.6rem;
+  border-left: 2px solid var(--secondary);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--darkgray);
+}
+
+.sp-backlink-hl {
+  background: var(--highlight);
+  color: var(--dark);
+  font-weight: 600;
+  padding: 0 0.2rem;
+  border-radius: 3px;
+}
+
 /* ========================================================
    5. STRUTTURA INTERNA NOTE (ETICHETTE SEZIONI & IMMAGINI)
    ======================================================== */

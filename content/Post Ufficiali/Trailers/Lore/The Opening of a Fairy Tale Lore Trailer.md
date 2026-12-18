@@ -30,8 +30,8 @@ Da subito l'idea di come le storie abbiano meccanismi deterministici, eventi pre
 ==Come formiche, dimenticate e abbandonate... eppure custodi di vasi imperituri che giocano il tutto per tutto in un'unica mossa.==
 ==Ridotte in cenere, poi plasmate di nuovo. ==
 
-Riferimento a Cinderella. Il riferimento alle formiche dimenticate è la sua condizione di schiavitù e povertà, mentre lo "stake all" è il come è servito un avvenimento dove viene messo tutto in gioco per cambiare le cose. 
-è interessante come a differenza di tutte le altre fiabe, lei non ha una coppia di aggettivi in contrasto, ma un avvenimento avvenuto completamente diverso, non c'è più la "fata" che la aiuta, ma una rinascita violenta. #cinderella 
+Riferimento a [[Cinderella]]. Il riferimento alle formiche dimenticate è la sua condizione di schiavitù e povertà, mentre lo "stake all" è il come è servito un avvenimento dove viene messo tutto in gioco per cambiare le cose. 
+è interessante come a differenza di tutte le altre fiabe, lei non ha una coppia di aggettivi in contrasto, ma un avvenimento avvenuto completamente diverso, non c'è più la "fata" che la aiuta, ma una rinascita violenta.
 
 > [!quote]
 > Beneath the briar blooms the longed-for dream.
@@ -40,7 +40,7 @@ Riferimento a Cinderella. Il riferimento alle formiche dimenticate è la sua con
 ==Sotto i rovi sboccia il sogno tanto agognato.==
 ==Avanza nella notte serena... Sono immacolate, sono peccaminose.==
 
-Riferimento alla bella addormentata nel bosco #sleepingbeauty 
+Riferimento alla Bella Addormentata nel Bosco
 con i rovi che la avvolgono ed il sonno profondo in cui è caduta.
 Gli aggettivi usati sono l'essere immacolata e peccaminosa, una specie di scontro tra l'essere perfetti ma allo stesso tempo qualcosa che induce al peccato (le azioni della strega)
 
@@ -52,7 +52,7 @@ They are ardent, they are callous.
 ==Discendenti della libertà, portate dal vento e dalle ali, paradigma di un sogno perfetto.==
 ==Sono ardenti, sono spietate.==
 
-Riferimento a #peterpan 
+Riferimento a Peter Pan
 il sogno perfetto è praticamente l'eterna giovinezza.
 Indicare peter pan come Ardenti e Spietati sono gli aggettivi per indicare che sono appassionati (giovani, pieni di vita) ma anche indifferenti a ciò che avviene a tutti gli altri
 
@@ -63,7 +63,7 @@ They are fervent, they are wary.
 ==Viaggiatrici giunte da lontano, portatrici di miraggi d'oro e nettare.==
 ==Sono ferventi(entusiasti), sono guardinghe (prudenti).==
 
-riferimento al #thehappyprince 
+riferimento al Principe Felice (The Happy Prince)
 I viaggiatori da lontano rappresentano la rodine in viaggio verso l'egitto, ed i miraggi d'oro sono la statua ricoperta d'oro del principe.
 Il concetto è che la ricchezza presente sulla statua del principe è una copertura della miseria che c'è dietro.
 L'essere ferventi è la caratteristica della rondine quando inizia il suo viaggio per donare ai poveri, ma l'essere prudenti è l'avere dubbi su ciò che si fa, soprattutto considerato al sacrificio finale che porta.
@@ -74,7 +74,7 @@ A mirror of ambition, where truth is judged by fallacy. They are duplicitous, th
 
 ==Uno Specchio dell'ambizione, dove la verità è misurata dall'inganno. Sono "doppia" (false/ingannevoli) sono diafane(trasparenti/eterei/pallida).==
 
-riferimento a #snowwhite 
+riferimento a Biancaneve (Snow White)
 Lo specchio è quello della regina che la riflette.
 L'essere doppio/ingannevole è l'aggettivo per la regina che si maschera, l'essere diafane sono tutti i possibili aggettivi per biancaneve
 
@@ -84,7 +84,7 @@ The crucible of cornered beasts, where art and blood wager life. They are exquis
 
 ==Crogiolo di bestie messe all'angolo, dove l'arte e il sangue scommettono la vita. Sono squisite(raffinate), sono sanguinarie.==
 
-riferimento a #beautyandthebeast 
+riferimento a La Bella e la Bestia (Beauty and the Beast)
 Bestie messe all'angolo fa riferimento alla maledizione, ed alla storia della bestia tra arte e la maledizione stessa.
 L'essere raffinati è l'indicatore dell'aristocrazie ma anche della bontà nascosta dietro la bestia, l'essere sanguinari allo stesso tempo è la corruzione di questa.
 
@@ -95,7 +95,7 @@ They are supple, they are incisive.
 ==Un'armatura senza volto, poiché le parole celano pericoli pari a zanne scoperte.==
 ==Sono flessibili, sono taglienti.==
 
-riferimento a #littleredridinghood 
+riferimento a Cappuccetto Rosso (Little Red Riding Hood)
 Parole e Zanne portano gli stessi pericoli (il lupo che mente/divora la nonna)., ed entrambi gli aggettivi parlano del lupo questa volta, come se il protagonista fosse sempre stato lui, è sia bravo con le parole, che spietato.
 
 > [!quote]
@@ -105,7 +105,7 @@ They love you, they loathe you.
 ==E quella storia, narrata un tempo — nata per te, e che per te muore.==
 ==Ti amano, ti detestano.==
 
-riferimento a #thelittlemermaid 
+riferimento a La Sirenetta (The Little Mermaid)
 Parla del sacrificio per un'altra persona (la sirenetta verso il principe), che lei ha cambiato la sua forma (nata per) ed è morta piuttosto che fargli del male trasformandosi in schiuma di mare (muore per)
 L'aggettivo anche parla al principe, la sirenetta lo ama ma allo stesso tempo lo odia per il tradimento ed il rifiuto
 
