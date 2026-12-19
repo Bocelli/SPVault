@@ -1,6 +1,10 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+html,
+body {
+  overflow-x: clip !important;
+}
 
 footer {
   ul {
@@ -813,6 +817,30 @@ body[data-slug="personaggi"] .section-ul {
   }
 }
 
+@media (min-width: 801px) and (max-width: 1050px) {
+  .page:not([data-frame="minimal"]) > #quartz-body {
+    grid-template-columns: 235px minmax(0, 1fr) !important;
+    column-gap: 1.5rem !important;
+    padding: 0 1.25rem !important;
+  }
+
+  .sidebar.left {
+    width: 235px !important;
+    min-width: 235px !important;
+    max-width: 235px !important;
+    padding: 1.75rem 1rem 1.5rem 0 !important;
+  }
+
+  .sp-hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sp-roster-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.9rem;
+  }
+}
+
 /* ========================================================
    GRIGLIA A SCHEDE / RIQUADRI PER LE PAGINE CARTELLE (PAGE-LISTING)
    ======================================================== */
@@ -1283,18 +1311,32 @@ body[data-slug="personaggi"] .section-ul {
      OVERLAY MENU APERTO (DRAWER) SU MOBILE:
      RISOLUZIONE SOVRAPPOSIZIONE E SPAZIATURA PULITA
      ======================================================== */
+  /* Quando il menù è chiuso o in caricamento resta nascosto subito */
+  .explorer.collapsed > .explorer-content,
+  .explorer:has(> .mobile-explorer.hide-until-loaded) > .explorer-content {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+
   /* Quando il menù è aperto */
+  .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
+    transform: none !important;
+  }
+
   .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .explorer-content {
     position: fixed !important;
     inset: 0 !important;
-    width: 100vw !important;
+    width: 100% !important;
+    max-width: 100% !important;
     height: 100dvh !important;
     max-height: 100dvh !important;
     z-index: 100000 !important;
     background: var(--light) !important;
-    padding: 5rem 1.25rem 2.5rem 1.25rem !important;
+    padding: 4.5rem 1.25rem 2.5rem 1.25rem !important;
     box-sizing: border-box !important;
     overflow-y: auto !important;
+    overflow-x: hidden !important;
     -webkit-overflow-scrolling: touch !important;
     transform: translateX(0) !important;
     visibility: visible !important;
@@ -1552,6 +1594,23 @@ body[data-slug="personaggi"] .section-ul {
 
 .sp-lightbox.active .sp-lightbox-container {
   transform: scale(1) !important;
+}
+
+.sp-lightbox-container.is-tall-scroll {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  justify-content: flex-start !important;
+  padding: 0.5rem 0 !important;
+  max-height: 92vh !important;
+}
+
+.sp-lightbox-container.is-tall-scroll #sp-lightbox-img {
+  width: 100% !important;
+  max-width: min(1160px, 86vw) !important;
+  max-height: none !important;
+  height: auto !important;
+  border: none !important;
+  border-radius: 0 !important;
 }
 
 #sp-lightbox-img {
@@ -2380,6 +2439,29 @@ article .markdown-preview-view p:has(> img:only-child) img {
   border: 1px solid var(--gray) !important;
 }
 
+/* Sintesi Patch (diagrammi Excalidraw convertiti): visibili subito a piena larghezza senza riquadro */
+body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child) img,
+body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(img ~ img) > img,
+body[data-slug^="sintesi-patch/"] article .markdown-preview-view img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  border: none !important;
+  border-radius: 0 !important;
+  margin: 0.35rem 0 1rem 0 !important;
+  box-shadow: none !important;
+}
+
+body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
+body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
+  display: block !important;
+  width: 100% !important;
+  margin: 0.35rem 0 1rem 0 !important;
+}
+
 /* ========================================================
    6. RIFINITURE MOBILE CARD LIST & BANNER
    ======================================================== */
@@ -3170,6 +3252,30 @@ blockquote.twitter-tweet.external-embed.twitter p {
 .sp-404-home-btn:hover {
   border-color: var(--secondary);
   background: var(--highlight);
+}
+
+@media (max-width: 600px) {
+  .sp-search-chibi-hint,
+  .sp-empty-state {
+    gap: 0.75rem;
+    padding: 0.75rem 0.9rem;
+  }
+
+  .sp-search-chibi-img,
+  .sp-empty-chibi {
+    width: 48px;
+    height: 48px;
+  }
+
+  .sp-404-wrap {
+    margin: 1.5rem auto;
+    padding: 2rem 1.15rem;
+    box-sizing: border-box;
+  }
+
+  .sp-translation-box {
+    padding: 0.65rem 0.85rem !important;
+  }
 }
 
 
