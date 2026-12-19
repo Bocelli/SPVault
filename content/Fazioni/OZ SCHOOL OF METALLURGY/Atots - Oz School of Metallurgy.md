@@ -9,6 +9,6 @@ L'istituto è specializzato nello studio del Silverium e ha formato numerosi e s
 ###### Immagini e Link
 ![[Oz School of Metallurgy Art.webp]]
 ###### Tags
-#ozschoolofmetallurgy #queenmary #silverium 
+#ozschoolofmetallurgy #queenrosemary #silverium 
 *Data di creazione:*
 2026-12-17 09:42

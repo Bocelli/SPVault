@@ -79,7 +79,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
   <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">6</span></a>
   <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">3</span></a>
   <a href="#queenfeliana" class="sp-tag-cloud-pill" data-no-popover="true">#queenfeliana<span class="sp-tag-count">3</span></a>
-  <a href="#queenmary" class="sp-tag-cloud-pill" data-no-popover="true">#queenmary<span class="sp-tag-count">1</span></a>
+  <a href="#queenrosemary" class="sp-tag-cloud-pill" data-no-popover="true">#queenrosemary<span class="sp-tag-count">2</span></a>
   <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">4</span></a>
   <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">4</span></a>
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">8</span></a>
@@ -457,8 +457,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
-### #queenmary
+### #queenrosemary
 - [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
+- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
 
 ### #raven
 - [[Motives/The Love and Death Mystery|The Love and Death Mystery]]
