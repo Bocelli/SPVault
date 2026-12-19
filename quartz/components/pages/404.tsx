@@ -4,12 +4,14 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
   const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`)
   const baseDir = ctx.argv.serve ? "/" : url.pathname
+  const chibiSrc = `${baseDir.replace(/\/+$/, "")}/static/chibi/detective-question.png`
 
   return (
-    <article class="popover-hint">
+    <article class="popover-hint sp-404-wrap">
+      <img src={chibiSrc} alt="" class="sp-404-chibi" />
       <h1>404</h1>
       <p>{i18n(cfg.locale).pages.error.notFound}</p>
-      <a href={baseDir}>{i18n(cfg.locale).pages.error.home}</a>
+      <a href={baseDir} class="sp-404-home-btn">{i18n(cfg.locale).pages.error.home}</a>
       <script
         dangerouslySetInnerHTML={{
           __html: `

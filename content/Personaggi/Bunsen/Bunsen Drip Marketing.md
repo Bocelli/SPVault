@@ -12,7 +12,7 @@ Addetta alla bonifica per conto della United Mining Industry, è considerata una
 ![[Bunsen Profile Art.webp]]
 ###### Tags
 
-#bunsen #twilightmorningstar #umi #sanitiser
+#bunsen #umi 
 
 *Data di creazione:*
 2026-12-07 14:42

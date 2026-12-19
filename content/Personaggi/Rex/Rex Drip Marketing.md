@@ -19,4 +19,4 @@ Un giovane sovrintendente, pronto a intervenire con prontezza nei momenti di cri
 
 ###### Tags
 
-#rex #superintendent #riverconstabulary
+#rex #riverconstabulary

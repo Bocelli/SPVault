@@ -17,4 +17,4 @@ Una cercatrice di conoscenza, una collezionista di segreti, una studiosa oltremo
 ![[Gucia Profile Art.jpg]]
 
 ###### Tags
-#gucia #ivorytower #apprentice #huntersguild
+#gucia #ivorytower #huntersguild

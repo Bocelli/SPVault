@@ -20,4 +20,4 @@ Col passare del tempo, la benevolenza che un tempo gli scorreva nelle vene si è
 ![[Skink Profile Art.jpg|338]]
 
 ###### Tags
-#skink #cragedgers #middensea #strategist
+#skink #cragedgers #middensea

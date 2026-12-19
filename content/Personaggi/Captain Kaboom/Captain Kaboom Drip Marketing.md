@@ -23,4 +23,4 @@ Il Team Kaboom è come un alveare di api operaie, che ronzano instancabili attor
 ![[Captain Kaboom Profile Art.jpg]]
 
 ###### Tags
-#captainkaboom #spinotrodes #technician #bee #teamkaboom  #umi 
+#captainkaboom #spinotrodes #teamkaboom #umi

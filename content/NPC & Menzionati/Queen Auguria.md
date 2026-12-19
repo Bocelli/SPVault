@@ -2,7 +2,7 @@
 
 Regina di [[Silvernia]]
 
-Grazie ad una serie di politiche ed in collaborazione con #umi organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del [[Silverium]]
+Grazie ad una serie di politiche ed in collaborazione con [[UMI]] organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del [[Silverium]]
 
 Questo succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silverium, che porta la nobiltà stessa, ormai abituata a quell'esclusività, a scontrarsi con lei.
 
@@ -10,4 +10,4 @@ Questo succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silveri
 
 
 ###### Tags
-#queenauguria #evermore #royaltyandaristocracy 
+#queenauguria #evermore #royaltyandaristocracy #umi

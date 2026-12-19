@@ -8,4 +8,7 @@ L'obiettivo di questo database è la raccolta di informazioni, documenti, foto e
 Consiglio di utilizzare la **barra di ricerca in alto** o il sistema ad hashtag per la ricerca di contenuti specifici; in generale, cercare la parola che ti interessa ti restituirà subito tutti i risultati collegati.
 
 Tutti i contenuti presenti in questa Web Page sono scritti ed inseriti manualmente tramite Obsidian, e derivano dagli account ufficiali di Silver Palace come [YouTube](https://www.youtube.com/@SilverPalace-Official) e [X](https://x.com/SilverPalace_EN) o direttamente dal gioco, e tutti i crediti dei contenuti di testo e multimediali vanno attribuiti a loro.
+
 **Questo è un progetto amatoriale e non è affiliato a ©Elementa. Tutti i marchi sono di proprietà dei rispettivi titolari.**
+
+Crediti delle icone dei Chibi nel database a https://www.instagram.com/nekonya_chan/

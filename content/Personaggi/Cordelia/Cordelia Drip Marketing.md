@@ -19,4 +19,4 @@ Un’alunna problematica, una ragazza timida, una rosa selvatica, spine comprese
 
 ###### Tags
 
-#cordelia #delinquent #ozschoolofmetallurgy
+#cordelia #ozschoolofmetallurgy

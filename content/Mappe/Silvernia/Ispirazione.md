@@ -8,7 +8,7 @@ Da qui è aumentata anche la richiesta di lavori come quello del Detective.
 ###### Immagini e Link
 ![[Ispirazione Silvernia.webp]]
 ###### Tags
-#vittoriano
+#victorian
 
 *Data di creazione:*
 2026-12-06 22:51

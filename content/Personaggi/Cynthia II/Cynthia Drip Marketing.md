@@ -20,4 +20,4 @@ Piange facilmente, pur sforzandosi sempre di trattenere le lacrime. Sebbene nutr
 ![[Cynthia Profile Art.jpg|435]]
 
 ###### Tags
-#goldbud #cynthia #houseluna #queen #royaltyandaristocracy
+#cynthia #houseluna #queen #royaltyandaristocracy

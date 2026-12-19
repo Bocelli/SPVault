@@ -12,4 +12,4 @@ Gli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sini
 ![](https://www.youtube.com/watch?v=w_ozRoQ4tDQ)
 
 ###### Tags
-#corruzione #rex 
+#corruption #rex 

@@ -23,4 +23,4 @@ In passato si era alleata con il Detective, unita a lui da obiettivi comuni, ma 
 
 ###### Tags
 
-#fableborn #cinderella
+#fableborne #cinderella
