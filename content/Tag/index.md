@@ -41,7 +41,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
   <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">5</span></a>
   <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
   <a href="#gourmetmarket" class="sp-tag-cloud-pill" data-no-popover="true">#gourmetmarket<span class="sp-tag-count">1</span></a>
-  <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">7</span></a>
+  <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">8</span></a>
   <a href="#gravelkin" class="sp-tag-cloud-pill" data-no-popover="true">#gravelkin<span class="sp-tag-count">3</span></a>
   <a href="#grimm" class="sp-tag-cloud-pill" data-no-popover="true">#grimm<span class="sp-tag-count">2</span></a>
   <a href="#grimreaper" class="sp-tag-cloud-pill" data-no-popover="true">#grimreaper<span class="sp-tag-count">1</span></a>
@@ -68,14 +68,14 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
   <a href="#moira" class="sp-tag-cloud-pill" data-no-popover="true">#moira<span class="sp-tag-count">1</span></a>
   <a href="#morgane" class="sp-tag-cloud-pill" data-no-popover="true">#morgane<span class="sp-tag-count">5</span></a>
   <a href="#morguestreet" class="sp-tag-cloud-pill" data-no-popover="true">#morguestreet<span class="sp-tag-count">3</span></a>
-  <a href="#orderofthetide" class="sp-tag-cloud-pill" data-no-popover="true">#orderofthetide<span class="sp-tag-count">1</span></a>
+  <a href="#orderofthetide" class="sp-tag-cloud-pill" data-no-popover="true">#orderofthetide<span class="sp-tag-count">2</span></a>
   <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">5</span></a>
   <a href="#pegasus" class="sp-tag-cloud-pill" data-no-popover="true">#pegasus<span class="sp-tag-count">1</span></a>
   <a href="#peterpan" class="sp-tag-cloud-pill" data-no-popover="true">#peterpan<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
   <a href="#purists" class="sp-tag-cloud-pill" data-no-popover="true">#purists<span class="sp-tag-count">1</span></a>
   <a href="#quartznet" class="sp-tag-cloud-pill" data-no-popover="true">#quartznet<span class="sp-tag-count">1</span></a>
-  <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">11</span></a>
+  <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">12</span></a>
   <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">6</span></a>
   <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">3</span></a>
   <a href="#queenfeliana" class="sp-tag-cloud-pill" data-no-popover="true">#queenfeliana<span class="sp-tag-count">3</span></a>
@@ -90,7 +90,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
   <a href="#royaltyandaristocracy" class="sp-tag-cloud-pill" data-no-popover="true">#royaltyandaristocracy<span class="sp-tag-count">9</span></a>
   <a href="#shadowsend" class="sp-tag-cloud-pill" data-no-popover="true">#shadowsend<span class="sp-tag-count">2</span></a>
   <a href="#silver" class="sp-tag-cloud-pill" data-no-popover="true">#silver<span class="sp-tag-count">1</span></a>
-  <a href="#silverium" class="sp-tag-cloud-pill" data-no-popover="true">#silverium<span class="sp-tag-count">7</span></a>
+  <a href="#silverium" class="sp-tag-cloud-pill" data-no-popover="true">#silverium<span class="sp-tag-count">9</span></a>
   <a href="#silveriumdevice" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumdevice<span class="sp-tag-count">1</span></a>
   <a href="#silveriumlifeforms" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumlifeforms<span class="sp-tag-count">2</span></a>
   <a href="#silvernia" class="sp-tag-cloud-pill" data-no-popover="true">#silvernia<span class="sp-tag-count">5</span></a>
@@ -281,6 +281,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
 ### #gratia
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Order of the Tide|Order of the Tide]]
 - [[Motives/The Chivalry Mystery|The Chivalry Mystery]]
+- [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
 - [[Personaggi/Gratia/Gratia Character Introduction|Gratia Character Introduction]]
 - [[Personaggi/Gratia/Gratia Character Trailer - The Foolish and the Brave/Gratia Trailer Descrizione e Link|Gratia Trailer Descrizione e Link]]
 - [[Personaggi/Gratia/Gratia Drip Marketing|Gratia Drip Marketing]]
@@ -398,6 +399,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 
 ### #orderofthetide
+- [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
 - [[Personaggi/Gratia/Gratia Character Introduction|Gratia Character Introduction]]
 
 ### #ozschoolofmetallurgy
@@ -432,6 +434,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
+- [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
 - [[Personaggi/Gratia/Gratia Character Introduction|Gratia Character Introduction]]
 - [[Personaggi/Gratia/Gratia Drip Marketing|Gratia Drip Marketing]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
@@ -520,10 +523,12 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (106 tag tota
 
 ### #silverium
 - [[Concetti Chiave/Silverium|Silverium]]
+- [[Concetti Chiave/Silverium Steed|Silverium Steed]]
 - [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes|Footnotes]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
+- [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
 - [[Personaggi/Gucia/Gucia Character Introduction|Gucia Character Introduction]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/Dichotomy Beta Test Trailer - Black Knights' Tango|Dichotomy Beta Test Trailer - Black Knights' Tango]]
 

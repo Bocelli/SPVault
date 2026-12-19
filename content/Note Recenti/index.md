@@ -9,6 +9,126 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
 <li class="section-li">
   <div class="section">
     <div class="desc">
+      <h3><a href="/personaggi/gratia/bewildered-bunny-and-mr-horse-(quest)" class="internal">Bewildered Bunny and Mr Horse (Quest)</a></h3>
+    </div>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/queen">queen</a></li><li><a class="internal tag-link" href="/tags/gratia">gratia</a></li><li><a class="internal tag-link" href="/tags/orderofthetide">orderofthetide</a></li><li><a class="internal tag-link" href="/tags/silverium">silverium</a></li></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/npc--and--menzionati/queen's-herald" class="internal">Queen's Herald</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/npc--and--menzionati/moira" class="internal">Moira</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/npc--and--menzionati/baron-barton" class="internal">Baron Barton</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/concetti-chiave/specie/vampiri" class="internal">Vampiri</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/concetti-chiave/specie/arpie" class="internal">Arpie</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/concetti-chiave/silverium-steed" class="internal">Silverium Steed</a></h3>
+    </div>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/silverium">silverium</a></li></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/eventi-importanti/royal-equestrian-tournament" class="internal">Royal Equestrian Tournament</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/personaggi/cynthia-ii/the-new-moon's-secret-friends-(quest)" class="internal">The New Moon's Secret Friends (Quest)</a></h3>
+    </div>
+    <ul class="tags"><li><a class="internal tag-link" href="/tags/cynthia">cynthia</a></li><li><a class="internal tag-link" href="/tags/queenfeliana">queenfeliana</a></li><li><a class="internal tag-link" href="/tags/morguestreet">morguestreet</a></li><li><a class="internal tag-link" href="/tags/guildcrescent">guildcrescent</a></li><li><a class="internal tag-link" href="/tags/royaltyandaristocracy">royaltyandaristocracy</a></li><li><a class="internal tag-link" href="/tags/moira">moira</a></li><li><a class="internal tag-link" href="/tags/cassina">cassina</a></li></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>19/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
+      <h3><a href="/concetti-chiave/specie/werewolf" class="internal">Werewolf</a></h3>
+    </div>
+    <ul class="tags"></ul>
+    <div class="recent-date">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+      <span>18/12/2026</span>
+    </div>
+  </div>
+</li>
+<li class="section-li">
+  <div class="section">
+    <div class="desc">
       <h3><a href="/eventi-importanti/assassinio-di-auguria" class="internal">Assassinio di Auguria</a></h3>
     </div>
     <ul class="tags"><li><a class="internal tag-link" href="/tags/queenauguria">queenauguria</a></li><li><a class="internal tag-link" href="/tags/queenassassination">queenassassination</a></li><li><a class="internal tag-link" href="/tags/bullet">bullet</a></li><li><a class="internal tag-link" href="/tags/marchio">marchio</a></li><li><a class="internal tag-link" href="/tags/umi">umi</a></li></ul>
@@ -60,126 +180,6 @@ Elenco dei contenuti modificati o aggiunti di recente nel database:
       <h3><a href="/motives/the-ordinance-mystery" class="internal">The Ordinance Mystery</a></h3>
     </div>
     <ul class="tags"><li><a class="internal tag-link" href="/tags/corruption">corruption</a></li><li><a class="internal tag-link" href="/tags/rex">rex</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/npc--and--menzionati/queen-feliana" class="internal">Queen Feliana</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/silvernia">silvernia</a></li><li><a class="internal tag-link" href="/tags/queen">queen</a></li><li><a class="internal tag-link" href="/tags/royaltyandaristocracy">royaltyandaristocracy</a></li><li><a class="internal tag-link" href="/tags/queenassassination">queenassassination</a></li><li><a class="internal tag-link" href="/tags/queenfeliana">queenfeliana</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/alf/alf-character-introduction" class="internal">Alf Character Introduction</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/alf">alf</a></li><li><a class="internal tag-link" href="/tags/miss">miss</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/bentham/betham-drip-marketing" class="internal">Betham Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/bentham">bentham</a></li><li><a class="internal tag-link" href="/tags/quartznet">quartznet</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/bunsen/bunsen-drip-marketing" class="internal">Bunsen Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/bunsen">bunsen</a></li><li><a class="internal tag-link" href="/tags/umi">umi</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/captain-kaboom/captain-kaboom-drip-marketing" class="internal">Captain Kaboom Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/captainkaboom">captainkaboom</a></li><li><a class="internal tag-link" href="/tags/spinotrodes">spinotrodes</a></li><li><a class="internal tag-link" href="/tags/teamkaboom">teamkaboom</a></li><li><a class="internal tag-link" href="/tags/umi">umi</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/cinderella/cinderella-drip-marketing" class="internal">Cinderella Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/fableborne">fableborne</a></li><li><a class="internal tag-link" href="/tags/cinderella">cinderella</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/cordelia/cordelia-drip-marketing" class="internal">Cordelia Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/cordelia">cordelia</a></li><li><a class="internal tag-link" href="/tags/ozschoolofmetallurgy">ozschoolofmetallurgy</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/cynthia-ii/cynthia-drip-marketing" class="internal">Cynthia Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/cynthia">cynthia</a></li><li><a class="internal tag-link" href="/tags/houseluna">houseluna</a></li><li><a class="internal tag-link" href="/tags/queen">queen</a></li><li><a class="internal tag-link" href="/tags/royaltyandaristocracy">royaltyandaristocracy</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/feys/feys-acquaintance-intel" class="internal">Feys Acquaintance Intel</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/feys">feys</a></li><li><a class="internal tag-link" href="/tags/miss">miss</a></li></ul>
-    <div class="recent-date">
-      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-      <span>18/12/2026</span>
-    </div>
-  </div>
-</li>
-<li class="section-li">
-  <div class="section">
-    <div class="desc">
-      <h3><a href="/personaggi/feys/feys-drip-marketing" class="internal">Feys Drip Marketing</a></h3>
-    </div>
-    <ul class="tags"><li><a class="internal tag-link" href="/tags/feys">feys</a></li><li><a class="internal tag-link" href="/tags/miss">miss</a></li></ul>
     <div class="recent-date">
       <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7; vertical-align: middle; margin-right: 4px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
       <span>18/12/2026</span>

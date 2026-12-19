@@ -17,7 +17,7 @@ Andiamo ad incontrarla e la troviamo insieme alla sua istruttrice di etichetta r
 ![[The New Moon's Secret Friends (Quest)-1797614525935.webp|579]]
 
 
-Iniziamo facendo un pò di domande alle persone del posto, tra queste troviamo una ragazza amante dei gatti che però non riesce ad aiutarci, in ogni caso Cynthia ci va subito d'accordo per la passione per i gatti in comune, ma l'idea generale è che questa è la prima volta che esce, e per lei è tutto una novità.
+Iniziamo facendo un pò di domande alle persone del posto, tra queste troviamo una ragazza amante dei gatti che però non riesce ad aiutarci, in ogni caso Cynthia ci va subito d'accordo per la passione per i gatti in comune, ma l'idea generale è che questa è la prima volta che esce, e per lei è tutto una novità. Menziona anche una certa [[Cassina]], probabilmente un'altra sua istruttrice/maid?
 
 Moira approfitta sempre per ricordargli di stare in guardia dalla gente comune e di comportarsi a modo.
 
