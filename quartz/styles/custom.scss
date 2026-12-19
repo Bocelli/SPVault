@@ -1360,11 +1360,11 @@ body[data-slug="personaggi"] .section-ul {
   .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .mobile-explorer {
     position: fixed !important;
     top: 1.1rem !important;
-    right: 1.25rem !important;
+    right: 1rem !important;
     z-index: 100001 !important;
-    width: 36px !important;
-    height: 36px !important;
-    border-radius: 50% !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 6px !important;
     background: var(--lightgray) !important;
     border: 1px solid var(--secondary) !important;
     color: var(--secondary) !important;
