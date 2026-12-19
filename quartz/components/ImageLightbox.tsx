@@ -89,9 +89,24 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
     if (!lightbox || currentIndex < 0 || currentIndex >= galleryItems.length) return;
 
     const item = galleryItems[currentIndex];
+    const container = lightbox.querySelector(".sp-lightbox-container");
+    const slug = document.body?.dataset?.slug || "";
+    const isSintesi = slug.startsWith("sintesi-patch/");
+    if (container) {
+      container.classList.toggle("is-tall-scroll", isSintesi);
+    }
     if (lbImg) {
+      lbImg.onload = function() {
+        if (!container) return;
+        const tall = isSintesi || (lbImg.naturalWidth > 0 && lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
+        container.classList.toggle("is-tall-scroll", tall);
+      };
       lbImg.src = item.src;
       lbImg.alt = item.caption || "";
+      if (lbImg.complete && lbImg.naturalWidth > 0 && container) {
+        const tall = isSintesi || (lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
+        container.classList.toggle("is-tall-scroll", tall);
+      }
     }
     if (lbCaption) {
       lbCaption.textContent = (item.caption && item.caption !== "null" && item.caption !== "undefined") ? item.caption : "";
