@@ -772,7 +772,7 @@ body[data-slug="personaggi"] .section-ul {
    - COLONNA CENTRALE ESPANSA PER COPRIRE TUTTO LO SPAZIO A DESTRA
    ======================================================== */
 @media (min-width: 801px) {
-  .page:not([data-frame="minimal"]) > #quartz-body {
+  body:not(.sp-compare-active) .page:not([data-frame="minimal"]) > #quartz-body {
     display: grid !important;
     grid-template-columns: 290px minmax(0, 1fr) !important;
     grid-template-areas:
@@ -818,13 +818,13 @@ body[data-slug="personaggi"] .section-ul {
 }
 
 @media (min-width: 801px) and (max-width: 1050px) {
-  .page:not([data-frame="minimal"]) > #quartz-body {
+  body:not(.sp-compare-active) .page:not([data-frame="minimal"]) > #quartz-body {
     grid-template-columns: 235px minmax(0, 1fr) !important;
     column-gap: 1.5rem !important;
     padding: 0 1.25rem !important;
   }
 
-  .sidebar.left {
+  body:not(.sp-compare-active) .sidebar.left {
     width: 235px !important;
     min-width: 235px !important;
     max-width: 235px !important;
@@ -2897,7 +2897,8 @@ blockquote.twitter-tweet.external-embed.twitter p {
   }
 
   /* Split view attivo: 2 colonne affiancate + sidebar a scomparsa con pulsante Menu */
-  body.sp-compare-active #quartz-body {
+  body.sp-compare-active .page:not([data-frame="minimal"]) > #quartz-body {
+    display: grid !important;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
     grid-template-rows: auto auto !important;
     grid-template-areas:
@@ -2906,18 +2907,22 @@ blockquote.twitter-tweet.external-embed.twitter p {
     column-gap: 1.75rem !important;
     row-gap: 1rem !important;
     max-width: 1680px !important;
+    margin: 0 auto !important;
     padding: 0 2rem 0 4.75rem !important;
+    box-sizing: border-box !important;
   }
 
-  body.sp-compare-active #quartz-body > .center {
+  body.sp-compare-active .page > #quartz-body > .center {
     grid-area: grid-center !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
   }
 
-  body.sp-compare-active #quartz-body > .center .page-header {
+  body.sp-compare-active .page > #quartz-body > .center .page-header {
     margin-top: 2rem !important;
   }
 
-  body.sp-compare-active #quartz-body > .sidebar.left {
+  body.sp-compare-active .page > #quartz-body > .sidebar.left {
     display: none !important;
   }
 
@@ -2946,7 +2951,7 @@ blockquote.twitter-tweet.external-embed.twitter p {
     color: var(--secondary);
   }
 
-  body.sp-compare-active.sp-compare-sidebar-open #quartz-body > .sidebar.left {
+  body.sp-compare-active.sp-compare-sidebar-open .page > #quartz-body > .sidebar.left {
     display: flex !important;
     position: fixed !important;
     top: 0 !important;
@@ -2960,7 +2965,7 @@ blockquote.twitter-tweet.external-embed.twitter p {
     background: var(--light) !important;
     border-right: 1px solid var(--gray) !important;
     box-shadow: 6px 0 28px rgba(0, 0, 0, 0.3) !important;
-    padding: 3.5rem 1.15rem 2rem 1.25rem !important;
+    padding: 2.2rem 1.15rem 2rem 1.25rem !important;
     overflow-y: auto !important;
   }
 
@@ -2972,7 +2977,7 @@ blockquote.twitter-tweet.external-embed.twitter p {
     background: rgba(0, 0, 0, 0.45);
   }
 
-  body.sp-compare-active #quartz-body > .sp-compare-pane {
+  body.sp-compare-active .page > #quartz-body > .sp-compare-pane {
     grid-area: grid-compare !important;
     display: flex !important;
     flex-direction: column !important;

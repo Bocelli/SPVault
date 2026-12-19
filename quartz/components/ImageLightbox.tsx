@@ -73,6 +73,8 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
         dangerouslySetInnerHTML={{
           __html: `
 (function() {
+  if (window.__spLightboxBound) return;
+  window.__spLightboxBound = true;
   let galleryItems = [];
   let currentIndex = -1;
   let touchStartX = 0;

@@ -424,8 +424,8 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
   }
 
   function initPopoverPositionClamp() {
-    if (document.body.dataset.spPopoverClampBound === "1") return;
-    document.body.dataset.spPopoverClampBound = "1";
+    if (window.__spPopoverClampBound) return;
+    window.__spPopoverClampBound = true;
 
     function adjustPopover(el) {
       if (!el || !el.classList.contains("active-popover") || window.innerWidth < 1024) return;
@@ -495,9 +495,12 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     initSearchAndEmptyChibis();
   }
 
-  document.addEventListener("DOMContentLoaded", runEnhancements);
-  document.addEventListener("nav", runEnhancements);
-  document.addEventListener("render", runEnhancements);
+  if (!window.__spDbEnhancementsBound) {
+    window.__spDbEnhancementsBound = true;
+    document.addEventListener("DOMContentLoaded", runEnhancements);
+    document.addEventListener("nav", runEnhancements);
+    document.addEventListener("render", runEnhancements);
+  }
   if (document.readyState !== "loading") {
     runEnhancements();
   }

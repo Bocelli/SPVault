@@ -2,7 +2,7 @@
 configuration:
   pageTitle: silveriumdb
   pageTitleSuffix: ""
-  enableSPA: false
+  enableSPA: true
   enablePopovers: true
   prefetch: viewport
   analytics:
