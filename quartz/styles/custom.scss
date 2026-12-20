@@ -2542,7 +2542,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     flex-direction: row !important;
     align-items: center !important;
     justify-content: space-between !important;
-    padding: 0.6rem 1rem !important;
+    padding: 0.75rem 1rem !important;
     position: sticky !important;
     top: 0 !important;
     z-index: 99 !important;
@@ -2556,19 +2556,28 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
   .sidebar.left > .page-title {
     order: 1 !important;
     margin: 0 !important;
-    line-height: 1.2 !important;
+    padding: 0 !important;
+    height: 40px !important;
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: center !important;
     flex-shrink: 0 !important;
   }
 
   .sidebar.left > .page-title a {
     display: inline-flex !important;
     align-items: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 40px !important;
     background: transparent !important;
   }
 
   .sidebar.left > .page-title .sp-brand-chibi {
-    height: 38px !important;
+    height: 40px !important;
     width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
     display: block !important;
     object-fit: contain !important;
   }
@@ -2605,7 +2614,8 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     display: flex !important;
     align-items: center !important;
     align-self: center !important;
-    flex: 0 0 auto !important;
+    flex: 0 0 32px !important;
+    width: 32px !important;
     height: 32px !important;
     overflow: visible !important;
   }
@@ -2627,6 +2637,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     cursor: pointer !important;
     padding: 0 !important;
     box-sizing: border-box !important;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease !important;
   }
 
   .explorer .mobile-explorer svg {
@@ -2639,7 +2650,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     order: 4 !important;
     width: 100% !important;
     max-width: 100% !important;
-    margin: 0.45rem 0 0 0 !important;
+    margin: 0.5rem 0 0 0 !important;
     box-sizing: border-box !important;
   }
 
@@ -2654,16 +2665,14 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     display: none !important;
   }
 
-  /* Overlay cassetto menu su Mobile */
-  .explorer.collapsed > .explorer-content,
+  /* Overlay cassetto menu su Mobile con apertura smooth e zero salto pulsante */
   .explorer:has(> .mobile-explorer.hide-until-loaded) > .explorer-content {
     display: none !important;
     visibility: hidden !important;
     pointer-events: none !important;
   }
 
-  html:has(.explorer:not(.collapsed) > .mobile-explorer:not(.hide-until-loaded)),
-  body:has(.explorer:not(.collapsed) > .mobile-explorer:not(.hide-until-loaded)) {
+  html:has(.explorer:not(.collapsed) > .mobile-explorer:not(.hide-until-loaded)) {
     overflow: hidden !important;
   }
 
@@ -2671,7 +2680,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     transform: none !important;
   }
 
-  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .explorer-content {
+  .explorer > .explorer-content {
     display: block !important;
     position: fixed !important;
     inset: 0 !important;
@@ -2679,31 +2688,59 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     max-width: 100% !important;
     height: 100dvh !important;
     max-height: 100dvh !important;
+    margin: 0 !important;
     z-index: 100000 !important;
     background: var(--light) !important;
-    padding: 4.5rem 1.25rem 2.5rem 1.25rem !important;
+    padding: 1rem 1.25rem 2.5rem 1.25rem !important;
     box-sizing: border-box !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
-    transform: translateX(0) !important;
-    visibility: visible !important;
+    overscroll-behavior: contain !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translate3d(24px, 0, 0) !important;
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.22s ease,
+      visibility 0s linear 0.28s !important;
+    will-change: transform, opacity;
+  }
+
+  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) > .explorer-content {
     opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translate3d(0, 0, 0) !important;
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.22s ease,
+      visibility 0s linear 0s !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .explorer > .explorer-content {
+      transform: none !important;
+      transition: opacity 0.12s ease !important;
+    }
   }
 
   .explorer-content::before {
     content: "Navigazione Database";
-    display: block !important;
+    display: flex !important;
+    align-items: center !important;
+    min-height: 32px !important;
     font-size: 1.1rem !important;
     font-weight: 700 !important;
     color: var(--dark) !important;
     margin-bottom: 1rem !important;
-    padding-bottom: 0.65rem !important;
+    padding: 0 3rem 0.75rem 0 !important;
     border-bottom: 1px solid var(--gray) !important;
   }
 
   .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .mobile-explorer {
     position: fixed !important;
-    top: 1.05rem !important;
+    top: 1rem !important;
     right: 1rem !important;
     z-index: 100001 !important;
     width: 32px !important;
