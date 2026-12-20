@@ -47,10 +47,10 @@ const CURATED_SECTIONS: Record<string, SectionMeta> = {
     title: "Eventi Importanti",
     description: "Note sugli eventi importanti della trama.",
   },
-  "sintesi-patch": {
+  "storia": {
     order: 63,
-    title: "Sintesi Patch",
-    description: "Sintesi a punti della trama.",
+    title: "Storia",
+    description: "Trama principale e riassunti a capitoli divisi per patch.",
   },
   "concetti-chiave": {
     order: 65,

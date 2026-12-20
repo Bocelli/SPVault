@@ -744,7 +744,7 @@ ul.overflow,
 .explorer ul.explorer-ul > li:has(a[href*="eventi-importanti"]) {
   order: 16 !important;
 }
-.explorer ul.explorer-ul > li:has(a[href*="sintesi-patch"]) {
+.explorer ul.explorer-ul > li:has(a[href*="/storia"]) {
   order: 17 !important;
 }
 .explorer ul.explorer-ul > li:has(a[href*="/post-ufficiali"]) {
@@ -2425,10 +2425,10 @@ article .markdown-preview-view p:has(> img:only-child) img {
   border: 1px solid var(--gray) !important;
 }
 
-/* Sintesi Patch (diagrammi Excalidraw convertiti): visibili subito a piena larghezza senza riquadro */
-body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child) img,
-body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(img ~ img) > img,
-body[data-slug^="sintesi-patch/"] article .markdown-preview-view img {
+/* Storia / diagrammi Excalidraw convertiti: visibili subito a piena larghezza senza riquadro */
+body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child) img,
+body[data-slug^="storia/"] article .markdown-preview-view p:has(img ~ img) > img,
+body[data-slug^="storia/"] article .markdown-preview-view img {
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -2441,8 +2441,8 @@ body[data-slug^="sintesi-patch/"] article .markdown-preview-view img {
   box-shadow: none !important;
 }
 
-body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
-body[data-slug^="sintesi-patch/"] article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
+body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
+body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
   display: block !important;
   width: 100% !important;
   margin: 0.35rem 0 1rem 0 !important;

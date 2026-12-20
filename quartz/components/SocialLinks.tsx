@@ -113,7 +113,7 @@ export default function SocialLinks(props: QuartzComponentProps) {
     if (hrefPath.includes("concetti-chiave")) return ICONS.concetti;
     if (hrefPath.includes("/motives")) return ICONS.motives;
     if (hrefPath.includes("eventi-importanti")) return ICONS.eventi;
-    if (hrefPath.includes("sintesi-patch")) return ICONS.sintesi;
+    if (hrefPath.includes("/storia")) return ICONS.sintesi;
     if (hrefPath.includes("/oggetti")) return ICONS.oggetti;
     if (hrefPath.includes("post-ufficiali")) return ICONS.post;
     if (hrefPath.includes("multimedia")) return ICONS.media;

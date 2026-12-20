@@ -1,9 +1,5 @@
-![[Nightmare 3.webp|387]]
-
-![[Nightmare 2.webp|391]]
-
-![[Nightmare 1.webp|394]]
-
+![[Nightmare 3.webp|261]]![[Nightmare 2.webp|262x147]]
+![[Nightmare 1.webp|261]]
 
 Collective Nightmares Lurk in dark city corners, tainted by the Purists. Strange tears in the fabric of reality that warp familiar streets and buildings into something strange and dangerous
 ###### Traduzione
