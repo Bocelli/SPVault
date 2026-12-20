@@ -113,7 +113,7 @@ export default function SocialLinks(props: QuartzComponentProps) {
     if (hrefPath.includes("concetti-chiave")) return ICONS.concetti;
     if (hrefPath.includes("/motives")) return ICONS.motives;
     if (hrefPath.includes("eventi-importanti")) return ICONS.eventi;
-    if (hrefPath.includes("sintesi-patch")) return ICONS.sintesi;
+    if (hrefPath.includes("/storia")) return ICONS.sintesi;
     if (hrefPath.includes("/oggetti")) return ICONS.oggetti;
     if (hrefPath.includes("post-ufficiali")) return ICONS.post;
     if (hrefPath.includes("multimedia")) return ICONS.media;
@@ -219,43 +219,52 @@ export default function SocialLinks(props: QuartzComponentProps) {
   }
 
   replaceBrandWithChibi();
-  document.addEventListener("nav", ensureHomeNav);
-  document.addEventListener("render", ensureHomeNav);
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", ensureHomeNav);
-  } else {
-    ensureHomeNav();
-  }
-
-  const observer = new MutationObserver(() => {
-    const explorerUl = document.querySelector(".explorer ul.explorer-ul");
-    if (explorerUl && !explorerUl.querySelector(".nav-home-item")) {
-      ensureHomeNav();
+  if (!window.__spSocialLinksBound) {
+    window.__spSocialLinksBound = true;
+    document.addEventListener("nav", ensureHomeNav);
+    document.addEventListener("render", ensureHomeNav);
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", ensureHomeNav);
     }
-  });
 
-  if (document.body) {
-    observer.observe(document.body, { childList: true, subtree: true });
-  } else {
-    document.addEventListener("DOMContentLoaded", () => {
+    const observer = new MutationObserver(() => {
+      const brandLink = document.querySelector(".sidebar.left > .page-title a");
+      if (brandLink && !brandLink.querySelector(".sp-brand-chibi")) {
+        replaceBrandWithChibi();
+      }
+      const explorerUl = document.querySelector(".explorer ul.explorer-ul");
+      if (explorerUl && (!explorerUl.querySelector(".nav-home-item") || !explorerUl.querySelector(".sp-nav-group-lore"))) {
+        ensureHomeNav();
+      }
+    });
+
+    const startObserver = () => {
       if (document.body) {
         observer.observe(document.body, { childList: true, subtree: true });
       }
+    };
+    if (document.body) {
+      startObserver();
+    } else {
+      document.addEventListener("DOMContentLoaded", startObserver);
+    }
+
+    // Delegazione click: se si clicca sullo spazio vuoto del riquadro, attiva il link della cartella
+    document.addEventListener("click", function(e) {
+      const container = e.target.closest(".folder-container");
+      if (!container) return;
+      // Se il click è avvenuto sulla freccia per espandere/collassare, non intervenire
+      if (e.target.closest(".folder-icon")) return;
+
+      const link = container.querySelector("a.folder-button, a.nav-home-link");
+      if (link && e.target !== link && !link.contains(e.target)) {
+        link.click();
+      }
     });
   }
-
-  // Delegazione click: se si clicca sullo spazio vuoto del riquadro, attiva il link della cartella
-  document.addEventListener("click", function(e) {
-    const container = e.target.closest(".folder-container");
-    if (!container) return;
-    // Se il click è avvenuto sulla freccia per espandere/collassare, non intervenire
-    if (e.target.closest(".folder-icon")) return;
-
-    const link = container.querySelector("a.folder-button, a.nav-home-link");
-    if (link && e.target !== link && !link.contains(e.target)) {
-      link.click();
-    }
-  });
+  if (document.readyState !== "loading") {
+    ensureHomeNav();
+  }
 })();
 `,
         }}

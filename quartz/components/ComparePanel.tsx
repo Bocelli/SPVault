@@ -202,7 +202,7 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     titleEl.href = pin.url;
     titleEl.title = "Apri " + pin.title + " a schermo intero";
 
-    if (loadedUrl === pin.url && paneBody.dataset.loaded === "1") {
+    if (loadedUrl === pin.url && paneBody.dataset.loaded === "1" && paneBody.childElementCount > 0) {
       return;
     }
 
@@ -391,38 +391,46 @@ export default function ComparePanel(_props: QuartzComponentProps) {
   }
 
   function bindStaticEvents() {
-    if (document.body.dataset.spCompareBound === "1") return;
-    document.body.dataset.spCompareBound = "1";
+    if (window.__spCompareGlobalBound) return;
+    window.__spCompareGlobalBound = true;
 
-    document.getElementById("sp-compare-hide-btn")?.addEventListener("click", function() {
-      setSplitWanted(false);
-      syncCompareUI();
-    });
+    document.addEventListener("click", function(e) {
+      const target = e.target;
+      if (!(target instanceof Element)) return;
 
-    document.getElementById("sp-compare-clear-btn")?.addEventListener("click", function() {
-      setPin(null);
-      loadedUrl = null;
-      syncCompareUI();
-    });
+      if (target.closest("#sp-compare-hide-btn")) {
+        setSplitWanted(false);
+        syncCompareUI();
+        return;
+      }
 
-    document.getElementById("sp-compare-menu-btn")?.addEventListener("click", function() {
-      document.body.classList.toggle("sp-compare-sidebar-open");
-    });
+      if (target.closest("#sp-compare-clear-btn")) {
+        setPin(null);
+        loadedUrl = null;
+        syncCompareUI();
+        return;
+      }
 
-    document.getElementById("sp-compare-sidebar-backdrop")?.addEventListener("click", function() {
-      document.body.classList.remove("sp-compare-sidebar-open");
-    });
+      if (target.closest("#sp-compare-menu-btn")) {
+        document.body.classList.toggle("sp-compare-sidebar-open");
+        return;
+      }
 
-    document.getElementById("sp-compare-pane-body")?.addEventListener("click", function(e) {
-      const a = e.target.closest('a[href^="#"]');
-      if (!a) return;
-      const hash = a.getAttribute("href");
-      if (!hash || hash === "#") return;
-      const paneBody = document.getElementById("sp-compare-pane-body");
-      const target = paneBody?.querySelector(CSS.escape ? ("#" + CSS.escape(hash.slice(1))) : hash);
-      if (target && paneBody) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (target.closest("#sp-compare-sidebar-backdrop")) {
+        document.body.classList.remove("sp-compare-sidebar-open");
+        return;
+      }
+
+      const paneHash = target.closest('#sp-compare-pane-body a[href^="#"]');
+      if (paneHash) {
+        const hash = paneHash.getAttribute("href");
+        if (!hash || hash === "#") return;
+        const paneBody = document.getElementById("sp-compare-pane-body");
+        const scrollTarget = paneBody?.querySelector(CSS.escape ? ("#" + CSS.escape(hash.slice(1))) : hash);
+        if (scrollTarget && paneBody) {
+          e.preventDefault();
+          scrollTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
       }
     });
 
@@ -441,9 +449,12 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     syncCompareUI();
   }
 
-  document.addEventListener("DOMContentLoaded", initComparePanel);
-  document.addEventListener("nav", initComparePanel);
-  document.addEventListener("render", initComparePanel);
+  if (!window.__spCompareLifecycleBound) {
+    window.__spCompareLifecycleBound = true;
+    document.addEventListener("DOMContentLoaded", initComparePanel);
+    document.addEventListener("nav", initComparePanel);
+    document.addEventListener("render", initComparePanel);
+  }
   if (document.readyState !== "loading") {
     initComparePanel();
   }

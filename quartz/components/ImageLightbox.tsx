@@ -73,6 +73,8 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
         dangerouslySetInnerHTML={{
           __html: `
 (function() {
+  if (window.__spLightboxBound) return;
+  window.__spLightboxBound = true;
   let galleryItems = [];
   let currentIndex = -1;
   let touchStartX = 0;
@@ -91,20 +93,20 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
     const item = galleryItems[currentIndex];
     const container = lightbox.querySelector(".sp-lightbox-container");
     const slug = document.body?.dataset?.slug || "";
-    const isSintesi = slug.startsWith("sintesi-patch/");
+    const isStoryDiagram = slug.startsWith("storia/");
     if (container) {
-      container.classList.toggle("is-tall-scroll", isSintesi);
+      container.classList.toggle("is-tall-scroll", isStoryDiagram);
     }
     if (lbImg) {
       lbImg.onload = function() {
         if (!container) return;
-        const tall = isSintesi || (lbImg.naturalWidth > 0 && lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
+        const tall = isStoryDiagram || (lbImg.naturalWidth > 0 && lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
         container.classList.toggle("is-tall-scroll", tall);
       };
       lbImg.src = item.src;
       lbImg.alt = item.caption || "";
       if (lbImg.complete && lbImg.naturalWidth > 0 && container) {
-        const tall = isSintesi || (lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
+        const tall = isStoryDiagram || (lbImg.naturalHeight > lbImg.naturalWidth * 1.8);
         container.classList.toggle("is-tall-scroll", tall);
       }
     }
