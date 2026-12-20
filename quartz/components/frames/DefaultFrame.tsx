@@ -8,14 +8,15 @@ import DatabaseEnhancements from "../DatabaseEnhancements"
 import ComparePanel from "../ComparePanel"
 import HomeHubCards from "../HomeHubCards"
 import HomePatchCalendar from "../HomePatchCalendar"
+import StoryStepper from "../StoryStepper"
 
 const Header = HeaderConstructor()
 
 /**
- * The default page frame — three-column layout with left sidebar, center
- * content (header + body + afterBody), and right sidebar, followed by a footer.
- *
- * This is the original Quartz layout, extracted from renderPage.tsx.
+ * SilveriumDB Hybrid Frame:
+ * - Persistent scrollable left sidebar with Chibi Home link, Social + Theme toggle, Search, and grouped Explorer menu
+ * - Full-width center workspace (breadcrumbs + title, CharacterBanner, content/listings, StoryStepper)
+ * - Backlinks ("Citato in") placed cleanly below the note/folder content so text & grids keep full width
  */
 export const DefaultFrame: PageFrame = {
   name: "default",
@@ -25,11 +26,14 @@ export const DefaultFrame: PageFrame = {
     beforeBody,
     pageBody: Content,
     afterBody,
-    left,
-    right,
     footer,
+    left,
     sidebars,
   }: PageFrameProps) {
+    const slug = (componentData.fileData.slug ?? "").toLowerCase()
+    const isHome = slug === "index"
+    const isNotFound = slug === "404"
+
     return (
       <>
         <div class="left sidebar" data-sidebar-mode={sidebars?.left ?? "fit"}>
@@ -38,6 +42,7 @@ export const DefaultFrame: PageFrame = {
           ))}
           <SocialLinks {...componentData} />
         </div>
+
         <div class="center">
           <div class="page-header">
             <Header {...componentData}>
@@ -51,23 +56,36 @@ export const DefaultFrame: PageFrame = {
               ))}
             </div>
           </div>
+
           <CharacterBanner {...componentData} />
-          <Content {...componentData} />
-          <HomePatchCalendar {...componentData} />
-          <HomeHubCards {...componentData} />
-          <hr />
-          <div class="page-footer">
-            <BacklinksPanel {...componentData} />
-            {afterBody.map((BodyComponent) => (
-              <BodyComponent {...componentData} />
-            ))}
-          </div>
+
+          {isHome ? (
+            <>
+              <Content {...componentData} />
+              <HomePatchCalendar {...componentData} />
+              <HomeHubCards {...componentData} />
+              <div id="sp-home-citation-slot" class="sp-home-citation-slot"></div>
+            </>
+          ) : (
+            <>
+              <Content {...componentData} />
+              <StoryStepper {...componentData} />
+              {!isNotFound && <BacklinksPanel {...componentData} />}
+            </>
+          )}
+
+          {afterBody.length > 0 && (
+            <>
+              <hr />
+              <div class="page-footer">
+                {afterBody.map((BodyComponent) => (
+                  <BodyComponent {...componentData} />
+                ))}
+              </div>
+            </>
+          )}
         </div>
-        <div class="right sidebar" data-sidebar-mode={sidebars?.right ?? "fit"}>
-          {right.map((BodyComponent) => (
-            <BodyComponent {...componentData} />
-          ))}
-        </div>
+
         {footer.map((FooterComponent) => (
           <FooterComponent {...componentData} />
         ))}

@@ -33,7 +33,7 @@ export default function CharacterBanner({ fileData, allFiles }: QuartzComponentP
   return (
     <div class="sp-char-banner">
       <div class="sp-char-banner-info">
-        <span class="sp-char-banner-eyebrow">Archivio Personaggio</span>
+        <span class="sp-char-banner-eyebrow">Personaggio</span>
         <div class="sp-char-banner-meta">{countLabel}</div>
       </div>
       <div class="sp-char-banner-arts">

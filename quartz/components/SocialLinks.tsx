@@ -1,6 +1,6 @@
-import { QuartzComponent, QuartzComponentProps } from "./types"
+import { QuartzComponentProps } from "./types"
 
-export default function SocialLinks(props: QuartzComponentProps) {
+export default function SocialLinks(_props: QuartzComponentProps) {
   return (
     <div class="sp-social-links">
       <a
@@ -41,7 +41,8 @@ export default function SocialLinks(props: QuartzComponentProps) {
       </a>
       <button
         type="button"
-        class="sp-social-btn darkmode theme-toggle"
+        id="sp-theme-toggle"
+        class="sp-social-btn theme-toggle"
         aria-label="Cambia tema chiaro/scuro"
         title="Cambia tema chiaro/scuro"
       >
@@ -120,15 +121,42 @@ export default function SocialLinks(props: QuartzComponentProps) {
     return ICONS.folder;
   }
 
+  function pickNavOrder(hrefPath) {
+    if (hrefPath === "" || hrefPath === "/") return "0";
+    if (hrefPath.includes("/note-recenti")) return "1";
+    if (hrefPath.includes("/personaggi")) return "10";
+    if (hrefPath.includes("npc--and--menzionati")) return "11";
+    if (hrefPath.includes("/fazioni")) return "12";
+    if (hrefPath.includes("/mappe")) return "13";
+    if (hrefPath.includes("concetti-chiave")) return "14";
+    if (hrefPath.includes("/motives")) return "15";
+    if (hrefPath.includes("eventi-importanti")) return "16";
+    if (hrefPath.includes("/storia")) return "17";
+    if (hrefPath.includes("/oggetti")) return "18";
+    if (hrefPath.includes("post-ufficiali")) return "49";
+    if (hrefPath.includes("multimedia")) return "50";
+    return "20";
+  }
+
   function enhanceNavIconsAndGroups(explorerUl) {
     const links = explorerUl.querySelectorAll(":scope > li > .folder-container a.folder-button");
     for (const link of links) {
-      if (link.querySelector(".sp-nav-icon")) continue;
       let path = "/";
       try {
         path = new URL(link.getAttribute("href") || "/", window.location.origin).pathname.toLowerCase();
       } catch {}
-      link.insertAdjacentHTML("afterbegin", pickNavIcon(path));
+      const parentLi = link.closest("li");
+      if (parentLi && !parentLi.classList.contains("nav-home-item")) {
+        const cleanPath = path.replace(/\\/index\\.html$/i, "").replace(/\\/+$/, "");
+        if (cleanPath === "/tag" || cleanPath.endsWith("/tag") || cleanPath.includes("/dizionario")) {
+          parentLi.style.setProperty("display", "none", "important");
+          continue;
+        }
+        parentLi.style.setProperty("order", pickNavOrder(path), "important");
+      }
+      if (!link.querySelector(".sp-nav-icon")) {
+        link.insertAdjacentHTML("afterbegin", pickNavIcon(path));
+      }
     }
 
     if (!explorerUl.querySelector(".sp-nav-group-lore")) {
@@ -218,6 +246,18 @@ export default function SocialLinks(props: QuartzComponentProps) {
     enhanceNavIconsAndGroups(explorerUl);
   }
 
+  function applyTheme(next) {
+    document.documentElement.setAttribute("saved-theme", next);
+    document.documentElement.classList.remove("theme-dark", "theme-light");
+    document.documentElement.classList.add("theme-" + next);
+    try { localStorage.setItem("theme", next); } catch {}
+    if (document.body) {
+      document.body.classList.remove("theme-dark", "theme-light");
+      document.body.classList.add("theme-" + next);
+    }
+    document.dispatchEvent(new CustomEvent("themechange", { detail: { theme: next } }));
+  }
+
   replaceBrandWithChibi();
   if (!window.__spSocialLinksBound) {
     window.__spSocialLinksBound = true;
@@ -249,15 +289,27 @@ export default function SocialLinks(props: QuartzComponentProps) {
       document.addEventListener("DOMContentLoaded", startObserver);
     }
 
-    // Delegazione click: se si clicca sullo spazio vuoto del riquadro, attiva il link della cartella
+    // Delegazione click su toggle tema e voci della barra laterale:
+    // - #sp-theme-toggle cambia tema con singolo click evitando doppi listener
+    // - clic sulla freccia (.folder-icon) espande/collassa la cartella
+    // - clic sul resto della riga apre la sezione collegata
     document.addEventListener("click", function(e) {
-      const container = e.target.closest(".folder-container");
+      const target = e.target;
+      if (!target || !target.closest) return;
+
+      if (target.closest("#sp-theme-toggle")) {
+        e.preventDefault();
+        const cur = document.documentElement.getAttribute("saved-theme") || "dark";
+        applyTheme(cur === "dark" ? "light" : "dark");
+        return;
+      }
+
+      const container = target.closest(".sidebar.left .explorer .folder-container");
       if (!container) return;
-      // Se il click è avvenuto sulla freccia per espandere/collassare, non intervenire
-      if (e.target.closest(".folder-icon")) return;
+      if (target.closest(".folder-icon")) return;
 
       const link = container.querySelector("a.folder-button, a.nav-home-link");
-      if (link && e.target !== link && !link.contains(e.target)) {
+      if (link && target !== link && !link.contains(target)) {
         link.click();
       }
     });

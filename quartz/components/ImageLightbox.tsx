@@ -157,7 +157,7 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
   function collectArticleGallery(clickedImg) {
     const scope = clickedImg.closest("article, .markdown-rendered, .markdown-preview-view") || document;
     const imgs = Array.from(scope.querySelectorAll("img")).filter((el) => {
-      return !el.closest(".sp-lightbox") && !el.closest(".sp-social-btn") && !el.closest(".sp-roster-card");
+      return !el.closest(".sp-lightbox, .sp-social-btn, .sp-roster-card, .sp-no-lightbox, .sp-empty-state, .sp-search-chibi-hint, .sp-404-wrap");
     });
     const items = imgs.map((el) => ({
       src: el.src,
@@ -225,9 +225,9 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
       return;
     }
 
-    // 1. Clic su immagini all'interno delle note / articoli (esclude la sezione Personaggi dove le immagini fungono da cartella)
+    // 1. Clic su immagini all'interno delle note / articoli (esclude Personaggi e icone Chibi decorative)
     const clickedImg = e.target.closest("article img, .markdown-rendered img, .markdown-preview-view img");
-    if (clickedImg && !clickedImg.closest(".sp-lightbox") && !clickedImg.closest(".sp-social-btn") && !clickedImg.closest(".sp-roster-card")) {
+    if (clickedImg && !clickedImg.closest(".sp-lightbox, .sp-social-btn, .sp-roster-card, .sp-no-lightbox, .sp-empty-state, .sp-search-chibi-hint, .sp-404-wrap")) {
       e.preventDefault();
       e.stopPropagation();
       const { items, idx } = collectArticleGallery(clickedImg);

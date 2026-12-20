@@ -56,30 +56,94 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
   const FOLDER_COUNTS = ${serializedCounts};
 
   function enhanceFolderBadges() {
-    const folderLinks = document.querySelectorAll('.page-listing li.section-li .desc a[href$="/"]');
-    for (const a of folderLinks) {
-      const li = a.closest("li.section-li");
-      const section = a.closest(".section");
-      if (!li || !section || section.querySelector(".sp-folder-badge")) continue;
+    const pageListings = document.querySelectorAll(".page-listing");
+    for (const listing of pageListings) {
+      const folderLinks = listing.querySelectorAll('li.section-li .desc a[href$="/"]');
+      for (const a of folderLinks) {
+        const li = a.closest("li.section-li");
+        const section = a.closest(".section");
+        if (!li || !section || section.querySelector(".sp-folder-badge")) continue;
 
-      let key = "";
-      try {
-        key = decodeURIComponent(new URL(a.href, window.location.origin).pathname)
-          .replace(/^\\/+|\\/+$/g, "")
-          .toLowerCase();
-      } catch {
-        continue;
+        let key = "";
+        try {
+          key = decodeURIComponent(new URL(a.href, window.location.origin).pathname)
+            .replace(/^\\/+|\\/+$/g, "")
+            .toLowerCase();
+        } catch {
+          continue;
+        }
+
+        if (!(key in FOLDER_COUNTS)) continue;
+        const count = FOLDER_COUNTS[key];
+        const badge = document.createElement("span");
+        badge.className = count === 0 ? "sp-folder-badge is-empty" : "sp-folder-badge";
+        badge.textContent = count === 0 ? "Vuota" : (count === 1 ? "1 nota" : count + " note");
+        if (count === 0) {
+          li.classList.add("sp-folder-is-empty");
+        }
+        li.classList.add("is-folder-item");
+        section.appendChild(badge);
       }
 
-      if (!(key in FOLDER_COUNTS)) continue;
-      const count = FOLDER_COUNTS[key];
-      const badge = document.createElement("span");
-      badge.className = count === 0 ? "sp-folder-badge is-empty" : "sp-folder-badge";
-      badge.textContent = count === 0 ? "Vuota" : (count === 1 ? "1 nota" : count + " note");
-      if (count === 0) {
-        li.classList.add("sp-folder-is-empty");
+      // Classifica e separa chiaramente Cartelle da Note dentro una cartella
+      const curSlug = (document.body?.dataset?.slug || "").toLowerCase();
+      const isStoryListing = curSlug.startsWith("storia/");
+      const isRecentListing = curSlug === "note-recenti/index" || curSlug.startsWith("note-recenti/");
+      const lists = Array.from(listing.querySelectorAll("ul.section-ul"));
+      for (const ul of lists) {
+        if (ul.dataset.spGrouped === "1") continue;
+        ul.dataset.spGrouped = "1";
+
+        const items = Array.from(ul.querySelectorAll(":scope > li.section-li"));
+        if (items.length === 0) continue;
+
+        const folders = [];
+        const notes = [];
+        for (const li of items) {
+          const isFolder = Boolean(li.querySelector('.desc a[href$="/"]'));
+          li.classList.add(isFolder ? "is-folder-item" : "is-note-item");
+          if (!isFolder && isStoryListing) {
+            const link = li.querySelector(".desc h3 a");
+            const desc = li.querySelector(".desc h3");
+            const m = /^(\\d+)\\s*-\\s*(.+)$/.exec((link?.textContent || "").trim());
+            if (link && desc && m && !desc.querySelector(".sp-chap-badge")) {
+              const badge = document.createElement("span");
+              badge.className = "sp-chap-badge";
+              badge.textContent = m[1].padStart(2, "0");
+              desc.insertBefore(badge, link);
+              link.textContent = m[2];
+            }
+          }
+          if (isFolder) folders.push(li);
+          else notes.push(li);
+        }
+
+        const noteListClass = (isStoryListing || isRecentListing) ? "is-note-list is-sequence" : "is-note-list is-note-grid";
+
+        if (folders.length > 0 && notes.length > 0) {
+          const folderHead = document.createElement("div");
+          folderHead.className = "sp-listing-subhead";
+          folderHead.textContent = "Cartelle";
+          const folderUl = document.createElement("ul");
+          folderUl.className = "section-ul is-folder-grid";
+          folderUl.dataset.spGrouped = "1";
+          for (const f of folders) folderUl.appendChild(f);
+
+          const noteHead = document.createElement("div");
+          noteHead.className = "sp-listing-subhead";
+          noteHead.textContent = "Note";
+          ul.className = "section-ul " + noteListClass;
+          for (const n of notes) ul.appendChild(n);
+
+          ul.parentNode.insertBefore(folderHead, ul);
+          ul.parentNode.insertBefore(folderUl, ul);
+          ul.parentNode.insertBefore(noteHead, ul);
+        } else if (folders.length > 0) {
+          ul.classList.add("is-folder-grid");
+        } else {
+          ul.className = "section-ul " + noteListClass;
+        }
       }
-      section.appendChild(badge);
     }
   }
 
@@ -186,7 +250,7 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
       const h6s = Array.from(preview.querySelectorAll(":scope > h6"));
       for (const h6 of h6s) {
         const label = (h6.textContent || "").trim().toLowerCase();
-        if (label !== "traduzione" && label !== "translation") continue;
+        if (label !== "traduzione" && label !== "translation" && label !== "fonti e note") continue;
         if (h6.nextElementSibling?.classList.contains("sp-translation-box")) continue;
 
         const nodesToWrap = [];
@@ -260,16 +324,15 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
       }
     }
 
-    // 2. Liste cartelle e Note Recenti (>= 6 voci)
-    const sectionUls = document.querySelectorAll(".page-listing ul.section-ul");
-    for (const ul of sectionUls) {
-      if (ul.closest(".sp-roster-grid")) continue;
-      if (ul.previousElementSibling?.classList.contains("sp-filter-bar")) continue;
-      const items = Array.from(ul.querySelectorAll(":scope > li.section-li"));
+    // 2. Liste cartelle e Note Recenti (>= 6 voci totali in .page-listing)
+    const listings = document.querySelectorAll(".page-listing");
+    for (const listing of listings) {
+      if (listing.querySelector(".sp-filter-bar")) continue;
+      const items = Array.from(listing.querySelectorAll("li.section-li"));
       if (items.length >= 6) {
         const bar = createFilterBar("Filtra in questa sezione...", items.length);
-        ul.parentNode.insertBefore(bar, ul);
-        const empty = attachEmptyState(ul, "Nessuna voce corrisponde al filtro.");
+        listing.insertBefore(bar, listing.firstChild);
+        const empty = attachEmptyState(listing, "Nessuna voce corrisponde al filtro.");
         const input = bar.querySelector("input");
         const counter = bar.querySelector(".sp-filter-counter");
         input.addEventListener("input", () => {
@@ -280,6 +343,15 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
             const match = !q || text.includes(q);
             li.classList.toggle("sp-filter-hidden", !match);
             if (match) shown++;
+          }
+          // Nasconde eventuali intestazioni Cartelle/Note se tutte le voci di quel gruppo sono filtrate
+          for (const ul of listing.querySelectorAll("ul.section-ul")) {
+            const vis = ul.querySelectorAll("li.section-li:not(.sp-filter-hidden)").length;
+            ul.style.display = vis === 0 ? "none" : "";
+            const prev = ul.previousElementSibling;
+            if (prev && prev.classList.contains("sp-listing-subhead")) {
+              prev.style.display = vis === 0 ? "none" : "";
+            }
           }
           counter.textContent = q ? (shown + " / " + items.length) : (items.length + " elementi");
           empty.style.display = shown === 0 ? "block" : "none";
@@ -370,22 +442,36 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     if (!slug || slug === "index" || slug.endsWith("/index") || slug.startsWith("tags/")) return;
 
     const preview = document.querySelector('article[data-quartz-component="ContentPage"] .markdown-preview-view');
-    if (!preview || preview.querySelector(".sp-inline-toc")) return;
+    if (!preview) return;
 
     const headings = Array.from(preview.querySelectorAll("h2[id], h3[id]"));
     if (headings.length < 3) return;
 
-    const toc = document.createElement("details");
-    toc.className = "sp-inline-toc sp-media-group";
     const itemsHtml = headings.map((h) => {
       const level = h.tagName === "H3" ? "is-sub" : "";
-      // Prendi solo il testo visibile senza eventuali svg ancore
       const clone = h.cloneNode(true);
       clone.querySelectorAll("a[role='anchor'], svg").forEach((el) => el.remove());
       const text = (clone.textContent || "").trim();
       return \`<li class="\${level}"><a href="#\${h.id}" data-no-popover="true">\${text}</a></li>\`;
     }).join("");
 
+    const railToc = document.getElementById("sp-rail-toc");
+    if (railToc) {
+      railToc.innerHTML = \`
+        <div class="sp-rail-toc-box">
+          <div class="sp-rail-toc-head">
+            <span>Indice della nota</span>
+            <span class="sp-rail-toc-count">\${headings.length}</span>
+          </div>
+          <ul class="sp-inline-toc-list">\${itemsHtml}</ul>
+        </div>
+      \`;
+      return;
+    }
+
+    if (preview.querySelector(".sp-inline-toc")) return;
+    const toc = document.createElement("details");
+    toc.className = "sp-inline-toc sp-media-group";
     toc.innerHTML = \`
       <summary><span class="sp-media-folder-name">Indice della nota</span><span class="sp-media-count">\${headings.length} sezioni</span></summary>
       <ul class="sp-inline-toc-list">\${itemsHtml}</ul>
@@ -423,9 +509,53 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     }
   }
 
+  function initHomeShowcaseBlocks() {
+    const slug = (document.body?.dataset?.slug || "").toLowerCase();
+    if (slug !== "index") return;
+
+    const preview = document.querySelector("article .markdown-preview-view");
+    if (!preview) return;
+    const staticBase = getStaticPrefix();
+
+    // 1. Riga compatta crediti Chibi con illustrazione dedicata accanto a nekonya_chan
+    const paragraphs = Array.from(preview.querySelectorAll(":scope > p"));
+    const creditP = paragraphs.find((p) => /crediti delle icone dei chibi/i.test(p.textContent || ""));
+    if (creditP && !creditP.querySelector(".sp-chibi-credit-img")) {
+      creditP.classList.add("sp-chibi-credit-row", "sp-no-lightbox");
+      const copyWrap = document.createElement("span");
+      copyWrap.className = "sp-chibi-credit-copy";
+      while (creditP.firstChild) {
+        copyWrap.appendChild(creditP.firstChild);
+      }
+      const img = document.createElement("img");
+      img.src = staticBase + "chibi/detective-idea.png";
+      img.alt = "Chibi Detective";
+      img.className = "sp-chibi-credit-img";
+      img.loading = "eager";
+      creditP.appendChild(img);
+      creditP.appendChild(copyWrap);
+    }
+
+    // 2. Sposta la citazione "Fonti e Note" separata in fondo alla Home (dopo le sezioni)
+    const citationSlot = document.getElementById("sp-home-citation-slot");
+    if (citationSlot) {
+      const h6s = Array.from(preview.querySelectorAll(":scope > h6"));
+      const noteH6 = h6s.find((el) => (el.textContent || "").trim().toLowerCase() === "fonti e note");
+      if (noteH6) {
+        const box = noteH6.nextElementSibling?.classList.contains("sp-translation-box")
+          ? noteH6.nextElementSibling
+          : null;
+        citationSlot.innerHTML = "";
+        citationSlot.appendChild(noteH6);
+        if (box) citationSlot.appendChild(box);
+      }
+    }
+  }
+
   function runEnhancements() {
     enhanceFolderBadges();
     initTranslationBlocks();
+    initHomeShowcaseBlocks();
     initLocalFilter();
     initAutoToc();
     initTwitterEmbeds();
