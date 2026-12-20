@@ -20,30 +20,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Plus Jakarta Sans
+      body: Plus Jakarta Sans
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#FFFFFF"
-        lightgray: "#F4F4F6"
-        gray: "#E4E4E7"
-        darkgray: "#52525B"
-        dark: "#18181B"
-        secondary: "#991B1B"
-        tertiary: "#71717A"
-        highlight: "rgba(153, 27, 27, 0.08)"
-        textHighlight: "rgba(153, 27, 27, 0.15)"
+        light: "#F5F2EA"
+        lightgray: "#ECE7DC"
+        gray: "#D4CDC0"
+        darkgray: "#332E28"
+        dark: "#171411"
+        secondary: "#942A2A"
+        tertiary: "#8B632D"
+        highlight: "rgba(148, 42, 42, 0.08)"
+        textHighlight: "rgba(148, 42, 42, 0.16)"
       darkMode:
-        light: "#0B0D12"
-        lightgray: "#12141A"
-        gray: "#272D38"
-        darkgray: "#A8B3C4"
-        dark: "#F5F7FA"
-        secondary: "#D1DBE8"
-        tertiary: "#F5F7FF"
-        highlight: "rgba(209, 219, 232, 0.10)"
-        textHighlight: "rgba(209, 219, 232, 0.22)"
+        light: "#0C0E13"
+        lightgray: "#141820"
+        gray: "#252B37"
+        darkgray: "#C5CEDB"
+        dark: "#F2F4F8"
+        secondary: "#D4AF6A"
+        tertiary: "#E5C98B"
+        highlight: "rgba(212, 175, 106, 0.10)"
+        textHighlight: "rgba(184, 59, 59, 0.22)"
   links:
     markdownLinkResolution: shortest
   contentIndex:

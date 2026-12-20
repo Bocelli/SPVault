@@ -1,9 +1,10 @@
 import { QuartzComponentProps } from "./types"
 
 /**
- * Option A ("Confronto in basso a destra"): session-only side-by-side note
- * comparison on desktop (>= 1000px) using sessionStorage with zero tracking.
- * Keeps note headers 100% clean by docking controls in a fixed bottom-right pill.
+ * Desktop Compare & Focus Reading Panel:
+ * - "Nascondi Menù" / "Ripristina Menù" button inside .page-header on inner pages (>= 801px; hidden on mobile <= 800px)
+ * - Side-by-side session-only note comparison ("Fissa per confronto") in bottom-right dock (>= 1000px)
+ * - Shared top-left overlay menu trigger (#sp-compare-menu-btn) & quick restore icon (#sp-reader-restore-btn)
  */
 export default function ComparePanel(_props: QuartzComponentProps) {
   return (
@@ -29,6 +30,30 @@ export default function ComparePanel(_props: QuartzComponentProps) {
           <line x1="3" y1="6" x2="21" y2="6"></line>
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        id="sp-reader-restore-btn"
+        class="sp-reader-restore-btn"
+        aria-label="Ripristina Menù"
+        title="Ripristina Menù"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="17"
+          height="17"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <line x1="9" y1="3" x2="9" y2="21"></line>
+          <polyline points="13 9 16 12 13 15"></polyline>
         </svg>
       </button>
 
@@ -73,8 +98,29 @@ export default function ComparePanel(_props: QuartzComponentProps) {
 (function() {
   const PIN_KEY = "sp_compare_pin_v1";
   const OPEN_KEY = "sp_compare_open_v1";
-  const MIN_WIDTH = 1000;
+  const READER_KEY = "sp_reader_mode_v1";
+  const SIDEBAR_MIN_WIDTH = 801;
+  const COMPARE_MIN_WIDTH = 1000;
   let loadedUrl = null;
+
+  const ICON_HIDE_SIDEBAR = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><polyline points="15 15 12 12 15 9"></polyline></svg>';
+  const ICON_SHOW_SIDEBAR = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><polyline points="13 9 16 12 13 15"></polyline></svg>';
+  const ICON_RESTORE_FIXED = '<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><polyline points="13 9 16 12 13 15"></polyline></svg>';
+
+  function ensureShellControls() {
+    const bodyRoot = document.getElementById("quartz-body") || document.body;
+    if (!bodyRoot) return;
+    if (!document.getElementById("sp-reader-restore-btn")) {
+      const r = document.createElement("button");
+      r.type = "button";
+      r.id = "sp-reader-restore-btn";
+      r.className = "sp-reader-restore-btn";
+      r.setAttribute("aria-label", "Ripristina Menù");
+      r.title = "Ripristina Menù";
+      r.innerHTML = ICON_RESTORE_FIXED;
+      bodyRoot.appendChild(r);
+    }
+  }
 
   function normPath(urlStr) {
     try {
@@ -121,8 +167,26 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     } catch {}
   }
 
-  function isDesktop() {
-    return window.innerWidth >= MIN_WIDTH;
+  function isReaderWanted() {
+    try {
+      return sessionStorage.getItem(READER_KEY) === "1";
+    } catch {
+      return false;
+    }
+  }
+
+  function setReaderWanted(val) {
+    try {
+      sessionStorage.setItem(READER_KEY, val ? "1" : "0");
+    } catch {}
+  }
+
+  function hasDesktopSidebar() {
+    return window.innerWidth >= SIDEBAR_MIN_WIDTH;
+  }
+
+  function isCompareDesktop() {
+    return window.innerWidth >= COMPARE_MIN_WIDTH;
   }
 
   function isEligibleNote() {
@@ -131,6 +195,11 @@ export default function ComparePanel(_props: QuartzComponentProps) {
       return false;
     }
     return Boolean(document.querySelector(".center article[data-quartz-component='ContentPage']"));
+  }
+
+  function isInnerPage() {
+    const slug = (document.body?.dataset?.slug || "").toLowerCase();
+    return Boolean(slug) && slug !== "index" && slug !== "404";
   }
 
   function getCurrentTitle() {
@@ -284,6 +353,34 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     syncCompareUI();
   }
 
+  function renderHeaderButton(splitActive, readerActive) {
+    const header = document.querySelector(".center > .page-header");
+    const existing = document.getElementById("sp-header-reader-btn");
+
+    if (!header || !hasDesktopSidebar() || splitActive || !isInnerPage()) {
+      if (existing) existing.remove();
+      if (header) header.classList.remove("has-reader-btn");
+      return;
+    }
+
+    let btn = existing && header.contains(existing) ? existing : null;
+    if (!btn) {
+      if (existing) existing.remove();
+      btn = document.createElement("button");
+      btn.type = "button";
+      btn.id = "sp-header-reader-btn";
+      header.appendChild(btn);
+    }
+
+    btn.className = readerActive ? "sp-header-reader-btn is-active" : "sp-header-reader-btn";
+    btn.title = readerActive ? "Mostra di nuovo il menù laterale" : "Nascondi il menù laterale per leggere a schermo intero";
+    const nextHtml = (readerActive ? ICON_SHOW_SIDEBAR : ICON_HIDE_SIDEBAR) + "<span>" + (readerActive ? "Ripristina Menù" : "Nascondi Menù") + "</span>";
+    if (btn.innerHTML !== nextHtml) {
+      btn.innerHTML = nextHtml;
+    }
+    header.classList.add("has-reader-btn");
+  }
+
   function renderDock() {
     const dock = document.getElementById("sp-compare-dock");
     if (!dock) return;
@@ -291,9 +388,9 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     const pin = getPin();
     const eligible = isEligibleNote();
     const isSelf = Boolean(pin && normPath(pin.url) === normPath(window.location.href));
-    const splitActive = Boolean(pin && !isSelf && isDesktop() && isSplitWanted());
+    const splitActive = Boolean(pin && !isSelf && isCompareDesktop() && isSplitWanted());
 
-    if (!isDesktop() || splitActive || (!pin && !eligible)) {
+    if (!isCompareDesktop() || splitActive || (!pin && !eligible)) {
       dock.classList.remove("visible", "is-idle");
       dock.innerHTML = "";
       return;
@@ -301,7 +398,6 @@ export default function ComparePanel(_props: QuartzComponentProps) {
 
     dock.innerHTML = "";
 
-    // Stato 1: nessuna nota fissata -> pulsante compatto "Fissa per confronto"
     if (!pin) {
       dock.classList.add("visible", "is-idle");
       const btn = document.createElement("button");
@@ -317,6 +413,7 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     }
 
     dock.classList.remove("is-idle");
+    dock.classList.add("visible");
 
     const badge = document.createElement("span");
     badge.className = "sp-compare-dock-badge";
@@ -369,17 +466,18 @@ export default function ComparePanel(_props: QuartzComponentProps) {
       syncCompareUI();
     });
     dock.appendChild(clearBtn);
-
-    dock.classList.add("visible");
   }
 
   function syncCompareUI() {
     const pin = getPin();
     const isSelf = Boolean(pin && normPath(pin.url) === normPath(window.location.href));
-    const shouldShowSplit = Boolean(pin && !isSelf && isDesktop() && isSplitWanted());
+    const shouldShowSplit = Boolean(pin && !isSelf && isCompareDesktop() && isSplitWanted());
+    const shouldShowReader = Boolean(!shouldShowSplit && hasDesktopSidebar() && isInnerPage() && isReaderWanted());
 
     document.body.classList.toggle("sp-compare-active", shouldShowSplit);
-    if (!shouldShowSplit) {
+    document.body.classList.toggle("sp-reader-active", shouldShowReader);
+
+    if (!shouldShowSplit && !shouldShowReader) {
       document.body.classList.remove("sp-compare-sidebar-open");
     }
 
@@ -387,6 +485,7 @@ export default function ComparePanel(_props: QuartzComponentProps) {
       loadPinnedIntoPane(pin);
     }
 
+    renderHeaderButton(shouldShowSplit, shouldShowReader);
     renderDock();
   }
 
@@ -397,6 +496,20 @@ export default function ComparePanel(_props: QuartzComponentProps) {
     document.addEventListener("click", function(e) {
       const target = e.target;
       if (!(target instanceof Element)) return;
+
+      if (target.closest("#sp-header-reader-btn")) {
+        setReaderWanted(!isReaderWanted());
+        document.body.classList.remove("sp-compare-sidebar-open");
+        syncCompareUI();
+        return;
+      }
+
+      if (target.closest("#sp-reader-restore-btn")) {
+        setReaderWanted(false);
+        document.body.classList.remove("sp-compare-sidebar-open");
+        syncCompareUI();
+        return;
+      }
 
       if (target.closest("#sp-compare-hide-btn")) {
         setSplitWanted(false);
@@ -419,6 +532,11 @@ export default function ComparePanel(_props: QuartzComponentProps) {
       if (target.closest("#sp-compare-sidebar-backdrop")) {
         document.body.classList.remove("sp-compare-sidebar-open");
         return;
+      }
+
+      const sidebarLink = target.closest("body.sp-reader-active.sp-compare-sidebar-open .sidebar.left a[href], body.sp-compare-active.sp-compare-sidebar-open .sidebar.left a[href]");
+      if (sidebarLink) {
+        document.body.classList.remove("sp-compare-sidebar-open");
       }
 
       const paneHash = target.closest('#sp-compare-pane-body a[href^="#"]');
@@ -445,6 +563,7 @@ export default function ComparePanel(_props: QuartzComponentProps) {
   }
 
   function initComparePanel() {
+    ensureShellControls();
     bindStaticEvents();
     syncCompareUI();
   }
