@@ -190,7 +190,7 @@ export default function HomePatchCalendar({ fileData }: QuartzComponentProps) {
     <section class="sp-patch-calendar" aria-label={headingTitle}>
       <div class="sp-patch-header">
         <div class="sp-patch-heading-group">
-          <span class="sp-patch-eyebrow">Aggiornamento Attuale</span>
+          <span class="sp-patch-eyebrow">Versione Attuale</span>
           <h2 class="sp-patch-title">{headingTitle}</h2>
         </div>
         <div class="sp-patch-actions">

@@ -94,6 +94,7 @@ header {
     overflow-y: auto !important;
     overflow-x: hidden !important;
     overscroll-behavior: contain !important;
+    scroll-behavior: auto !important;
     scrollbar-width: thin !important;
     scrollbar-color: var(--gray) transparent !important;
   }
@@ -636,6 +637,28 @@ body[data-slug=""] .content-meta {
   color: var(--dark) !important;
 }
 
+/* Riquadro di benvenuto dedicato nella Home */
+body[data-slug="index"] .center > article .markdown-preview-view > blockquote:first-of-type {
+  margin: 0 0 1.05rem 0 !important;
+  padding: 0.95rem 1.2rem !important;
+  background: var(--lightgray) !important;
+  border: 1px solid var(--gray) !important;
+  border-left: 3px solid var(--secondary) !important;
+  border-radius: 0 10px 10px 0 !important;
+}
+
+body[data-slug="index"] .center > article .markdown-preview-view > blockquote:first-of-type > p {
+  margin: 0 !important;
+  font-size: 1.02rem !important;
+  line-height: 1.65 !important;
+  color: var(--dark) !important;
+}
+
+body[data-slug="index"] .center > article .markdown-preview-view > blockquote:first-of-type strong {
+  color: var(--dark) !important;
+  font-weight: 700 !important;
+}
+
 /* Calendario Patch Attuale (Homepage) */
 .sp-patch-calendar {
   margin: 1.35rem 0 1.55rem 0;
@@ -924,7 +947,7 @@ body[data-slug=""] .content-meta {
   margin: 0;
 }
 
-/* Sezione separata Fonti e Note in fondo alla Home (stile traduzioni dei pg) */
+/* Sezione separata Fonti e Crediti in fondo alla Home (stile traduzioni dei pg) */
 .sp-home-citation-slot {
   margin: 1.75rem 0 0.75rem 0;
 }
@@ -946,6 +969,16 @@ body[data-slug=""] .content-meta {
 
 .sp-home-citation-slot > .sp-translation-box {
   margin: 0.35rem 0 0 0 !important;
+}
+
+.sp-home-citation-slot .sp-chibi-credit-row {
+  display: flex !important;
+  width: 100% !important;
+  margin: 0 0 0.85rem 0 !important;
+  padding: 0.55rem 0.85rem !important;
+  background: var(--light) !important;
+  border: 1px solid var(--gray) !important;
+  border-radius: 8px !important;
 }
 
 /* Feed Ultimi Aggiornamenti */
@@ -2704,6 +2737,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     overflow-y: auto !important;
     overflow-x: hidden !important;
     overscroll-behavior: contain !important;
+    scroll-behavior: auto !important;
     opacity: 0 !important;
     visibility: hidden !important;
     pointer-events: none !important;

@@ -250,7 +250,7 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
       const h6s = Array.from(preview.querySelectorAll(":scope > h6"));
       for (const h6 of h6s) {
         const label = (h6.textContent || "").trim().toLowerCase();
-        if (label !== "traduzione" && label !== "translation" && label !== "fonti e note") continue;
+        if (label !== "traduzione" && label !== "translation" && label !== "fonti e note" && label !== "fonti e crediti") continue;
         if (h6.nextElementSibling?.classList.contains("sp-translation-box")) continue;
 
         const nodesToWrap = [];
@@ -518,7 +518,7 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     const staticBase = getStaticPrefix();
 
     // 1. Riga compatta crediti Chibi con illustrazione dedicata accanto a nekonya_chan
-    const paragraphs = Array.from(preview.querySelectorAll(":scope > p"));
+    const paragraphs = Array.from(preview.querySelectorAll("p"));
     const creditP = paragraphs.find((p) => /crediti delle icone dei chibi/i.test(p.textContent || ""));
     if (creditP && !creditP.querySelector(".sp-chibi-credit-img")) {
       creditP.classList.add("sp-chibi-credit-row", "sp-no-lightbox");
@@ -536,11 +536,14 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
       creditP.appendChild(copyWrap);
     }
 
-    // 2. Sposta la citazione "Fonti e Note" separata in fondo alla Home (dopo le sezioni)
+    // 2. Sposta la citazione "Fonti e Crediti" separata in fondo alla Home (dopo le sezioni)
     const citationSlot = document.getElementById("sp-home-citation-slot");
     if (citationSlot) {
       const h6s = Array.from(preview.querySelectorAll(":scope > h6"));
-      const noteH6 = h6s.find((el) => (el.textContent || "").trim().toLowerCase() === "fonti e note");
+      const noteH6 = h6s.find((el) => {
+        const t = (el.textContent || "").trim().toLowerCase();
+        return t === "fonti e crediti" || t === "fonti e note";
+      });
       if (noteH6) {
         const box = noteH6.nextElementSibling?.classList.contains("sp-translation-box")
           ? noteH6.nextElementSibling

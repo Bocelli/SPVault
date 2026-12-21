@@ -170,7 +170,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #ashley
-- [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
+- [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
 - [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
@@ -203,7 +203,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Storia/Patch 1.0/11 - La Fabbrica di Vorsch (United Vermentum Works)|11 - La Fabbrica di Vorsch (United Vermentum Works)]]
 
 ### #bullet
-- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
 
 ### #bunsen
 - [[Motives/The Final Journey Mystery|The Final Journey Mystery]]
@@ -219,8 +219,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 
 ### #cinderella
+- [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
-- [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Burning Stone Mystery|The Burning Stone Mystery]]
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
@@ -232,8 +232,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
 
 ### #cinderellacase
+- [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
-- [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium|Crematorium]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
@@ -403,7 +403,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Storia/Patch 1.0/06 - Post Royal Bank|06 - Post Royal Bank]]
 
 ### #grimm
-- [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
+- [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Motives/The Flashbulb Mystery|The Flashbulb Mystery]]
 - [[NPC & Menzionati/Comparse/Pixy|Pixy]]
 - [[Personaggi/Grimm/Grimm Drip Marketing|Grimm Drip Marketing]]
@@ -487,9 +487,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Personaggi/Alf/Alf Drip Marketing|Alf Drip Marketing]]
 
 ### #marchio
+- [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 - [[Concetti Chiave/Marchio|Marchio]]
-- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
 - [[Storia/Patch 1.0/03 - 3 anni dopo torniamo a Silvernia|03 - 3 anni dopo torniamo a Silvernia]]
 - [[Storia/Patch 1.0/10 - Evan King|10 - Evan King]]
@@ -607,7 +607,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #queenassassination
-- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Motives/The Chivalry Mystery|The Chivalry Mystery]]
 - [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
@@ -618,7 +618,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Storia/Patch 1.0/12 - Il Treno|12 - Il Treno]]
 
 ### #queenauguria
-- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
 - [[Oggetti e Documenti/Manifesti/Un messaggio ai visitatori|Un messaggio ai visitatori]]
@@ -772,10 +772,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[NPC & Menzionati/Taglie/Spider Eye|Spider Eye]]
 
 ### #silvernia
+- [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 - [[Concetti Chiave/Silverium|Silverium]]
 - [[Concetti Chiave/Spinotrodes|Spinotrodes]]
-- [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
@@ -890,8 +890,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Post Ufficiali/Trailers/Presentazione Gioco/gamescom 2026 Special Trailer - The Price of Truth|gamescom 2026 Special Trailer - The Price of Truth]]
 
 ### #umi
+- [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Concetti Chiave/Reactor|Reactor]]
-- [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Fazioni/RIVER CONSTABULARY/ATOTS River Constabulary|ATOTS River Constabulary]]
 - [[Fazioni/UMI/UMI|UMI]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]

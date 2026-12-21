@@ -100,11 +100,11 @@ const CURATED_SECTIONS: Record<string, SectionMeta> = {
     description: "Descrizioni e trama relative ai Motives dei personaggi.",
     icon: ICONS.motives,
   },
-  "eventi-importanti": {
+  "avvenimenti-e-casi": {
     group: "lore",
     order: 70,
-    title: "Eventi Importanti",
-    description: "Note sugli eventi importanti della trama.",
+    title: "Avvenimenti e Casi",
+    description: "Avvenimenti della trama, casi investigativi e fatti del mondo di gioco.",
     icon: ICONS.eventi,
   },
   storia: {
