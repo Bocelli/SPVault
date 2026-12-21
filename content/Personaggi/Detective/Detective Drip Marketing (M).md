@@ -1,4 +1,4 @@
-Detective
+Detective - Nome Reale: Hugin
 
 The Raven's Beak
 
@@ -21,4 +21,4 @@ Il Becco del Corvo
 
 ###### Tags
 
-#detective #stats #queen #queenassassination #raven 
+#detective #stats #queen #queenassassination #raven #hugin 

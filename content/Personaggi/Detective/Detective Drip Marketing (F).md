@@ -1,4 +1,4 @@
-Detective
+Detective - Nome Reale: Munin
 
 The Raven's Claws
 
@@ -18,4 +18,4 @@ Gli Artigli del Corvo
 ![[Detective F Profile Art.jpg]]
 
 ###### Tags
-#detective #stats #queen #queenassassination #raven 
+#detective #stats #queen #queenassassination #raven #munin 
