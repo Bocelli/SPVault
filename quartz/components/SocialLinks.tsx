@@ -113,7 +113,7 @@ export default function SocialLinks(_props: QuartzComponentProps) {
     if (hrefPath.includes("/mappe")) return ICONS.mappe;
     if (hrefPath.includes("concetti-chiave")) return ICONS.concetti;
     if (hrefPath.includes("/motives")) return ICONS.motives;
-    if (hrefPath.includes("eventi-importanti")) return ICONS.eventi;
+    if (hrefPath.includes("avvenimenti-e-casi")) return ICONS.eventi;
     if (hrefPath.includes("/storia")) return ICONS.sintesi;
     if (hrefPath.includes("/oggetti")) return ICONS.oggetti;
     if (hrefPath.includes("post-ufficiali")) return ICONS.post;
@@ -130,7 +130,7 @@ export default function SocialLinks(_props: QuartzComponentProps) {
     if (hrefPath.includes("/mappe")) return "13";
     if (hrefPath.includes("concetti-chiave")) return "14";
     if (hrefPath.includes("/motives")) return "15";
-    if (hrefPath.includes("eventi-importanti")) return "16";
+    if (hrefPath.includes("avvenimenti-e-casi")) return "16";
     if (hrefPath.includes("/storia")) return "17";
     if (hrefPath.includes("/oggetti")) return "18";
     if (hrefPath.includes("post-ufficiali")) return "49";
@@ -202,11 +202,122 @@ export default function SocialLinks(_props: QuartzComponentProps) {
     brandLink.classList.add("sp-brand-chibi-link");
     brandLink.setAttribute("aria-label", "silveriumdb — Torna alla Home");
     brandLink.setAttribute("title", "silveriumdb — Torna alla Home");
-    brandLink.innerHTML = '<img src="' + src + '" alt="silveriumdb" class="sp-brand-chibi" />';
+    brandLink.innerHTML = '<img src="' + src + '" alt="silveriumdb" class="sp-brand-chibi" decoding="sync" loading="eager" />';
+  }
+
+  function collapseMobileExplorer() {
+    if (window.innerWidth > 800) return;
+    const explorer = document.querySelector(".sidebar.left > .explorer");
+    if (!explorer) return;
+    explorer.classList.add("collapsed");
+    explorer.setAttribute("aria-expanded", "false");
+    document.documentElement.classList.remove("mobile-no-scroll");
+  }
+
+  const SIDEBAR_SCROLL_KEY = "sp_sidebar_scroll_v1";
+  let savedSidebarScroll = null;
+  let sidebarScrollLocked = false;
+  let restoreTimer = null;
+
+  function readSavedSidebarScroll() {
+    if (typeof savedSidebarScroll === "number") return savedSidebarScroll;
+    try {
+      const raw = sessionStorage.getItem(SIDEBAR_SCROLL_KEY);
+      if (raw !== null) {
+        const n = parseInt(raw, 10);
+        if (Number.isFinite(n) && n >= 0) {
+          savedSidebarScroll = n;
+          return n;
+        }
+      }
+    } catch {}
+    return 0;
+  }
+
+  function saveSidebarScroll(val) {
+    const clean = Math.max(0, Math.round(val));
+    savedSidebarScroll = clean;
+    try {
+      sessionStorage.setItem(SIDEBAR_SCROLL_KEY, String(clean));
+    } catch {}
+  }
+
+  function bindDesktopSidebarScroll() {
+    if (window.innerWidth <= 800) return;
+    const sidebar = document.querySelector(".sidebar.left");
+    if (!sidebar || sidebar.__spScrollBound) return;
+    sidebar.__spScrollBound = true;
+    const unlockUser = () => { sidebarScrollLocked = false; };
+    sidebar.addEventListener("wheel", unlockUser, { passive: true });
+    sidebar.addEventListener("pointerdown", unlockUser, { passive: true });
+    sidebar.addEventListener("touchstart", unlockUser, { passive: true });
+    sidebar.addEventListener(
+      "scroll",
+      function() {
+        if (sidebarScrollLocked) return;
+        if (sidebar.scrollHeight > sidebar.clientHeight + 2) {
+          saveSidebarScroll(sidebar.scrollTop);
+        }
+      },
+      { passive: true },
+    );
+  }
+
+  function onBeforeNavSidebar() {
+    if (window.innerWidth <= 800) {
+      collapseMobileExplorer();
+      return;
+    }
+    const sidebar = document.querySelector(".sidebar.left");
+    if (!sidebar) return;
+    if (sidebar.scrollHeight > sidebar.clientHeight + 2) {
+      saveSidebarScroll(sidebar.scrollTop);
+    }
+    sidebarScrollLocked = true;
+    const explorer = sidebar.querySelector(".explorer");
+    if (explorer && readSavedSidebarScroll() > 0) {
+      explorer.style.minHeight = explorer.getBoundingClientRect().height + "px";
+    }
+  }
+
+  function restoreSidebarScroll() {
+    bindDesktopSidebarScroll();
+    if (window.innerWidth <= 800) return;
+    const sidebar = document.querySelector(".sidebar.left");
+    const explorerUl = document.querySelector(".explorer ul.explorer-ul");
+    if (!sidebar || !explorerUl) return;
+
+    const hasTreeItems = Boolean(
+      explorerUl.querySelector("li:not(.overflow-end):not(.nav-home-item)")
+    );
+    if (!hasTreeItems) return;
+
+    const target = readSavedSidebarScroll();
+    const explorer = sidebar.querySelector(".explorer");
+    if (explorer) explorer.style.minHeight = "";
+    if (target > 0) {
+      sidebar.scrollTop = target;
+    }
+    if (restoreTimer) clearTimeout(restoreTimer);
+    requestAnimationFrame(() => {
+      if (target > 0 && sidebar.scrollHeight > sidebar.clientHeight + 2) {
+        sidebar.scrollTop = target;
+      }
+      restoreTimer = setTimeout(() => {
+        if (target > 0 && sidebar.scrollHeight > sidebar.clientHeight + 2) {
+          sidebar.scrollTop = target;
+        }
+        sidebarScrollLocked = false;
+        if (sidebar.scrollHeight > sidebar.clientHeight + 2 && savedSidebarScroll !== null) {
+          saveSidebarScroll(sidebar.scrollTop);
+        }
+      }, 60);
+    });
   }
 
   function ensureHomeNav() {
     replaceBrandWithChibi();
+    bindDesktopSidebarScroll();
     const explorerUl = document.querySelector(".explorer ul.explorer-ul");
     if (!explorerUl) return;
 
@@ -228,6 +339,7 @@ export default function SocialLinks(_props: QuartzComponentProps) {
       }
       syncActiveTopFolders(explorerUl, p);
       enhanceNavIconsAndGroups(explorerUl);
+      restoreSidebarScroll();
       return;
     }
 
@@ -244,6 +356,7 @@ export default function SocialLinks(_props: QuartzComponentProps) {
     explorerUl.insertBefore(homeLi, explorerUl.firstChild);
     syncActiveTopFolders(explorerUl, p);
     enhanceNavIconsAndGroups(explorerUl);
+    restoreSidebarScroll();
   }
 
   function applyTheme(next) {
@@ -261,8 +374,16 @@ export default function SocialLinks(_props: QuartzComponentProps) {
   replaceBrandWithChibi();
   if (!window.__spSocialLinksBound) {
     window.__spSocialLinksBound = true;
+    document.addEventListener("prenav", onBeforeNavSidebar);
     document.addEventListener("nav", ensureHomeNav);
     document.addEventListener("render", ensureHomeNav);
+    window.addEventListener("beforeunload", function() {
+      if (window.innerWidth <= 800) return;
+      const sidebar = document.querySelector(".sidebar.left");
+      if (sidebar && sidebar.scrollHeight > sidebar.clientHeight + 2) {
+        saveSidebarScroll(sidebar.scrollTop);
+      }
+    });
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", ensureHomeNav);
     }
@@ -307,6 +428,13 @@ export default function SocialLinks(_props: QuartzComponentProps) {
       const container = target.closest(".sidebar.left .explorer .folder-container");
       if (!container) return;
       if (target.closest(".folder-icon")) return;
+
+      if (window.innerWidth > 800) {
+        const sidebar = document.querySelector(".sidebar.left");
+        if (sidebar && sidebar.scrollHeight > sidebar.clientHeight + 2) {
+          saveSidebarScroll(sidebar.scrollTop);
+        }
+      }
 
       const link = container.querySelector("a.folder-button, a.nav-home-link");
       if (link && target !== link && !link.contains(target)) {
