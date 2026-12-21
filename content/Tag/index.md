@@ -2,18 +2,19 @@
 title: Indice per Tag
 ---
 
-Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag totali):
+Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag totali):
 
 <details class="sp-tag-cloud-box">
-  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">122 tag</span></summary>
+  <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">131 tag</span></summary>
   <div class="sp-tag-cloud">
   <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">6</span></a>
-  <a href="#ancientorder" class="sp-tag-cloud-pill" data-no-popover="true">#ancientorder<span class="sp-tag-count">1</span></a>
+  <a href="#ancientorder" class="sp-tag-cloud-pill" data-no-popover="true">#ancientorder<span class="sp-tag-count">2</span></a>
   <a href="#arena" class="sp-tag-cloud-pill" data-no-popover="true">#arena<span class="sp-tag-count">1</span></a>
   <a href="#argos" class="sp-tag-cloud-pill" data-no-popover="true">#argos<span class="sp-tag-count">4</span></a>
   <a href="#art" class="sp-tag-cloud-pill" data-no-popover="true">#art<span class="sp-tag-count">1</span></a>
   <a href="#artfestival" class="sp-tag-cloud-pill" data-no-popover="true">#artfestival<span class="sp-tag-count">1</span></a>
   <a href="#ashley" class="sp-tag-cloud-pill" data-no-popover="true">#ashley<span class="sp-tag-count">18</span></a>
+  <a href="#author" class="sp-tag-cloud-pill" data-no-popover="true">#author<span class="sp-tag-count">1</span></a>
   <a href="#beautyandthebeast" class="sp-tag-cloud-pill" data-no-popover="true">#beautyandthebeast<span class="sp-tag-count">1</span></a>
   <a href="#bentham" class="sp-tag-cloud-pill" data-no-popover="true">#bentham<span class="sp-tag-count">5</span></a>
   <a href="#bullet" class="sp-tag-cloud-pill" data-no-popover="true">#bullet<span class="sp-tag-count">1</span></a>
@@ -30,20 +31,19 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
   <a href="#crematorium" class="sp-tag-cloud-pill" data-no-popover="true">#crematorium<span class="sp-tag-count">6</span></a>
   <a href="#crown" class="sp-tag-cloud-pill" data-no-popover="true">#crown<span class="sp-tag-count">1</span></a>
   <a href="#cynthia" class="sp-tag-cloud-pill" data-no-popover="true">#cynthia<span class="sp-tag-count">9</span></a>
-  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">31</span></a>
+  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">32</span></a>
   <a href="#doppelganger" class="sp-tag-cloud-pill" data-no-popover="true">#doppelganger<span class="sp-tag-count">1</span></a>
   <a href="#edgarallanpoe" class="sp-tag-cloud-pill" data-no-popover="true">#edgarallanpoe<span class="sp-tag-count">2</span></a>
   <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">1</span></a>
   <a href="#eternalsummer" class="sp-tag-cloud-pill" data-no-popover="true">#eternalsummer<span class="sp-tag-count">1</span></a>
   <a href="#evermore" class="sp-tag-cloud-pill" data-no-popover="true">#evermore<span class="sp-tag-count">4</span></a>
   <a href="#fableborne" class="sp-tag-cloud-pill" data-no-popover="true">#fableborne<span class="sp-tag-count">1</span></a>
-  <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">3</span></a>
-  <a href="#fate" class="sp-tag-cloud-pill" data-no-popover="true">#fate<span class="sp-tag-count">1</span></a>
+  <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">4</span></a>
+  <a href="#fate" class="sp-tag-cloud-pill" data-no-popover="true">#fate<span class="sp-tag-count">2</span></a>
   <a href="#feys" class="sp-tag-cloud-pill" data-no-popover="true">#feys<span class="sp-tag-count">3</span></a>
   <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">13</span></a>
   <a href="#fullmoon" class="sp-tag-cloud-pill" data-no-popover="true">#fullmoon<span class="sp-tag-count">1</span></a>
   <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
-  <a href="#goldenlight" class="sp-tag-cloud-pill" data-no-popover="true">#goldenlight<span class="sp-tag-count">1</span></a>
   <a href="#gourmetmarket" class="sp-tag-cloud-pill" data-no-popover="true">#gourmetmarket<span class="sp-tag-count">1</span></a>
   <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">8</span></a>
   <a href="#gravelkin" class="sp-tag-cloud-pill" data-no-popover="true">#gravelkin<span class="sp-tag-count">6</span></a>
@@ -53,8 +53,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
   <a href="#guildcrescent" class="sp-tag-cloud-pill" data-no-popover="true">#guildcrescent<span class="sp-tag-count">1</span></a>
   <a href="#halloween" class="sp-tag-cloud-pill" data-no-popover="true">#halloween<span class="sp-tag-count">1</span></a>
   <a href="#highpeers" class="sp-tag-cloud-pill" data-no-popover="true">#highpeers<span class="sp-tag-count">5</span></a>
+  <a href="#hilbertshotel" class="sp-tag-cloud-pill" data-no-popover="true">#hilbertshotel<span class="sp-tag-count">1</span></a>
   <a href="#houseflora" class="sp-tag-cloud-pill" data-no-popover="true">#houseflora<span class="sp-tag-count">3</span></a>
   <a href="#houseluna" class="sp-tag-cloud-pill" data-no-popover="true">#houseluna<span class="sp-tag-count">3</span></a>
+  <a href="#hugin" class="sp-tag-cloud-pill" data-no-popover="true">#hugin<span class="sp-tag-count">2</span></a>
   <a href="#humantrafficking" class="sp-tag-cloud-pill" data-no-popover="true">#humantrafficking<span class="sp-tag-count">1</span></a>
   <a href="#huntersguild" class="sp-tag-cloud-pill" data-no-popover="true">#huntersguild<span class="sp-tag-count">2</span></a>
   <a href="#ivorytower" class="sp-tag-cloud-pill" data-no-popover="true">#ivorytower<span class="sp-tag-count">2</span></a>
@@ -73,12 +75,13 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
   <a href="#moira" class="sp-tag-cloud-pill" data-no-popover="true">#moira<span class="sp-tag-count">1</span></a>
   <a href="#morgane" class="sp-tag-cloud-pill" data-no-popover="true">#morgane<span class="sp-tag-count">6</span></a>
   <a href="#morguestreet" class="sp-tag-cloud-pill" data-no-popover="true">#morguestreet<span class="sp-tag-count">3</span></a>
+  <a href="#munin" class="sp-tag-cloud-pill" data-no-popover="true">#munin<span class="sp-tag-count">2</span></a>
   <a href="#oblivion" class="sp-tag-cloud-pill" data-no-popover="true">#oblivion<span class="sp-tag-count">1</span></a>
   <a href="#orderofthetide" class="sp-tag-cloud-pill" data-no-popover="true">#orderofthetide<span class="sp-tag-count">2</span></a>
-  <a href="#orderslight" class="sp-tag-cloud-pill" data-no-popover="true">#orderslight<span class="sp-tag-count">1</span></a>
   <a href="#ozschoolofmetallurgy" class="sp-tag-cloud-pill" data-no-popover="true">#ozschoolofmetallurgy<span class="sp-tag-count">5</span></a>
   <a href="#pegasus" class="sp-tag-cloud-pill" data-no-popover="true">#pegasus<span class="sp-tag-count">1</span></a>
   <a href="#peterpan" class="sp-tag-cloud-pill" data-no-popover="true">#peterpan<span class="sp-tag-count">1</span></a>
+  <a href="#pilgrimage" class="sp-tag-cloud-pill" data-no-popover="true">#pilgrimage<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
   <a href="#poemsofyore" class="sp-tag-cloud-pill" data-no-popover="true">#poemsofyore<span class="sp-tag-count">1</span></a>
   <a href="#purists" class="sp-tag-cloud-pill" data-no-popover="true">#purists<span class="sp-tag-count">5</span></a>
@@ -101,24 +104,28 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
   <a href="#shadowsend" class="sp-tag-cloud-pill" data-no-popover="true">#shadowsend<span class="sp-tag-count">2</span></a>
   <a href="#silver" class="sp-tag-cloud-pill" data-no-popover="true">#silver<span class="sp-tag-count">1</span></a>
   <a href="#silverblade" class="sp-tag-cloud-pill" data-no-popover="true">#silverblade<span class="sp-tag-count">1</span></a>
+  <a href="#silverfist" class="sp-tag-cloud-pill" data-no-popover="true">#silverfist<span class="sp-tag-count">1</span></a>
+  <a href="#silverillia" class="sp-tag-cloud-pill" data-no-popover="true">#silverillia<span class="sp-tag-count">1</span></a>
   <a href="#silverium" class="sp-tag-cloud-pill" data-no-popover="true">#silverium<span class="sp-tag-count">25</span></a>
   <a href="#silveriumdevice" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumdevice<span class="sp-tag-count">1</span></a>
   <a href="#silveriumlifeforms" class="sp-tag-cloud-pill" data-no-popover="true">#silveriumlifeforms<span class="sp-tag-count">2</span></a>
   <a href="#silveriummutations" class="sp-tag-cloud-pill" data-no-popover="true">#silveriummutations<span class="sp-tag-count">1</span></a>
-  <a href="#silvernia" class="sp-tag-cloud-pill" data-no-popover="true">#silvernia<span class="sp-tag-count">16</span></a>
+  <a href="#silvernia" class="sp-tag-cloud-pill" data-no-popover="true">#silvernia<span class="sp-tag-count">17</span></a>
   <a href="#skink" class="sp-tag-cloud-pill" data-no-popover="true">#skink<span class="sp-tag-count">4</span></a>
   <a href="#sleepingbeauty" class="sp-tag-cloud-pill" data-no-popover="true">#sleepingbeauty<span class="sp-tag-count">5</span></a>
   <a href="#snowwhite" class="sp-tag-cloud-pill" data-no-popover="true">#snowwhite<span class="sp-tag-count">1</span></a>
   <a href="#sparrowpost" class="sp-tag-cloud-pill" data-no-popover="true">#sparrowpost<span class="sp-tag-count">1</span></a>
-  <a href="#spinotrodes" class="sp-tag-cloud-pill" data-no-popover="true">#spinotrodes<span class="sp-tag-count">3</span></a>
+  <a href="#spinotrodes" class="sp-tag-cloud-pill" data-no-popover="true">#spinotrodes<span class="sp-tag-count">4</span></a>
   <a href="#stats" class="sp-tag-cloud-pill" data-no-popover="true">#stats<span class="sp-tag-count">9</span></a>
-  <a href="#sunset" class="sp-tag-cloud-pill" data-no-popover="true">#sunset<span class="sp-tag-count">1</span></a>
+  <a href="#sun" class="sp-tag-cloud-pill" data-no-popover="true">#sun<span class="sp-tag-count">2</span></a>
+  <a href="#sunset" class="sp-tag-cloud-pill" data-no-popover="true">#sunset<span class="sp-tag-count">2</span></a>
   <a href="#susan" class="sp-tag-cloud-pill" data-no-popover="true">#susan<span class="sp-tag-count">4</span></a>
   <a href="#teamkaboom" class="sp-tag-cloud-pill" data-no-popover="true">#teamkaboom<span class="sp-tag-count">3</span></a>
   <a href="#thecornerclinic" class="sp-tag-cloud-pill" data-no-popover="true">#thecornerclinic<span class="sp-tag-count">3</span></a>
   <a href="#thegoldbug" class="sp-tag-cloud-pill" data-no-popover="true">#thegoldbug<span class="sp-tag-count">1</span></a>
   <a href="#thehappyprince" class="sp-tag-cloud-pill" data-no-popover="true">#thehappyprince<span class="sp-tag-count">1</span></a>
   <a href="#thelittlemermaid" class="sp-tag-cloud-pill" data-no-popover="true">#thelittlemermaid<span class="sp-tag-count">1</span></a>
+  <a href="#theorderslight" class="sp-tag-cloud-pill" data-no-popover="true">#theorderslight<span class="sp-tag-count">2</span></a>
   <a href="#theriomania" class="sp-tag-cloud-pill" data-no-popover="true">#theriomania<span class="sp-tag-count">1</span></a>
   <a href="#tinsley" class="sp-tag-cloud-pill" data-no-popover="true">#tinsley<span class="sp-tag-count">3</span></a>
   <a href="#toroidspine" class="sp-tag-cloud-pill" data-no-popover="true">#toroidspine<span class="sp-tag-count">1</span></a>
@@ -128,6 +135,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
   <a href="#vampiri" class="sp-tag-cloud-pill" data-no-popover="true">#vampiri<span class="sp-tag-count">1</span></a>
   <a href="#verdantvale" class="sp-tag-cloud-pill" data-no-popover="true">#verdantvale<span class="sp-tag-count">1</span></a>
   <a href="#victorian" class="sp-tag-cloud-pill" data-no-popover="true">#victorian<span class="sp-tag-count">1</span></a>
+  <a href="#voltacell" class="sp-tag-cloud-pill" data-no-popover="true">#voltacell<span class="sp-tag-count">1</span></a>
+  <a href="#voltoroid" class="sp-tag-cloud-pill" data-no-popover="true">#voltoroid<span class="sp-tag-count">1</span></a>
   <a href="#werewolf" class="sp-tag-cloud-pill" data-no-popover="true">#werewolf<span class="sp-tag-count">2</span></a>
   </div>
 </details>
@@ -143,6 +152,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 
 ### #ancientorder
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
+- [[Concetti Chiave/The Order's Light|The Order's Light]]
 
 ### #arena
 - [[Motives/The Office Mystery|The Office Mystery]]
@@ -157,13 +167,13 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
 
 ### #artfestival
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #ashley
 - [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
-- [[NPC & Menzionati/Bryony|Bryony]]
+- [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
 - [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Post Ufficiali/Extra Multimediali/Annunci/Silver Palace launch celebration|Silver Palace launch celebration]]
@@ -178,6 +188,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Storia/Patch 1.0/13 - Cinderella|13 - Cinderella]]
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
 - [[Storia/Patch 1.0/15 - La Bella Addormentata|15 - La Bella Addormentata]]
+
+### #author
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
 
 ### #beautyandthebeast
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
@@ -225,8 +238,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
-- [[NPC & Menzionati/Emily|Emily]]
-- [[NPC & Menzionati/Pixy|Pixy]]
+- [[NPC & Menzionati/Comparse/Emily|Emily]]
+- [[NPC & Menzionati/Comparse/Pixy|Pixy]]
 - [[NPC & Menzionati/Taglie/Heart Longblade Specialist|Heart Longblade Specialist]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
 - [[Storia/Patch 1.0/13 - Cinderella|13 - Cinderella]]
@@ -285,9 +298,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
 - [[Motives/The Doppelganger Mystery|The Doppelganger Mystery]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
-- [[NPC & Menzionati/Bryony|Bryony]]
-- [[NPC & Menzionati/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
-- [[NPC & Menzionati/The Rogue|The Rogue]]
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
+- [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
+- [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Protagonisti/The Rogue|The Rogue]]
 - [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
@@ -323,7 +337,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 
 ### #evermore
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
-- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
+- [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
 - [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
 - [[Storia/Patch 1.0/05 - Royal Bank|05 - Royal Bank]]
 
@@ -331,11 +345,13 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Personaggi/Cinderella/Cinderella Drip Marketing|Cinderella Drip Marketing]]
 
 ### #fables
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
 - [[Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes|Cinderella Trailer A Fairy Tale Buried Beneath the Ashes]]
 - [[Post Ufficiali/Trailers/Lore/Secret Trailer|Secret Trailer]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #fate
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #feys
@@ -346,9 +362,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #firtho
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic|The Corner Clinic]]
 - [[Motives/The Heart Rate Mystery|The Heart Rate Mystery]]
-- [[NPC & Menzionati/Emily|Emily]]
-- [[NPC & Menzionati/Erwing|Erwing]]
-- [[NPC & Menzionati/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Comparse/Emily|Emily]]
+- [[NPC & Menzionati/Menzionati e Familiari/Erwing|Erwing]]
+- [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 - [[Personaggi/Firtho/Firtho Drip Marketing|Firtho Drip Marketing]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
@@ -364,9 +380,6 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #gameguides
 - [[Post Ufficiali/Game Guides/Detective Field Manual|Detective Field Manual]]
 - [[Post Ufficiali/Game Guides/Detective Field Manual 2|Detective Field Manual 2]]
-
-### #goldenlight
-- [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 
 ### #gourmetmarket
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market|Gourmet Market]]
@@ -392,7 +405,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #grimm
 - [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Motives/The Flashbulb Mystery|The Flashbulb Mystery]]
-- [[NPC & Menzionati/Pixy|Pixy]]
+- [[NPC & Menzionati/Comparse/Pixy|Pixy]]
 - [[Personaggi/Grimm/Grimm Drip Marketing|Grimm Drip Marketing]]
 - [[Storia/Patch 1.0/03 - 3 anni dopo torniamo a Silvernia|03 - 3 anni dopo torniamo a Silvernia]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
@@ -423,6 +436,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street|Morgue Street]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Character Introduction|Captain Kaboom Character Introduction]]
 
+### #hilbertshotel
+- [[Mappe/Non Definite/Hilbert's Hotel|Hilbert's Hotel]]
+
 ### #houseflora
 - [[Motives/The Bloodbath Mystery|The Bloodbath Mystery]]
 - [[Personaggi/Red Rose/Red Rose Acquaintance Intel|Red Rose Acquaintance Intel]]
@@ -432,6 +448,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Personaggi/Cynthia II/Cynthia Character Introduction|Cynthia Character Introduction]]
 - [[Personaggi/Cynthia II/Cynthia Drip Marketing|Cynthia Drip Marketing]]
 - [[Personaggi/Red Rose/Red Rose Acquaintance Intel|Red Rose Acquaintance Intel]]
+
+### #hugin
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
+- [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
 
 ### #humantrafficking
 - [[NPC & Menzionati/Taglie/Harmant the Lender|Harmant the Lender]]
@@ -493,7 +513,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #mindpalace
 - [[Concetti Chiave/Mind Palace|Mind Palace]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
-- [[NPC & Menzionati/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
 - [[Storia/Patch 1.0/12 - Il Treno|12 - Il Treno]]
 - [[Storia/Patch 1.0/13 - Cinderella|13 - Cinderella]]
 - [[Storia/Patch 1.0/15 - La Bella Addormentata|15 - La Bella Addormentata]]
@@ -527,15 +547,16 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street|Morgue Street]]
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 
+### #munin
+- [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
+- [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
+
 ### #oblivion
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 
 ### #orderofthetide
 - [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
 - [[Personaggi/Gratia/Gratia Character Introduction|Gratia Character Introduction]]
-
-### #orderslight
-- [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 
 ### #ozschoolofmetallurgy
 - [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
@@ -549,6 +570,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 
 ### #peterpan
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
+
+### #pilgrimage
+- [[NPC & Menzionati/Nemici/Silverfist|Silverfist]]
 
 ### #pinchgatecemetery
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery|Pinchgate Cemetery]]
@@ -572,7 +596,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Luna|House Luna]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Order of the Tide|Order of the Tide]]
 - [[Motives/The Daydream Mystery|The Daydream Mystery]]
-- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
+- [[NPC & Menzionati/Royals/Queen Feliana|Queen Feliana]]
 - [[Personaggi/Cynthia II/Cynthia Drip Marketing|Cynthia Drip Marketing]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
@@ -586,8 +610,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Motives/The Chivalry Mystery|The Chivalry Mystery]]
-- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
-- [[NPC & Menzionati/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Royals/Queen Feliana|Queen Feliana]]
 - [[Personaggi/Detective/Detective Drip Marketing (F)|Detective Drip Marketing (F)]]
 - [[Personaggi/Detective/Detective Drip Marketing (M)|Detective Drip Marketing (M)]]
 - [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
@@ -596,18 +620,18 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #queenauguria
 - [[Eventi Importanti/Assassinio di Auguria|Assassinio di Auguria]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
-- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
+- [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
 - [[Oggetti e Documenti/Manifesti/Un messaggio ai visitatori|Un messaggio ai visitatori]]
 - [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
 
 ### #queenfeliana
-- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
+- [[NPC & Menzionati/Royals/Queen Feliana|Queen Feliana]]
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/The Golden Age of Detectives|The Golden Age of Detectives]]
 
 ### #queenrosemary
 - [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 - [[Oggetti e Documenti/Manifesti/Un messaggio ai visitatori|Un messaggio ai visitatori]]
 
 ### #raven
@@ -621,7 +645,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
-- [[NPC & Menzionati/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/Dichotomy Beta Test Trailer - Black Knights' Tango|Dichotomy Beta Test Trailer - Black Knights' Tango]]
 - [[Storia/Patch 1.0/01 - Detective Invitati al banchetto della regina|01 - Detective Invitati al banchetto della regina]]
@@ -667,7 +691,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
 
 ### #royalacademy
-- [[NPC & Menzionati/Erwing|Erwing]]
+- [[NPC & Menzionati/Menzionati e Familiari/Erwing|Erwing]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 
 ### #royalnavy
@@ -678,9 +702,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Luna|House Luna]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Navy|Royal Navy]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
-- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
-- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
+- [[NPC & Menzionati/Royals/Queen Feliana|Queen Feliana]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 - [[Personaggi/Cynthia II/Cynthia Drip Marketing|Cynthia Drip Marketing]]
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 - [[Personaggi/Gratia/Gratia Drip Marketing|Gratia Drip Marketing]]
@@ -688,7 +712,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Storia/Patch 1.0/01 - Detective Invitati al banchetto della regina|01 - Detective Invitati al banchetto della regina]]
 
 ### #sacredmother
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #securitybreach
 - [[NPC & Menzionati/Taglie/Revolver Rose|Revolver Rose]]
@@ -704,6 +728,12 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #silverblade
 - [[NPC & Menzionati/Taglie/The Kingping Silverblade|The Kingping Silverblade]]
 
+### #silverfist
+- [[NPC & Menzionati/Nemici/Silverfist|Silverfist]]
+
+### #silverillia
+- [[Concetti Chiave/Spinotrodes|Spinotrodes]]
+
 ### #silverium
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 - [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
@@ -714,8 +744,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes|Footnotes]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
-- [[NPC & Menzionati/Emily|Emily]]
-- [[NPC & Menzionati/Lead & Chief|Lead & Chief]]
+- [[NPC & Menzionati/Comparse/Emily|Emily]]
+- [[NPC & Menzionati/Nemici/Lead & Chief|Lead & Chief]]
 - [[NPC & Menzionati/Taglie/Spider Eye|Spider Eye]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 - [[Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest)|Bewildered Bunny and Mr Horse (Quest)]]
@@ -744,16 +774,17 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #silvernia
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 - [[Concetti Chiave/Silverium|Silverium]]
+- [[Concetti Chiave/Spinotrodes|Spinotrodes]]
 - [[Eventi Importanti/Casi/Cinderella Case|Cinderella Case]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
 - [[Motives/The Silent Rain Mystery|The Silent Rain Mystery]]
-- [[NPC & Menzionati/Pixy|Pixy]]
-- [[NPC & Menzionati/Queen Feliana|Queen Feliana]]
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
-- [[NPC & Menzionati/The Rogue|The Rogue]]
+- [[NPC & Menzionati/Comparse/Pixy|Pixy]]
+- [[NPC & Menzionati/Protagonisti/The Rogue|The Rogue]]
+- [[NPC & Menzionati/Royals/Queen Feliana|Queen Feliana]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 - [[Oggetti e Documenti/Manifesti/Un messaggio ai visitatori|Un messaggio ai visitatori]]
 - [[Storia/Patch 1.0/03 - 3 anni dopo torniamo a Silvernia|03 - 3 anni dopo torniamo a Silvernia]]
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
@@ -768,7 +799,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #sleepingbeauty
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
-- [[NPC & Menzionati/Bryony|Bryony]]
+- [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 - [[Storia/Patch 1.0/15 - La Bella Addormentata|15 - La Bella Addormentata]]
 
@@ -779,6 +810,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Personaggi/Susan/Susan Character Introduction|Susan Character Introduction]]
 
 ### #spinotrodes
+- [[Concetti Chiave/Spinotrodes|Spinotrodes]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes|Footnotes]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Character Introduction|Captain Kaboom Character Introduction]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Drip Marketing|Captain Kaboom Drip Marketing]]
@@ -794,8 +826,13 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Personaggi/Grimm/Grimm Drip Marketing|Grimm Drip Marketing]]
 - [[Post Ufficiali/Trailers/Presentazione Gioco/Dichotomy Beta Test Trailer - Black Knights' Tango|Dichotomy Beta Test Trailer - Black Knights' Tango]]
 
+### #sun
+- [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
+- [[Concetti Chiave/The Order's Light|The Order's Light]]
+
 ### #sunset
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
+- [[Concetti Chiave/The Order's Light|The Order's Light]]
 
 ### #susan
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post|Sparrow Post]]
@@ -821,6 +858,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 
 ### #thelittlemermaid
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
+
+### #theorderslight
+- [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
+- [[Concetti Chiave/The Order's Light|The Order's Light]]
 
 ### #theriomania
 - [[NPC & Menzionati/Taglie/The Devourer Glutton|The Devourer Glutton]]
@@ -856,9 +897,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
 - [[Motives/The Office Mystery|The Office Mystery]]
-- [[NPC & Menzionati/Emily|Emily]]
-- [[NPC & Menzionati/Lead & Chief|Lead & Chief]]
-- [[NPC & Menzionati/Queen Auguria|Queen Auguria]]
+- [[NPC & Menzionati/Comparse/Emily|Emily]]
+- [[NPC & Menzionati/Nemici/Lead & Chief|Lead & Chief]]
+- [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
 - [[NPC & Menzionati/Taglie/Revolver Rose|Revolver Rose]]
 - [[NPC & Menzionati/Taglie/Spider Eye|Spider Eye]]
 - [[NPC & Menzionati/Taglie/The Kingping Silverblade|The Kingping Silverblade]]
@@ -880,7 +921,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 - [[Personaggi/Cordelia/Cordelia Acquaintance Intel|Cordelia Acquaintance Intel]]
 
 ### #vampiri
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #verdantvale
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale|Verdant Vale]]
@@ -888,6 +929,12 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (122 tag tota
 ### #victorian
 - [[Mappe/Silvernia/Ispirazione|Ispirazione]]
 
+### #voltacell
+- [[Concetti Chiave/Spinotrodes|Spinotrodes]]
+
+### #voltoroid
+- [[Concetti Chiave/Spinotrodes|Spinotrodes]]
+
 ### #werewolf
-- [[NPC & Menzionati/Queen Rosemary|Queen Rosemary]]
+- [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
