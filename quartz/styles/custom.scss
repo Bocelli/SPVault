@@ -2571,6 +2571,9 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     padding: 0 !important;
     height: 40px !important;
     background: transparent !important;
+    font-size: 0 !important;
+    color: transparent !important;
+    overflow: hidden !important;
   }
 
   .sidebar.left > .page-title .sp-brand-chibi {
@@ -2665,19 +2668,24 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     display: none !important;
   }
 
-  /* Overlay cassetto menu su Mobile con apertura smooth e zero salto pulsante */
+  /* Overlay cassetto menu su Mobile con apertura smooth e zero flash al caricamento/navigazione */
+  .explorer:not([aria-expanded]) > .explorer-content,
   .explorer:has(> .mobile-explorer.hide-until-loaded) > .explorer-content {
     display: none !important;
     visibility: hidden !important;
+    opacity: 0 !important;
     pointer-events: none !important;
+    transition: none !important;
   }
 
-  html:has(.explorer:not(.collapsed) > .mobile-explorer:not(.hide-until-loaded)) {
+  html:has(.explorer:not(.collapsed)[aria-expanded="true"] > .mobile-explorer:not(.hide-until-loaded)) {
     overflow: hidden !important;
   }
 
+  .page > #quartz-body > :not(.sidebar.left:has(.explorer)),
   .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
     transform: none !important;
+    transition: none !important;
   }
 
   .explorer > .explorer-content {
@@ -2707,7 +2715,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     will-change: transform, opacity;
   }
 
-  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) > .explorer-content {
+  .explorer:not(.collapsed)[aria-expanded="true"]:has(> .mobile-explorer:not(.hide-until-loaded)) > .explorer-content {
     opacity: 1 !important;
     visibility: visible !important;
     pointer-events: auto !important;
@@ -2738,7 +2746,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
     border-bottom: 1px solid var(--gray) !important;
   }
 
-  .explorer:not(.collapsed):has(> .mobile-explorer:not(.hide-until-loaded)) .mobile-explorer {
+  .explorer:not(.collapsed)[aria-expanded="true"]:has(> .mobile-explorer:not(.hide-until-loaded)) .mobile-explorer {
     position: fixed !important;
     top: 1rem !important;
     right: 1rem !important;

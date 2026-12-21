@@ -202,7 +202,16 @@ export default function SocialLinks(_props: QuartzComponentProps) {
     brandLink.classList.add("sp-brand-chibi-link");
     brandLink.setAttribute("aria-label", "silveriumdb — Torna alla Home");
     brandLink.setAttribute("title", "silveriumdb — Torna alla Home");
-    brandLink.innerHTML = '<img src="' + src + '" alt="silveriumdb" class="sp-brand-chibi" />';
+    brandLink.innerHTML = '<img src="' + src + '" alt="silveriumdb" class="sp-brand-chibi" decoding="sync" loading="eager" />';
+  }
+
+  function collapseMobileExplorer() {
+    if (window.innerWidth > 800) return;
+    const explorer = document.querySelector(".sidebar.left > .explorer");
+    if (!explorer) return;
+    explorer.classList.add("collapsed");
+    explorer.setAttribute("aria-expanded", "false");
+    document.documentElement.classList.remove("mobile-no-scroll");
   }
 
   function ensureHomeNav() {
@@ -261,6 +270,7 @@ export default function SocialLinks(_props: QuartzComponentProps) {
   replaceBrandWithChibi();
   if (!window.__spSocialLinksBound) {
     window.__spSocialLinksBound = true;
+    document.addEventListener("prenav", collapseMobileExplorer);
     document.addEventListener("nav", ensureHomeNav);
     document.addEventListener("render", ensureHomeNav);
     if (document.readyState === "loading") {
