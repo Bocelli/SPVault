@@ -33,6 +33,7 @@ Ci chiede di aiutarlo sul caso e ci propone di cercare un assistente.
 ![[03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp|280]]
 
 Torniamo nell'[[Ufficio del Detective]]
+
 ![[03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp|284]]![[03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp|288]]![[03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp|571]]
 
 La prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, vediamo il [[Marchio]] ed incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.

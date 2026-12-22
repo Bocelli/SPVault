@@ -555,7 +555,70 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     }
   }
 
+  function splitMixedImageParagraphs() {
+    const previews = document.querySelectorAll("article .markdown-preview-view");
+    for (const preview of previews) {
+      const paragraphs = Array.from(preview.querySelectorAll(":scope > p"));
+      for (const p of paragraphs) {
+        if (!p.querySelector("img")) continue;
+        if (p.classList.contains("sp-no-lightbox") || p.classList.contains("sp-chibi-credit-row") || p.classList.contains("sp-empty-state")) continue;
+
+        const lines = [[]];
+        for (const node of Array.from(p.childNodes)) {
+          if (node.nodeType === 1 && node.tagName === "BR") {
+            lines.push([]);
+          } else {
+            lines[lines.length - 1].push(node);
+          }
+        }
+        if (lines.length <= 1) continue;
+
+        const blocks = [];
+        for (const lineNodes of lines) {
+          const nonEmpty = lineNodes.filter((n) => !(n.nodeType === 3 && (n.textContent || "").trim() === ""));
+          if (nonEmpty.length === 0) continue;
+          const hasImg = nonEmpty.some((n) => n.nodeType === 1 && n.tagName === "IMG");
+          const hasOther = nonEmpty.some((n) => {
+            if (n.nodeType === 3) return (n.textContent || "").trim().length > 0;
+            if (n.nodeType === 1) return n.tagName !== "IMG" && (n.textContent || "").trim().length > 0;
+            return false;
+          });
+          const isImgOnly = hasImg && !hasOther;
+          const last = blocks[blocks.length - 1];
+          if (last && last.isImgOnly === isImgOnly) {
+            last.lines.push(lineNodes);
+          } else {
+            blocks.push({ isImgOnly, lines: [lineNodes] });
+          }
+        }
+
+        const hasImgBlock = blocks.some((b) => b.isImgOnly);
+        const hasProseBlock = blocks.some((b) => !b.isImgOnly);
+        if (!hasImgBlock || !hasProseBlock) continue;
+
+        const frag = document.createDocumentFragment();
+        for (const blk of blocks) {
+          const newP = document.createElement("p");
+          blk.lines.forEach((lineNodes, idx) => {
+            if (!blk.isImgOnly && idx > 0) {
+              newP.appendChild(document.createElement("br"));
+            }
+            for (const node of lineNodes) {
+              if (blk.isImgOnly && node.nodeType === 3 && (node.textContent || "").trim() === "") continue;
+              newP.appendChild(node);
+            }
+          });
+          if (newP.childNodes.length > 0) {
+            frag.appendChild(newP);
+          }
+        }
+        p.replaceWith(frag);
+      }
+    }
+  }
+
   function runEnhancements() {
+    splitMixedImageParagraphs();
     enhanceFolderBadges();
     initTranslationBlocks();
     initHomeShowcaseBlocks();

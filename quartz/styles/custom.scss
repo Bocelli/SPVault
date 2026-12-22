@@ -1692,14 +1692,14 @@ article .markdown-preview-view h6 {
 .sp-translation-box > p:first-child { margin-top: 0 !important; }
 .sp-translation-box > p:last-child { margin-bottom: 0 !important; }
 
-article .markdown-preview-view p:has(> img:nth-of-type(3)) {
+article .markdown-preview-view p:has(> img:nth-of-type(3)):not(:has(> a)):not(.sp-mixed-p) {
   display: grid !important;
   grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)) !important;
   gap: 0.65rem !important;
   margin: 0.5rem 0 1.15rem 0 !important;
 }
-article .markdown-preview-view p:has(> img:nth-of-type(3)) > br { display: none !important; }
-article .markdown-preview-view p:has(> img:nth-of-type(3)) > img {
+article .markdown-preview-view p:has(> img:nth-of-type(3)):not(:has(> a)):not(.sp-mixed-p) > br { display: none !important; }
+article .markdown-preview-view p:has(> img:nth-of-type(3)):not(:has(> a)):not(.sp-mixed-p) > img {
   width: 100% !important;
   aspect-ratio: 16 / 9 !important;
   height: auto !important;
@@ -1717,8 +1717,8 @@ article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child)
   margin: 0.25rem 0.65rem 0.65rem 0 !important;
   box-sizing: border-box !important;
 }
-article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img + br { display: none !important; }
-article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img {
+article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))):not(:has(> a)):not(.sp-mixed-p) > img + br { display: none !important; }
+article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))):not(:has(> a)):not(.sp-mixed-p) > img {
   display: inline-block !important;
   max-width: calc(50% - 0.75rem) !important;
   max-height: 400px !important;
@@ -1735,9 +1735,9 @@ article .markdown-preview-view p:has(> img:only-child) img {
   border: 1px solid var(--gray) !important;
 }
 
-body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child) img,
-body[data-slug^="storia/"] article .markdown-preview-view p:has(img ~ img) > img,
-body[data-slug^="storia/"] article .markdown-preview-view img {
+body[data-slug^="storia/"][data-slug*="appunti-"] article .markdown-preview-view p:has(> img:only-child) img,
+body[data-slug^="storia/"][data-slug*="appunti-"] article .markdown-preview-view p:has(img ~ img) > img,
+body[data-slug^="storia/"][data-slug*="appunti-"] article .markdown-preview-view img {
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -1747,8 +1747,8 @@ body[data-slug^="storia/"] article .markdown-preview-view img {
   border-radius: 0 !important;
   margin: 0.35rem 0 1rem 0 !important;
 }
-body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
-body[data-slug^="storia/"] article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
+body[data-slug^="storia/"][data-slug*="appunti-"] article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
+body[data-slug^="storia/"][data-slug*="appunti-"] article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child) {
   display: block !important;
   width: 100% !important;
   margin: 0.35rem 0 1rem 0 !important;
@@ -2799,7 +2799,7 @@ article img, .markdown-preview-view img, a[href$=".jpg"], a[href$=".jpeg"], a[hr
   .sp-hub-grid { grid-template-columns: 1fr !important; }
   article .markdown-preview-view p:has(> img:only-child):has(+ p > img:only-child),
   article .markdown-preview-view p:has(> img:only-child) + p:has(> img:only-child),
-  article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))) > img {
+  article .markdown-preview-view p:has(img ~ img):not(:has(> img:nth-of-type(3))):not(:has(> a)):not(.sp-mixed-p) > img {
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;

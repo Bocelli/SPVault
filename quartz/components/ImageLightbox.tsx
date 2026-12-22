@@ -93,7 +93,7 @@ export default function ImageLightbox(_props: QuartzComponentProps) {
     const item = galleryItems[currentIndex];
     const container = lightbox.querySelector(".sp-lightbox-container");
     const slug = document.body?.dataset?.slug || "";
-    const isStoryDiagram = slug.startsWith("storia/");
+    const isStoryDiagram = /^storia\\/.*appunti-/i.test(slug);
     if (container) {
       container.classList.toggle("is-tall-scroll", isStoryDiagram);
     }
