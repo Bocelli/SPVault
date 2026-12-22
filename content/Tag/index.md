@@ -31,7 +31,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
   <a href="#crematorium" class="sp-tag-cloud-pill" data-no-popover="true">#crematorium<span class="sp-tag-count">6</span></a>
   <a href="#crown" class="sp-tag-cloud-pill" data-no-popover="true">#crown<span class="sp-tag-count">1</span></a>
   <a href="#cynthia" class="sp-tag-cloud-pill" data-no-popover="true">#cynthia<span class="sp-tag-count">9</span></a>
-  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">32</span></a>
+  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">33</span></a>
   <a href="#doppelganger" class="sp-tag-cloud-pill" data-no-popover="true">#doppelganger<span class="sp-tag-count">1</span></a>
   <a href="#edgarallanpoe" class="sp-tag-cloud-pill" data-no-popover="true">#edgarallanpoe<span class="sp-tag-count">2</span></a>
   <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">1</span></a>
@@ -54,7 +54,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
   <a href="#halloween" class="sp-tag-cloud-pill" data-no-popover="true">#halloween<span class="sp-tag-count">1</span></a>
   <a href="#highpeers" class="sp-tag-cloud-pill" data-no-popover="true">#highpeers<span class="sp-tag-count">5</span></a>
   <a href="#hilbertshotel" class="sp-tag-cloud-pill" data-no-popover="true">#hilbertshotel<span class="sp-tag-count">1</span></a>
-  <a href="#houseflora" class="sp-tag-cloud-pill" data-no-popover="true">#houseflora<span class="sp-tag-count">3</span></a>
+  <a href="#houseflora" class="sp-tag-cloud-pill" data-no-popover="true">#houseflora<span class="sp-tag-count">4</span></a>
   <a href="#houseluna" class="sp-tag-cloud-pill" data-no-popover="true">#houseluna<span class="sp-tag-count">3</span></a>
   <a href="#hugin" class="sp-tag-cloud-pill" data-no-popover="true">#hugin<span class="sp-tag-count">2</span></a>
   <a href="#humantrafficking" class="sp-tag-cloud-pill" data-no-popover="true">#humantrafficking<span class="sp-tag-count">1</span></a>
@@ -84,15 +84,15 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
   <a href="#pilgrimage" class="sp-tag-cloud-pill" data-no-popover="true">#pilgrimage<span class="sp-tag-count">1</span></a>
   <a href="#pinchgatecemetery" class="sp-tag-cloud-pill" data-no-popover="true">#pinchgatecemetery<span class="sp-tag-count">2</span></a>
   <a href="#poemsofyore" class="sp-tag-cloud-pill" data-no-popover="true">#poemsofyore<span class="sp-tag-count">1</span></a>
-  <a href="#purists" class="sp-tag-cloud-pill" data-no-popover="true">#purists<span class="sp-tag-count">5</span></a>
+  <a href="#purists" class="sp-tag-cloud-pill" data-no-popover="true">#purists<span class="sp-tag-count">6</span></a>
   <a href="#quartznet" class="sp-tag-cloud-pill" data-no-popover="true">#quartznet<span class="sp-tag-count">1</span></a>
   <a href="#queen" class="sp-tag-cloud-pill" data-no-popover="true">#queen<span class="sp-tag-count">13</span></a>
   <a href="#queenassassination" class="sp-tag-cloud-pill" data-no-popover="true">#queenassassination<span class="sp-tag-count">9</span></a>
-  <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">5</span></a>
+  <a href="#queenauguria" class="sp-tag-cloud-pill" data-no-popover="true">#queenauguria<span class="sp-tag-count">7</span></a>
   <a href="#queenfeliana" class="sp-tag-cloud-pill" data-no-popover="true">#queenfeliana<span class="sp-tag-count">3</span></a>
   <a href="#queenrosemary" class="sp-tag-cloud-pill" data-no-popover="true">#queenrosemary<span class="sp-tag-count">3</span></a>
   <a href="#raven" class="sp-tag-cloud-pill" data-no-popover="true">#raven<span class="sp-tag-count">4</span></a>
-  <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">11</span></a>
+  <a href="#reactor" class="sp-tag-cloud-pill" data-no-popover="true">#reactor<span class="sp-tag-count">12</span></a>
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">14</span></a>
   <a href="#rex" class="sp-tag-cloud-pill" data-no-popover="true">#rex<span class="sp-tag-count">8</span></a>
   <a href="#riverconstabulary" class="sp-tag-cloud-pill" data-no-popover="true">#riverconstabulary<span class="sp-tag-count">9</span></a>
@@ -220,7 +220,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 
 ### #cinderella
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
-- [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
+- [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Burning Stone Mystery|The Burning Stone Mystery]]
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
@@ -233,7 +233,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 
 ### #cinderellacase
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
-- [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
+- [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium|Crematorium]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
@@ -291,7 +291,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 ### #detective
 - [[Concetti Chiave/Cognito Sea|Cognito Sea]]
 - [[Concetti Chiave/Marchio|Marchio]]
-- [[Concetti Chiave/Mind Palace|Mind Palace]]
+- [[Concetti Chiave/Mind Palace/Mind Palace|Mind Palace]]
+- [[Concetti Chiave/Queen's Reactor|Queen's Reactor]]
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
@@ -440,6 +441,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Mappe/Non Definite/Hilbert's Hotel|Hilbert's Hotel]]
 
 ### #houseflora
+- [[Fazioni/ROYALTY AND ARISTOCRACY/House Flora|House Flora]]
 - [[Motives/The Bloodbath Mystery|The Bloodbath Mystery]]
 - [[Personaggi/Red Rose/Red Rose Acquaintance Intel|Red Rose Acquaintance Intel]]
 - [[Storia/Patch 1.0/09 - Red Rose|09 - Red Rose]]
@@ -511,7 +513,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Storia/Patch 1.0/09 - Red Rose|09 - Red Rose]]
 
 ### #mindpalace
-- [[Concetti Chiave/Mind Palace|Mind Palace]]
+- [[Concetti Chiave/Mind Palace/Mind Palace|Mind Palace]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
 - [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
 - [[Storia/Patch 1.0/12 - Il Treno|12 - Il Treno]]
@@ -584,7 +586,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 ### #purists
 - [[Concetti Chiave/Collective Nightmares/Collective Nightmares|Collective Nightmares]]
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
-- [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
+- [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
+- [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
 - [[Storia/Patch 1.0/15 - La Bella Addormentata|15 - La Bella Addormentata]]
 
@@ -619,9 +622,11 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 
 ### #queenauguria
 - [[Avvenimenti e Casi/Assassinio di Auguria|Assassinio di Auguria]]
+- [[Concetti Chiave/Queen's Reactor|Queen's Reactor]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
 - [[Oggetti e Documenti/Manifesti/Un messaggio ai visitatori|Un messaggio ai visitatori]]
+- [[Storia/Patch 1.0/01 - Detective Invitati al banchetto della regina|01 - Detective Invitati al banchetto della regina]]
 - [[Storia/Patch 1.0/02 - Assassinio della regina|02 - Assassinio della regina]]
 
 ### #queenfeliana
@@ -641,6 +646,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
 
 ### #reactor
+- [[Concetti Chiave/Queen's Reactor|Queen's Reactor]]
 - [[Concetti Chiave/Reactor|Reactor]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore|Evermore]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
@@ -736,10 +742,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 
 ### #silverium
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
-- [[Concetti Chiave/Infezione da Silverium|Infezione da Silverium]]
 - [[Concetti Chiave/Reactor|Reactor]]
-- [[Concetti Chiave/Silverium|Silverium]]
-- [[Concetti Chiave/Silverium Steed|Silverium Steed]]
+- [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
+- [[Concetti Chiave/Silverium/Silverium|Silverium]]
+- [[Concetti Chiave/Silverium/Silverium Steed|Silverium Steed]]
 - [[Fazioni/OZ SCHOOL OF METALLURGY/Atots - Oz School of Metallurgy|Atots - Oz School of Metallurgy]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes|Footnotes]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
@@ -765,7 +771,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
 
 ### #silveriumlifeforms
-- [[Concetti Chiave/Silverium|Silverium]]
+- [[Concetti Chiave/Silverium/Silverium|Silverium]]
 - [[Personaggi/Gucia/Gucia Character Introduction|Gucia Character Introduction]]
 
 ### #silveriummutations
@@ -774,7 +780,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (131 tag tota
 ### #silvernia
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
-- [[Concetti Chiave/Silverium|Silverium]]
+- [[Concetti Chiave/Silverium/Silverium|Silverium]]
 - [[Concetti Chiave/Spinotrodes|Spinotrodes]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
 - [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
