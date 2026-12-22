@@ -23,7 +23,8 @@ chiamata anche sacred mother (madre sacra).
 
 ![[Queen Rosemary-1797711505195.webp]]
 
-Le giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella, 
+Le giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella,
+
 ![[Queen Rosemary-1797711535841.webp|302]]![[Queen Rosemary-1797711650846.webp|295]]![[Queen Rosemary-1797711662390.webp|597]]
 
 Difatti credono che abbia avuto più relazioni con i cavalieri, e si raccontano storie (probabilmente false) di cavalieri che cadono all suo cospetto.
