@@ -323,8 +323,21 @@ export default function ComparePanel(_props: QuartzComponentProps) {
       }
 
       const article = center.querySelector("article");
+      const backlinks = center.querySelector(".sp-backlinks-panel");
       if (article) {
-        wrapper.appendChild(article.cloneNode(true));
+        const clonedArticle = article.cloneNode(true);
+        const preview = clonedArticle.querySelector(".markdown-preview-view");
+        const hasRealArticle = Boolean(
+          preview &&
+          ((preview.textContent || "").trim().length > 0 ||
+            preview.querySelector("img, video, iframe, blockquote, ul, ol, pre, table, figure, embed, object, .external-embed"))
+        );
+        if (hasRealArticle || !backlinks) {
+          wrapper.appendChild(clonedArticle);
+        }
+      }
+      if (backlinks) {
+        wrapper.appendChild(backlinks.cloneNode(true));
       }
 
       resolveUrlAttrs(wrapper, pin.url);

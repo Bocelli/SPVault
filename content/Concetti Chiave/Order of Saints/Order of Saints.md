@@ -9,6 +9,17 @@ Che sia la religione di Silvernia? ma sembra che ci siano diverse fazioni che la
 Vengono fatte vedere anche nel [[Secret Trailer]] sembrano essere 7 in totale
 Tra i simboli compare sempre la testa di un toro ed un sole 
 
+![[Order of Saints-1798286183379.webp|277]]![[Order of Saints-1798286188419.webp|281]]
+
+Le scritture parlano di [[7 Apostles|7 apostoli]] che partirono da [[Aurea Regio]] ... E così l'Ordine dei Santi si radicò a Silvernia e crebbe fino a diventare la religione predominante della città.
+Ma sembra che nessuno creda più a quella storia.
+
+![[Order of Saints-1798286458947.webp|561]]
+
+
+
+
+
 ![[The Order's Light-1797818403596.webp]]
 
 Anche le icone dei due volti che associavamo ai [[Detective]] guardano rivolti al loro simbolo
@@ -20,5 +31,7 @@ Il simbolo del sole è stato messo anche tra 2 [[Silvernia]] simmetriche nel tra
 
 
 
+
+
 ###### Tags
-#theorderslight #ancientorder #sunset #sun 
+#theorderslight #ancientorder #sunset #sun #religione

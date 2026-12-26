@@ -1,0 +1,1 @@
+![[Alfabeto di Silvernia-1798075989870.webp]]

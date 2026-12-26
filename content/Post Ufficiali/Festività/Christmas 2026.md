@@ -1,0 +1,3 @@
+A Guide to the Perfect Crime Scene "The most dangerous place is the safest place! I'll use a shiny golden star... to catch everyone's eye!" Figures melt into the pine, shadows vanish among the lights. The Reactor crystallises a delicate dusting of snow, sweeping away every fingerprint... and every tiny paw print. What a wonderfully flawless little "crime scene"! "Oh no! The cat's crawled into the box! Now all the presents are in a jumble..." "Perhaps the finishing touch to a perfect little 'crime'... would be to have myself wrapped up as a present, hmm?"
+
+![[Christmas 2026-1798187284335.webp]]

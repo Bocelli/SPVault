@@ -299,28 +299,6 @@ export default function BacklinksPanel({ fileData, allFiles }: QuartzComponentPr
           )
         })}
       </div>
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `
-(function() {
-  if (window.__spBacklinksInit) return;
-  window.__spBacklinksInit = true;
-  document.addEventListener("click", function(e) {
-    var btn = e.target && e.target.closest ? e.target.closest(".sp-backlink-toggle") : null;
-    if (!btn) return;
-    var item = btn.closest(".sp-backlink-item");
-    if (!item) return;
-    var box = item.querySelector(".sp-backlink-snippets");
-    if (!box) return;
-    var open = btn.getAttribute("aria-expanded") === "true";
-    btn.setAttribute("aria-expanded", open ? "false" : "true");
-    item.classList.toggle("is-open", !open);
-    box.hidden = open;
-  });
-})();
-`,
-        }}
-      />
     </div>
   )
 }

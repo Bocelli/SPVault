@@ -29,10 +29,12 @@ E cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.
 
 ![[Reliving The Past-1797806326391.webp|305]]![[Reliving The Past-1797806326392.webp|305]]
 
-**"[[The Order's Light]]"** - The Ones Radiant Golden Light has now began to setting
+**"[[Order of Saints]]"** - The Ones Radiant Golden Light has now began to setting
 
 > [!quote]- Traduzione
 >La Luce dell'Ordine: La Luce dorata, un tempo radiosa, ha iniziato a tramontare
+
+Qua parla della Luce dell'Ordine, probabilmente fa riferimento all'[[Order of Saints]] 
 
 
 ![[Reliving The Past-1797806546435.webp|276]]![[Reliving The Past-1797806546437.webp|277]]![[Reliving The Past-1797806546438.webp|273]]![[Reliving The Past-1797806555056.webp|282]]
@@ -114,5 +116,5 @@ Raggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una sp
 
 Eliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello [[STATS]] e dei due corvi Hugin e Munin
 ###### Tags
-#queen #purists #marchio #fullmoon  #theorderslight #ancientorder #poemsofyore #edgarallanpoe #sunset #silvernia #silverium #oblivion  #sun 
+#queen #purists #marchio #fullmoon  #theorderslight #ancientorder #poemsofyore #edgarallanpoe #sunset #silvernia #silverium #oblivion  #sun #orderofsaints 
 
