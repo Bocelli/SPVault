@@ -5,7 +5,7 @@ The S.T.A.T.S. office on Morgue Street is where the Detective lives. It was seal
 
 ###### Traduzione
 
-L'ufficio S.T.A.T.S. in Morgue Street è il luogo in cui risiede il Detective. Dopo un grave incidente, la sede è rimasta sigillata per tre anni, ma ora ha riaperto i battenti. I collaboratori del Detective vi fanno spesso visita: si riuniscono, lavorano in sinergia e custodiscono gelosamente i segreti che portano dentro di sé – una verità soffocata da cospirazioni, un corpo segnato fin dalla nascita, una cicatrice da tenere nascosta, identità ancora sfumate e indefinite... Indagare sui casi significa svelare le anime celate. Ciò che emerge attraverso le parole non è che la punta dell'iceberg.
+L'[[Ufficio del Detective|ufficio S.T.A.T.S.]] in [[Morgue Street]] è il luogo in cui risiede il Detective. Dopo un grave incidente, la sede è rimasta sigillata per tre anni, ma ora ha riaperto i battenti. I collaboratori del Detective vi fanno spesso visita: si riuniscono, lavorano in sinergia e custodiscono gelosamente i segreti che portano dentro di sé – una verità soffocata da cospirazioni, un corpo segnato fin dalla nascita, una cicatrice da tenere nascosta, identità ancora sfumate e indefinite... Indagare sui casi significa svelare le anime celate. Ciò che emerge attraverso le parole non è che la punta dell'iceberg.
 
 ###### Immagine
 

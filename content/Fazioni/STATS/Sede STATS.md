@@ -2,7 +2,7 @@ Outlaw? Or Saviour? The detective who survived the airship incident has returned
 
 ###### Traduzione
 
-Fuorilegge? O Salvatore? il detective sopravvissuto all'incidente del dirigibile è tornato a Silvernia
+Fuorilegge? O Salvatore? il detective sopravvissuto all'incidente del dirigibile è tornato a [[Silvernia]]
 ###### Immagini e Link
 ![[Sede STATS.webp]]
 

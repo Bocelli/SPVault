@@ -3,11 +3,11 @@
 ![[Illuminum Cathedral-1798292605098.webp]]
 
 Chapter I, [[Matthew Wintall]]: Urban Planning Reformer
--Notable Works: Royal Bank, Sparrow Post
+-Notable Works: [[Royal Bank]], [[Sparrow Post]]
 -Design Philosophy: Buildings should not stand alone; they should be a framework that informs the order of the city and the movements of its populace.
 
 Chapter II, [[Osborne Fields]]: Explorer of Innovation
--Notable Works: Riverbank Park, Oz School of Metallurgy
+-Notable Works: [[Riverbank Park]], [[Oz School of Metallurgy]]
 -Design Philosophy: Utilize new materials, allowing their potential to shine. With this, structure itself is a central part of a building's aesthetic.
 
 Chapter III, [[Lucienne Walter]]: Craftsman of Light and Space

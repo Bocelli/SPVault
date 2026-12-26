@@ -177,20 +177,20 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Motives/The Office Mystery|The Office Mystery]]
 
 ### #argos
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Memoir Bar|Memoir Bar]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Memoir Bar|Memoir Bar]]
 - [[Motives/The Duplicity Mystery|The Duplicity Mystery]]
 - [[Personaggi/Argos/Argos Character Introduction|Argos Character Introduction]]
 - [[Personaggi/Argos/Argos Drip Marketing|Argos Drip Marketing]]
 
 ### #art
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
+- [[Mappe/Silvernia/High Peers/High Peers|High Peers]]
 
 ### #artfestival
 - [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #ashley
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Bridgehead/Bridgehead|Bridgehead]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
 - [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
@@ -243,7 +243,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 ### #cinderella
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Burning Stone Mystery|The Burning Stone Mystery]]
 - [[Personaggi/Cinderella/Ashley Night of Enchantment Demo|Ashley Night of Enchantment Demo]]
 - [[Personaggi/Cinderella/Cinderella DEMO|Cinderella DEMO]]
@@ -256,8 +256,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 ### #cinderellacase
 - [[Avvenimenti e Casi/Casi/Cinderella Case|Cinderella Case]]
 - [[Concetti Chiave/Silverium/Infezione da Silverium|Infezione da Silverium]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium|Crematorium]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Crematorium|Crematorium]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
 - [[NPC & Menzionati/Comparse/Emily|Emily]]
@@ -281,7 +281,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Cordelia/Cordelia Drip Marketing|Cordelia Drip Marketing]]
 
 ### #corruption
-- [[Mappe/Descrizioni Zone/North Church Quarter Corruption|North Church Quarter Corruption]]
+- [[Mappe/Silvernia/High Peers/Dayfair Way/North Church Quarter/North Church Quarter Corruption|North Church Quarter Corruption]]
 - [[Motives/The Ordinance Mystery|The Ordinance Mystery]]
 
 ### #cragedgers
@@ -290,8 +290,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Skink/Skink Drip Marketing|Skink Drip Marketing]]
 
 ### #crematorium
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium|Crematorium]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes|Footnotes]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Crematorium|Crematorium]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Footnotes|Footnotes]]
 - [[Motives/The Stolen Silver Mystery|The Stolen Silver Mystery]]
 - [[Storia/Patch 1.0/12 - Il Treno|12 - Il Treno]]
 - [[Storia/Patch 1.0/13 - Cinderella|13 - Cinderella]]
@@ -302,7 +302,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 
 ### #cynthia
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Luna|House Luna]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street|Morgue Street]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Morgue Street|Morgue Street]]
 - [[Motives/The Daydream Mystery|The Daydream Mystery]]
 - [[Personaggi/Cynthia II/Cinthyia Sky|Cinthyia Sky]]
 - [[Personaggi/Cynthia II/Cynthia Character Introduction|Cynthia Character Introduction]]
@@ -318,8 +318,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Fazioni/PURISTS/Marchio|Marchio]]
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
 - [[Fazioni/UMI/Evermore|Evermore]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/Finance Quarter/Royal Bank|Royal Bank]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Hypnos Garden|Hypnos Garden]]
 - [[Motives/The Doppelganger Mystery|The Doppelganger Mystery]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
 - [[NPC & Menzionati/Protagonisti/Andersen|Andersen]]
@@ -387,7 +387,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Feys/Feys Drip Marketing|Feys Drip Marketing]]
 
 ### #firtho
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic|The Corner Clinic]]
+- [[Mappe/Silvernia/High Peers/Dayfair Way/South Church Quarter/The Corner Clinic|The Corner Clinic]]
 - [[Motives/The Heart Rate Mystery|The Heart Rate Mystery]]
 - [[NPC & Menzionati/Comparse/Emily|Emily]]
 - [[NPC & Menzionati/Menzionati e Familiari/Erwing|Erwing]]
@@ -416,7 +416,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Avvenimenti e Casi/Casi/Ghosts and Nightmares|Ghosts and Nightmares]]
 
 ### #gourmetmarket
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market|Gourmet Market]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Gourmet Market|Gourmet Market]]
 
 ### #gratia
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Order of the Tide|Order of the Tide]]
@@ -429,9 +429,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Post Ufficiali/Extra Multimediali/Annunci/Silver Palace launch celebration|Silver Palace launch celebration]]
 
 ### #gravelkin
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium|Crematorium]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin|Gravelkin]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale|Verdant Vale]]
+- [[Mappe/Silvernia/Gravelkin/Crematorium/Crematorium|Crematorium]]
+- [[Mappe/Silvernia/Gravelkin/Gravelkin|Gravelkin]]
+- [[Mappe/Silvernia/Verdant Vale/Verdant Vale|Verdant Vale]]
 - [[NPC & Menzionati/Taglie/The Devourer Glutton|The Devourer Glutton]]
 - [[Personaggi/Bunsen/Bunsen Acquaintance Intel|Bunsen Acquaintance Intel]]
 - [[Storia/Patch 1.0/06 - Post Royal Bank|06 - Post Royal Bank]]
@@ -464,9 +464,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Post Ufficiali/Festività/Halloween 2026|Halloween 2026]]
 
 ### #highpeers
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin|Gravelkin]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street|Morgue Street]]
+- [[Mappe/Silvernia/Gravelkin/Gravelkin|Gravelkin]]
+- [[Mappe/Silvernia/High Peers/High Peers|High Peers]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Morgue Street|Morgue Street]]
 - [[Personaggi/Captain Kaboom/Captain Kaboom Character Introduction|Captain Kaboom Character Introduction]]
 
 ### #hilbertshotel
@@ -498,7 +498,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
 
 ### #hypnosgarden
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Hypnos Garden|Hypnos Garden]]
 
 ### #illuminumcathedral
 - [[Avvenimenti e Casi/Casi/Cathedral Ghosts and Bodies|Cathedral Ghosts and Bodies]]
@@ -588,7 +588,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 
 ### #morgane
 - [[Concetti Chiave/Mind Palace/Cognito Sea|Cognito Sea]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery|Pinchgate Cemetery]]
+- [[Mappe/Non Definite/Pinchgate Cemetery|Pinchgate Cemetery]]
 - [[Motives/The Love and Death Mystery|The Love and Death Mystery]]
 - [[Personaggi/Morgane/Morgane Acquaintance Intel|Morgane Acquaintance Intel]]
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
@@ -596,7 +596,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 
 ### #morguestreet
 - [[Fazioni/STATS/ATOTS Stats|ATOTS Stats]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street|Morgue Street]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Morgue Street|Morgue Street]]
 - [[Personaggi/Cynthia II/The New Moon's Secret Friends (Quest)|The New Moon's Secret Friends (Quest)]]
 
 ### #munin
@@ -635,7 +635,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[NPC & Menzionati/Nemici/Silverfist|Silverfist]]
 
 ### #pinchgatecemetery
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery|Pinchgate Cemetery]]
+- [[Mappe/Non Definite/Pinchgate Cemetery|Pinchgate Cemetery]]
 - [[Personaggi/Morgane/Morgane Drip Marketing|Morgane Drip Marketing]]
 
 ### #poemsofyore
@@ -709,8 +709,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Concetti Chiave/Silverium/Queen's Reactor|Queen's Reactor]]
 - [[Concetti Chiave/Silverium/Reactor|Reactor]]
 - [[Fazioni/UMI/Evermore|Evermore]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/Central Toroid/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Hypnos Garden|Hypnos Garden]]
 - [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
 - [[Oggetti e Documenti/Millennium Crown|Millennium Crown]]
 - [[Personaggi/Detective/Detective Concept Design|Detective Concept Design]]
@@ -722,8 +722,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 
 ### #redrose
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Flora|House Flora]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Midsummer Night's Ballroom|Midsummer Night's Ballroom]]
+- [[Mappe/Silvernia/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom|Midsummer Night's Ballroom]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Bridgehead/Bridgehead|Bridgehead]]
 - [[Motives/The Bloodbath Mystery|The Bloodbath Mystery]]
 - [[Personaggi/Red Rose/Red Rose Acquaintance Intel|Red Rose Acquaintance Intel]]
 - [[Personaggi/Red Rose/Red Rose Drip Marketing|Red Rose Drip Marketing]]
@@ -739,7 +739,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 ### #religione
 - [[Concetti Chiave/Order of Saints/Important Statue|Important Statue]]
 - [[Concetti Chiave/Order of Saints/Order of Saints|Order of Saints]]
-- [[Mappe/Descrizioni Zone/North Church Quarter Corruption|North Church Quarter Corruption]]
+- [[Mappe/Silvernia/High Peers/Dayfair Way/North Church Quarter/North Church Quarter Corruption|North Church Quarter Corruption]]
 
 ### #rex
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Navy|Royal Navy]]
@@ -855,9 +855,9 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Concetti Chiave/Collective Nightmares/Reliving The Past|Reliving The Past]]
 - [[Concetti Chiave/Silverium/Silverium|Silverium]]
 - [[Concetti Chiave/Spinotrodes/Spinotrodes|Spinotrodes]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead|Bridgehead]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers|High Peers]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/Finance Quarter/Royal Bank|Royal Bank]]
+- [[Mappe/Silvernia/High Peers/High Peers|High Peers]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Bridgehead/Bridgehead|Bridgehead]]
 - [[Mappe/Silvernia/Silvernia|Silvernia]]
 - [[Motives/The Silent Rain Mystery|The Silent Rain Mystery]]
 - [[NPC & Menzionati/Comparse/Pixy|Pixy]]
@@ -876,7 +876,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Skink/Skink Drip Marketing|Skink Drip Marketing]]
 
 ### #sleepingbeauty
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse|Greenhouse]]
+- [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Hypnos Garden|Hypnos Garden]]
 - [[Motives/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
 - [[NPC & Menzionati/Protagonisti/Bryony|Bryony]]
 - [[Post Ufficiali/Trailers/Lore/The Opening of a Fairy Tale Lore Trailer|The Opening of a Fairy Tale Lore Trailer]]
@@ -921,7 +921,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Concetti Chiave/Order of Saints/Order of Saints|Order of Saints]]
 
 ### #susan
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post|Sparrow Post]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/UMI Branch Quarter/Sparrow Post|Sparrow Post]]
 - [[Motives/The Silent Rain Mystery|The Silent Rain Mystery]]
 - [[Personaggi/Susan/Susan Character Introduction|Susan Character Introduction]]
 - [[Personaggi/Susan/Susan Drip Marketing|Susan Drip Marketing]]
@@ -935,7 +935,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Oggetti e Documenti/Millennium Crown|Millennium Crown]]
 
 ### #thecornerclinic
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic|The Corner Clinic]]
+- [[Mappe/Silvernia/High Peers/Dayfair Way/South Church Quarter/The Corner Clinic|The Corner Clinic]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 - [[Personaggi/Firtho/Firtho Drip Marketing|Firtho Drip Marketing]]
 
@@ -966,7 +966,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Personaggi/Tinsley/Tinsley Drip Marketing|Tinsley Drip Marketing]]
 
 ### #toroidspine
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/Central Toroid/Toroid Spine Traid Fair|Toroid Spine Traid Fair]]
 
 ### #trailer
 - [[Personaggi/Cinderella/Cinderella DEMO|Cinderella DEMO]]
@@ -989,7 +989,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[Fazioni/RIVER CONSTABULARY/ATOTS River Constabulary|ATOTS River Constabulary]]
 - [[Fazioni/UMI/Evermore|Evermore]]
 - [[Fazioni/UMI/UMI|UMI]]
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank|Royal Bank]]
+- [[Mappe/Silvernia/High Peers/Four Crowns Street/Finance Quarter/Royal Bank|Royal Bank]]
 - [[Motives/The Office Mystery|The Office Mystery]]
 - [[NPC & Menzionati/Comparse/Emily|Emily]]
 - [[NPC & Menzionati/Nemici/Lead & Chief|Lead & Chief]]
@@ -1018,7 +1018,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (150 tag tota
 - [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
 
 ### #verdantvale
-- [[Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale|Verdant Vale]]
+- [[Mappe/Silvernia/Verdant Vale/Verdant Vale|Verdant Vale]]
 
 ### #victorian
 - [[Mappe/Silvernia/Ispirazione|Ispirazione]]
