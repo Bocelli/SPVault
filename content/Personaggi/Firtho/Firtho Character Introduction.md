@@ -6,7 +6,7 @@ The Corner Clinic's doctor, the daughter of the Royal Academy scholar Erwing, an
 
 "La vita non è stata gentile con me. La morte, d'altra parte... è stata un'amica più sincera."
 
-La dottoressa della [[The Corner Clinic]], figlia dello studioso della Royal Academy [[Erwing]] e mia amica d'infanzia. È stata afflitta da una patologia cardiaca congenita per tutta la sua giovinezza. Eppure il cuore meccanico che ora batte dentro di lei le concede una nuova possibilità di vita. Mi ha fissato con uno sguardo piuttosto risentito al mio ritorno a Silvernia, forse contrariata dal fatto che me ne sia andato per tre anni senza nemmeno un addio.
+La dottoressa della [[The Corner Clinic]], figlia dello studioso della Royal Academy [[Erwing]] e mia amica d'infanzia. È stata afflitta da una patologia cardiaca congenita per tutta la sua giovinezza. Eppure il cuore meccanico che ora batte dentro di lei le concede una nuova possibilità di vita. Mi ha fissato con uno sguardo piuttosto risentito al mio ritorno a [[Silvernia]], forse contrariata dal fatto che me ne sia andato per tre anni senza nemmeno un addio.
 
 ###### Immagini e Link
 

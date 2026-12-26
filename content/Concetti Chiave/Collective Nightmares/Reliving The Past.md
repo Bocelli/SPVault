@@ -103,7 +103,7 @@ Il riferimento a Flows of Silver mi ricorda questa scena del [[Monotype Beta Tes
 
 ![[Reliving The Past-1797818761550.webp]]
 
-Dove silvernia sta letteralmente sprofondando
+Dove [[Silvernia|silvernia]] sta letteralmente sprofondando
 
 
 ![[Reliving The Past-1797808417340.webp]]

@@ -1,6 +1,6 @@
 ![[North Church Quarter Corruption-1798288832754.webp]]
 
-North Church Quarter Corruption
+[[North Church Quarter]] Corruption
 A blasphemous pin has opened a rift between the mind and reality. Corrupt energy is building up. Clean it before it distorts reality itself.
 
 >[!quote]- Traduzione

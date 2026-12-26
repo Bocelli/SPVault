@@ -1,4 +1,4 @@
-Ragazzina che salviamo appena torniamo a [[Silvernia]], usata da [[Grimm]] per avvisarci di aver nascosto le prove del [[Cinderella Case]] nel nostro ufficio.
+Ragazzina che salviamo appena torniamo a [[Silvernia]], usata da [[Grimm]] per avvisarci di aver nascosto le prove del [[Cinderella Case]] nel [[Ufficio del Detective|nostro ufficio]].
 
 ###### Tags
 

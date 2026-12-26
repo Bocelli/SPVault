@@ -1,7 +1,7 @@
 ![[Heart Longblade Specialist-1797716485114.webp]]
 
 Membro del [[MISS]]. Questa donna non sa fare altro che brandire una spada ed ha il coraggio di definirsi un esperta. è ora che impari il vero potere delle armi da fuoco.
-Chiunque disposto ad accettare l'incarico è pregato di visitare la filiale in [[Botique]] dei Miss
+Chiunque disposto ad accettare l'incarico è pregato di visitare la filiale in [[Boutique]] dei Miss
 
 Maid Numero 8345 vista anche nella battaglia durante la storia principale ingaggiata da [[Daniel Boulden]] 
 

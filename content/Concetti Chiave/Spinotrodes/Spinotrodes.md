@@ -10,7 +10,7 @@ E quando sono attivi, i Voltoroid su di essi rifrangono la luce in un caleidosco
 
 ![[Spinotrodes-1797816940513.webp]]
 
-Gli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di Silvernia! L'apice della tecnologia umana.
+Gli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di [[Silvernia]]! L'apice della tecnologia umana.
 
 ![[Spinotrodes-1797817158141.webp]]
 

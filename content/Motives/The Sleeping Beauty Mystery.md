@@ -1,6 +1,6 @@
 ###### Collegamento alla Trama
 
-Introdotto al termine di [[15 - La Bella Addormentata]], subito dopo la conclusione del [[Cinderella Case]], per anticipare il filone investigativo dedicato alla Bella Addormentata legato alla [[Greenhouse]] (Serra) vicino all'ufficio del [[Detective]] e a [[Bryony]].
+Introdotto al termine di [[15 - La Bella Addormentata]], subito dopo la conclusione del [[Cinderella Case]], per anticipare il filone investigativo dedicato alla Bella Addormentata legato alla [[Hypnos Garden]] (Serra) vicino all'ufficio del [[Detective]] e a [[Bryony]].
 
 ###### Tags
 

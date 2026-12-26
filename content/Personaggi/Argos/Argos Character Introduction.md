@@ -5,7 +5,7 @@ A male member of the Maid Institute, Society, and Services; something of a rarit
 
 "Il mio livello MISS...? Un gentiluomo non lo rivela mai, temo... Oh, sto solo scherzando. Non è niente di che."
 
-Un membro maschile del Maid Institute, Society, and Services; una vera rarità. Apparentemente lavora come un normale barista al [[Memoir Bar]], ma in lui c'è più di quanto sembri a prima vista. Un ottimo conversatore e un tuttofare—a quanto pare, ha una notevole esperienza maturata svolgendo ogni genere di lavoro attorno agli High Peers. Un maestro dello shaker... Potrei proprio andare a ordinargli un bicchierino della staffa stasera.
+Un membro maschile del Maid Institute, Society, and Services; una vera rarità. Apparentemente lavora come un normale barista al [[Memoir Bar]], ma in lui c'è più di quanto sembri a prima vista. Un ottimo conversatore e un tuttofare—a quanto pare, ha una notevole esperienza maturata svolgendo ogni genere di lavoro attorno agli [[High Peers]]. Un maestro dello shaker... Potrei proprio andare a ordinargli un bicchierino della staffa stasera.
 ###### Immagini e Link
 
 ###### Tags

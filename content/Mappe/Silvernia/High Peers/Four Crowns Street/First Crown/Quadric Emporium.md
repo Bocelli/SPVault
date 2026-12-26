@@ -1,0 +1,1 @@
+![[Quadric Emporium-1798300492639.webp]]

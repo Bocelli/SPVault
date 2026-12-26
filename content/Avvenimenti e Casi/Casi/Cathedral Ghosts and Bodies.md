@@ -37,7 +37,7 @@ In pratica, era un gruppo di ragazzi che investigavano la presenza di fenomeni p
 ![[Cathedral Ghosts and Bodies-1798290322502.webp|284]]![[Cathedral Ghosts and Bodies-1798290398820.webp|283]]
 ![[Cathedral Ghosts and Bodies-1798290418258.webp|570]]
 
-La cosa incredibile è che.. nel parco nelle vicinanze della cattedrale, ci sono un gruppo di ragazzini che appunto stanno aspettando Remi, che sembra essere andato a fare ricerche su questi fenomeni, se non fosse che, oltre ad aver trovato il suo corpo prima, c'è anche letteralmente dietro di loro.
+La cosa incredibile è che.. nel [[Freemen Square|parco]] nelle vicinanze della cattedrale, ci sono un gruppo di ragazzini che appunto stanno aspettando Remi, che sembra essere andato a fare ricerche su questi fenomeni, se non fosse che, oltre ad aver trovato il suo corpo prima, c'è anche letteralmente dietro di loro.
 
 ![[Cathedral Ghosts and Bodies-1798290498867.webp]]
 
