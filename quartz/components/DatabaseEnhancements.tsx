@@ -204,42 +204,75 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     }
 
     // 2. Cartelle / note ancora vuote (solo placeholder automatico o nota foglia vuota)
-    const preview = document.querySelector("article .markdown-preview-view");
-    if (!preview || preview.querySelector(".sp-empty-state")) return;
+    const articleEl = document.querySelector(".center > article");
+    if (articleEl) {
+      articleEl.classList.remove("sp-only-backlinks");
+    }
+    const preview = articleEl?.querySelector(".markdown-preview-view") || document.querySelector("article .markdown-preview-view");
+    if (!preview) return;
 
     const slug = document.body?.dataset?.slug || "";
+    const existingEmpty = preview.querySelector(".sp-empty-state");
     const placeholderP = Array.from(preview.querySelectorAll("p")).find((p) =>
       /nessuna nota presente in questa sezione/i.test(p.textContent || "")
     );
     const hasListingItems = Boolean(document.querySelector(".page-listing li.section-li"));
 
     if (placeholderP && !hasListingItems) {
-      placeholderP.className = "sp-empty-state";
-      placeholderP.innerHTML = \`
-        <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
-        <div class="sp-empty-copy">
-          <strong>Sezione in preparazione</strong>
-          <span>Nessuna nota presente al momento in questa cartella.</span>
-        </div>
-      \`;
+      if (!existingEmpty) {
+        placeholderP.className = "sp-empty-state";
+        placeholderP.innerHTML = \`
+          <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
+          <div class="sp-empty-copy">
+            <strong>Sezione in preparazione</strong>
+            <span>Nessuna nota presente al momento in questa cartella.</span>
+          </div>
+        \`;
+      }
       return;
     }
 
     const isLeafNote = Boolean(slug) && slug !== "index" && !slug.endsWith("/index") && !slug.startsWith("tags/") && slug !== "404";
     if (isLeafNote && !hasListingItems) {
       const hasMedia = Boolean(preview.querySelector("img, video, iframe, blockquote, ul, ol, pre, table, figure, embed, object, .external-embed, .sp-translation-box"));
-      const hasText = (preview.textContent || "").trim().length > 0;
+      const cloneWithoutEmpty = preview.cloneNode(true);
+      cloneWithoutEmpty.querySelectorAll(".sp-empty-state").forEach((el) => el.remove());
+      const hasText = (cloneWithoutEmpty.textContent || "").trim().length > 0;
+
       if (!hasMedia && !hasText) {
-        const emptyBox = document.createElement("div");
-        emptyBox.className = "sp-empty-state";
-        emptyBox.innerHTML = \`
-          <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
-          <div class="sp-empty-copy">
-            <strong>Nota in preparazione</strong>
-            <span>Nessun contenuto inserito al momento.</span>
-          </div>
-        \`;
-        preview.appendChild(emptyBox);
+        const backlinksPanel = document.querySelector(".center .sp-backlinks-panel");
+        const backlinkItems = backlinksPanel ? Array.from(backlinksPanel.querySelectorAll(".sp-backlink-item")) : [];
+        const hasBacklinks = Boolean(backlinksPanel && (backlinkItems.length > 0 || backlinksPanel.querySelector(".sp-backlink-card")));
+
+        if (hasBacklinks) {
+          if (existingEmpty) existingEmpty.remove();
+          if (articleEl) articleEl.classList.add("sp-only-backlinks");
+          for (const item of backlinkItems) {
+            if (item.dataset.spAutoExpanded === "1") continue;
+            item.dataset.spAutoExpanded = "1";
+            const btn = item.querySelector(".sp-backlink-toggle");
+            const box = item.querySelector(".sp-backlink-snippets");
+            if (btn && box) {
+              btn.setAttribute("aria-expanded", "true");
+              item.classList.add("is-open");
+              box.hidden = false;
+            }
+          }
+          return;
+        }
+
+        if (!existingEmpty) {
+          const emptyBox = document.createElement("div");
+          emptyBox.className = "sp-empty-state";
+          emptyBox.innerHTML = \`
+            <img src="\${staticBase}chibi/detective-question.png" alt="" class="sp-empty-chibi" />
+            <div class="sp-empty-copy">
+              <strong>Nota in preparazione</strong>
+              <span>Nessun contenuto inserito al momento.</span>
+            </div>
+          \`;
+          preview.appendChild(emptyBox);
+        }
       }
     }
   }
@@ -633,6 +666,18 @@ export default function DatabaseEnhancements({ allFiles }: QuartzComponentProps)
     document.addEventListener("DOMContentLoaded", runEnhancements);
     document.addEventListener("nav", runEnhancements);
     document.addEventListener("render", runEnhancements);
+    document.addEventListener("click", function(e) {
+      const btn = e.target && e.target.closest ? e.target.closest(".sp-backlink-toggle") : null;
+      if (!btn) return;
+      const item = btn.closest(".sp-backlink-item");
+      if (!item) return;
+      const box = item.querySelector(".sp-backlink-snippets");
+      if (!box) return;
+      const isOpen = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
+      item.classList.toggle("is-open", !isOpen);
+      box.hidden = isOpen;
+    });
   }
   if (document.readyState !== "loading") {
     runEnhancements();

@@ -1563,9 +1563,17 @@ footer ul li:first-child a {
     gap: 0.55rem;
     align-items: start;
   }
-  .sp-backlinks-list:has(> .sp-backlink-item:only-child) {
+  .sp-backlinks-list:has(> :only-child) {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.center > article.sp-only-backlinks {
+  display: none !important;
+}
+
+.center:has(> article.sp-only-backlinks) .sp-backlinks-panel {
+  margin-top: 0.65rem !important;
 }
 
 .sp-backlink-item {
@@ -1573,6 +1581,7 @@ footer ul li:first-child a {
   border: 1px solid var(--gray);
   border-radius: 7px;
   overflow: hidden;
+  transition: border-color 0.15s ease;
 }
 
 .sp-backlink-item:hover,
@@ -1639,12 +1648,10 @@ footer ul li:first-child a {
 .sp-backlink-snippets {
   border-top: 1px solid var(--gray);
   background: var(--lightgray);
-  padding: 0.5rem 0.72rem;
+  padding: 0.58rem 0.75rem;
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-  max-height: 220px;
-  overflow-y: auto;
+  gap: 0.48rem;
 }
 
 .sp-backlink-snippets[hidden] {

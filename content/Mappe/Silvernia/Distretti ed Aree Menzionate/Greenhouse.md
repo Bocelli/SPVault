@@ -1,8 +1,8 @@
-Serra situata vicino all'ufficio del [[Detective]], dove lavora [[Bryony]] e dove appare una versione adulta del protagonista.
+Serra situata vicino all'ufficio del [[Detective]], dove lavora [[Bryony]] e dove appare una versione adulta del protagonista. Il nome è Hypnos Garden
 
 ###### Tags
 
-#detective #sleepingbeauty #reactor
+#detective #sleepingbeauty #reactor #hypnosgarden
 
 *Data di creazione:*
 2026-12-20 01:18

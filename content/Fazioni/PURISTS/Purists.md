@@ -1,6 +1,6 @@
 Culto che ha l'obiettivo di rendere immortali gli umani attraverso il [[Silverium]]
 
-Troviamo dei templi dedicati a loro in vicinanza delle varie chiese e statue dell' [[The Order's Light]]
+Troviamo dei templi dedicati a loro in vicinanza delle varie chiese e statue dell' [[Order of Saints]]
 
 ![[Purists-1797849554121.webp|294]]![[Purists-1797849557575.webp|294]]![[Purists-1797849611083.webp|292]]
 
