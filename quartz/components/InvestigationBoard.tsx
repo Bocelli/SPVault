@@ -121,6 +121,22 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
               </button>
 
               <button
+                id="sp-board-fullscreen-btn"
+                type="button"
+                class="sp-board-util-btn sp-board-fs-trigger"
+                title="Metti a schermo intero l'interno della lavagna"
+                aria-label="Metti a schermo intero la lavagna"
+              >
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span class="sp-board-fs-label">Schermo intero</span>
+              </button>
+
+              <button
                 id="sp-board-close-btn"
                 type="button"
                 class="sp-board-close-btn"
@@ -195,6 +211,34 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
               </div>
 
               <div class="sp-board-canvas-host">
+                {/* Barra flottante quando la lavagna e' a schermo intero */}
+                <div id="sp-board-fs-bar" class="sp-board-fs-bar" hidden>
+                  <div class="sp-board-fs-left">
+                    <span id="sp-board-fs-title" class="sp-board-fs-title">Bacheca Investigativa</span>
+                    <span class="sp-board-fs-hint">Doppio clic su una nota per aprirla</span>
+                  </div>
+                  <div class="sp-board-fs-actions">
+                    <div class="sp-board-fs-switch" role="group" aria-label="Cambia vista lavagna">
+                      <button id="sp-board-fs-mode-timeline" type="button" class="sp-board-fs-mode-btn">Linea</button>
+                      <button id="sp-board-fs-mode-pinboard" type="button" class="sp-board-fs-mode-btn">Fili</button>
+                    </div>
+                    <button
+                      id="sp-board-fullscreen-exit"
+                      type="button"
+                      class="sp-board-fs-exit"
+                      title="Esci dallo schermo intero (Esc)"
+                    >
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="4 14 10 14 10 20"></polyline>
+                        <polyline points="20 10 14 10 14 4"></polyline>
+                        <line x1="14" y1="10" x2="21" y2="3"></line>
+                        <line x1="3" y1="21" x2="10" y2="14"></line>
+                      </svg>
+                      <span>Esci</span>
+                    </button>
+                  </div>
+                </div>
+
                 {/* Controlli Zoom flottanti (desktop + mobile) */}
                 <div class="sp-board-zoom-hud" role="group" aria-label="Controlli zoom lavagna">
                   <button id="sp-board-zoom-out" type="button" class="sp-board-zoom-btn" title="Riduci zoom" aria-label="Riduci zoom">
@@ -208,6 +252,14 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
                   </button>
                   <button id="sp-board-zoom-fit" type="button" class="sp-board-zoom-fit" title="Adatta tutta la lavagna allo schermo">
                     Adatta
+                  </button>
+                  <button id="sp-board-zoom-fs" type="button" class="sp-board-zoom-fs" title="Schermo intero lavagna" aria-label="Schermo intero lavagna">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
                   </button>
                 </div>
 
@@ -266,7 +318,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
               </div>
 
               <div id="sp-board-foot-timeline" class="sp-board-stage-foot">
-                <span>Rotella/pinch per zoom · Trascina lo sfondo per spostarti · Clicca una scheda per i dettagli</span>
+                <span>Rotella/pinch per zoom · Trascina lo sfondo · Doppio clic su una scheda per aprirla</span>
                 <span id="sp-board-tl-summary" class="sp-board-tl-summary"></span>
               </div>
 
@@ -282,7 +334,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
                     <i class="sp-thread-sample is-bridge"></i> Filo rosso tratteggiato: collegamento trovato
                   </span>
                 </div>
-                <span class="sp-board-pin-tip">Trascina le schede · Rotella/pinch per zoom</span>
+                <span class="sp-board-pin-tip">Trascina · Doppio clic per leggere · Rotella/pinch per zoom</span>
               </div>
             </div>
 
@@ -373,6 +425,72 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
             </aside>
           </div>
         </div>
+
+        {/* Pop-up lettore nota (stile Confronta) al doppio clic */}
+        <div
+          id="sp-board-note-popup"
+          class="sp-board-note-popup"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="sp-board-popup-title"
+          hidden
+        >
+          <div class="sp-board-popup-backdrop" data-board-popup-close="1"></div>
+          <div class="sp-board-popup-card">
+            <div class="sp-board-popup-head">
+              <div class="sp-board-popup-heading">
+                <button
+                  id="sp-board-popup-back"
+                  type="button"
+                  class="sp-board-popup-back"
+                  title="Torna alla nota precedente"
+                  aria-label="Indietro"
+                  hidden
+                >
+                  &lsaquo;
+                </button>
+                <span id="sp-board-popup-cat" class="sp-board-popup-eyebrow">Nota</span>
+                <a id="sp-board-popup-title" class="sp-board-popup-title" href="#">
+                  Titolo nota
+                </a>
+              </div>
+              <div class="sp-board-popup-actions">
+                <button
+                  id="sp-board-popup-focus"
+                  type="button"
+                  class="sp-board-popup-btn is-base"
+                  title="Imposta questa nota come Base della lavagna"
+                >
+                  Imposta come Base
+                </button>
+                <button
+                  id="sp-board-popup-personal"
+                  type="button"
+                  class="sp-board-popup-btn is-personal"
+                >
+                  + Aggiungi alla bacheca
+                </button>
+                <a
+                  id="sp-board-popup-open"
+                  href="#"
+                  class="sp-board-popup-btn is-primary"
+                >
+                  Apri pagina
+                </a>
+                <button
+                  id="sp-board-popup-close"
+                  type="button"
+                  class="sp-board-popup-close"
+                  aria-label="Chiudi anteprima nota (Esc)"
+                  title="Chiudi (Esc)"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+            <div id="sp-board-popup-body" class="sp-board-popup-body"></div>
+          </div>
+        </div>
       </div>
 
       <script
@@ -403,9 +521,20 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
   let cachedThumbs = null;
   let loadPromise = null;
   let clearConfirmTimer = null;
+  const notePopupCache = Object.create(null);
+  let lastCardTapCanon = "";
+  let lastCardTapTime = 0;
+
+  const ICON_FS_ENTER = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>';
+  const ICON_FS_EXIT = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>';
 
   const state = {
     isOpen: false,
+    canvasFullscreen: false,
+    popupOpen: false,
+    popupCanon: "",
+    popupUrl: "",
+    popupHistory: [],
     mode: "timeline",
     customMode: false,
     wasCustomBeforeFocus: false,
@@ -422,6 +551,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     tlNaturalW: 0,
     tlNaturalH: 0,
     desktopInspCollapsed: false,
+    wasInspCollapsedBeforeFs: false,
     clearArmed: false,
     boardNodes: [],
     boardEdges: [],
@@ -1529,6 +1659,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
   function bindPinDrag(container) {
     container.querySelectorAll(".sp-board-pin-wrap").forEach((wrap) => {
       wrap.addEventListener("pointerdown", (ev) => {
+        if (ev.button !== 0 && ev.pointerType === "mouse") return;
         const canon = wrap.getAttribute("data-pin-canon");
         if (!canon) return;
         const startX = ev.clientX, startY = ev.clientY;
@@ -1563,7 +1694,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
             }
             saveCustomPositions(savedOnly);
           } else if (!moved) {
-            selectNode(canon, true);
+            handleCardTap(canon);
           }
         };
 
@@ -1769,10 +1900,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
       footBridgeLegend.hidden = !(state.customMode && state.bridgeCanons.size > 0);
     }
 
-    const ws = document.getElementById("sp-board-workspace");
-    const reopenBtn = document.getElementById("sp-board-insp-reopen");
-    if (ws) ws.classList.toggle("is-insp-collapsed", Boolean(state.desktopInspCollapsed));
-    if (reopenBtn) reopenBtn.hidden = !state.desktopInspCollapsed;
+    syncInspectorVisibility();
 
     const tlView = document.getElementById("sp-board-view-timeline");
     const pinView = document.getElementById("sp-board-view-pinboard");
@@ -1807,15 +1935,329 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
       renderPinboard(center, nodes);
     }
 
+    syncFullscreenHUD();
     renderInspector(center);
+  }
+
+  function syncFullscreenHUD() {
+    const modal = document.getElementById("sp-board-modal");
+    const fsBar = document.getElementById("sp-board-fs-bar");
+    const fsTitle = document.getElementById("sp-board-fs-title");
+    const fsBtn = document.getElementById("sp-board-fullscreen-btn");
+    const fsZoomBtn = document.getElementById("sp-board-zoom-fs");
+    const fsTlBtn = document.getElementById("sp-board-fs-mode-timeline");
+    const fsPinBtn = document.getElementById("sp-board-fs-mode-pinboard");
+
+    if (modal) modal.classList.toggle("is-canvas-fullscreen", Boolean(state.canvasFullscreen));
+    if (fsBar) fsBar.hidden = !state.canvasFullscreen;
+    if (fsBtn) {
+      fsBtn.classList.toggle("is-active", Boolean(state.canvasFullscreen));
+      fsBtn.setAttribute("aria-pressed", state.canvasFullscreen ? "true" : "false");
+    }
+    if (fsZoomBtn) {
+      fsZoomBtn.classList.toggle("is-active", Boolean(state.canvasFullscreen));
+      fsZoomBtn.innerHTML = state.canvasFullscreen ? ICON_FS_EXIT : ICON_FS_ENTER;
+      fsZoomBtn.title = state.canvasFullscreen ? "Esci dallo schermo intero" : "Metti a schermo intero l'interno della lavagna";
+      fsZoomBtn.setAttribute("aria-label", fsZoomBtn.title);
+    }
+    if (fsTlBtn) fsTlBtn.classList.toggle("is-active", state.mode === "timeline");
+    if (fsPinBtn) fsPinBtn.classList.toggle("is-active", state.mode === "pinboard");
+    if (fsTitle) {
+      const tlHead = document.getElementById("sp-board-tl-heading");
+      fsTitle.textContent = (tlHead?.textContent || "Bacheca Investigativa").trim();
+    }
+  }
+
+  function syncInspectorVisibility() {
+    const ws = document.getElementById("sp-board-workspace");
+    const reopenBtn = document.getElementById("sp-board-insp-reopen");
+    const inspEl = document.getElementById("sp-board-inspector");
+    if (ws) ws.classList.toggle("is-insp-collapsed", Boolean(state.desktopInspCollapsed));
+    if (inspEl) inspEl.classList.toggle("is-mobile-open", Boolean(state.mobileInspOpen && (state.selectedCanon || state.boardNodes.length)));
+    if (reopenBtn) {
+      if (window.innerWidth < 1024) {
+        reopenBtn.hidden = !(state.canvasFullscreen && !state.mobileInspOpen);
+      } else {
+        reopenBtn.hidden = !state.desktopInspCollapsed;
+      }
+    }
+  }
+
+  function setCanvasFullscreen(nextVal) {
+    const enter = Boolean(nextVal);
+    if (enter && !state.canvasFullscreen) {
+      state.wasInspCollapsedBeforeFs = Boolean(state.desktopInspCollapsed);
+      state.desktopInspCollapsed = true;
+      state.mobileInspOpen = false;
+    } else if (!enter && state.canvasFullscreen) {
+      state.desktopInspCollapsed = Boolean(state.wasInspCollapsedBeforeFs);
+      state.mobileInspOpen = false;
+    }
+    state.canvasFullscreen = enter;
+    syncFullscreenHUD();
+    syncInspectorVisibility();
+    if (state.isOpen) {
+      applyBoardZoom();
+      if (state.mode === "pinboard") {
+        if (window.innerWidth < 900 || window.innerHeight < 560) {
+          fitBoardToViewport();
+        } else {
+          centerPinboardScroll();
+        }
+      }
+    }
+  }
+
+  function resolvePopupUrlAttrs(root, baseUrl) {
+    const elems = root.querySelectorAll("[href], [src], [poster]");
+    for (const el of elems) {
+      for (const attr of ["href", "src", "poster"]) {
+        const val = el.getAttribute(attr);
+        if (!val) continue;
+        const trimmed = val.trim();
+        if (
+          trimmed.startsWith("#") ||
+          trimmed.startsWith("data:") ||
+          trimmed.startsWith("mailto:") ||
+          trimmed.startsWith("javascript:")
+        ) {
+          continue;
+        }
+        try {
+          const resolved = new URL(trimmed, baseUrl).href;
+          el.setAttribute(attr, resolved);
+          if (attr === "href" && el.tagName === "A") {
+            const u = new URL(resolved);
+            const isImgFile = /\\.(jpe?g|png|gif|webp|svg|bmp|avif)(\\?.*)?$/i.test(u.pathname);
+            if (u.origin === window.location.origin && !isImgFile && !u.pathname.includes("/_multimedia/")) {
+              el.setAttribute("data-router-ignore", "true");
+            }
+          }
+        } catch {}
+      }
+    }
+  }
+
+  function loadTwitterInPopup(container) {
+    const tweets = container.querySelectorAll("blockquote.twitter-tweet");
+    if (!tweets.length) return;
+    const isDark = document.documentElement.getAttribute("saved-theme") === "dark";
+    for (const t of tweets) {
+      t.setAttribute("data-theme", isDark ? "dark" : "light");
+    }
+    if (window.twttr && window.twttr.widgets) {
+      window.twttr.widgets.load(container);
+      return;
+    }
+    if (!document.getElementById("sp-twitter-widgets-js")) {
+      const s = document.createElement("script");
+      s.id = "sp-twitter-widgets-js";
+      s.async = true;
+      s.src = "https://platform.twitter.com/widgets.js";
+      s.charset = "utf-8";
+      s.onload = function() {
+        if (window.twttr && window.twttr.widgets) {
+          window.twttr.widgets.load(container);
+        }
+      };
+      document.body.appendChild(s);
+    }
+  }
+
+  function syncPopupActions() {
+    const backBtn = document.getElementById("sp-board-popup-back");
+    const focusBtn = document.getElementById("sp-board-popup-focus");
+    const personalBtn = document.getElementById("sp-board-popup-personal");
+    const openBtn = document.getElementById("sp-board-popup-open");
+    const titleEl = document.getElementById("sp-board-popup-title");
+    const catEl = document.getElementById("sp-board-popup-cat");
+
+    const doc = state.popupCanon ? cachedByCanon?.[state.popupCanon] : null;
+    if (backBtn) backBtn.hidden = state.popupHistory.length === 0;
+    if (catEl) {
+      catEl.textContent = doc
+        ? (state.customMode && state.bridgeCanons.has(doc.canon) ? (doc.category + " · Trovato") : doc.category)
+        : "Nota";
+    }
+    if (titleEl) {
+      titleEl.textContent = doc ? doc.title : (titleEl.textContent || "Nota");
+      titleEl.setAttribute("href", state.popupUrl || "#");
+    }
+    if (openBtn) {
+      openBtn.setAttribute("href", state.popupUrl || "#");
+    }
+    if (focusBtn) {
+      focusBtn.hidden = !doc;
+      if (doc) {
+        const isAlreadyBase = !state.customMode && state.focusCanon === doc.canon && !state.query;
+        focusBtn.disabled = isAlreadyBase;
+        focusBtn.textContent = isAlreadyBase ? "Base attuale" : "Imposta come Base";
+      }
+    }
+    if (personalBtn) {
+      const canSave = Boolean(doc && !isExcludedSlug(doc.canon));
+      personalBtn.hidden = !canSave;
+      if (canSave && doc) {
+        const saved = isInCustomBoard(doc.canon);
+        personalBtn.classList.toggle("is-saved", saved);
+        personalBtn.textContent = saved ? "✓ Nella bacheca" : "+ Aggiungi alla bacheca";
+      }
+    }
+  }
+
+  async function openNotePopup(targetCanonOrHref, pushHistory, preserveHistory) {
+    const popup = document.getElementById("sp-board-note-popup");
+    const bodyEl = document.getElementById("sp-board-popup-body");
+    const titleEl = document.getElementById("sp-board-popup-title");
+    if (!popup || !bodyEl) return;
+
+    let doc = null;
+    let targetHref = "";
+    const rawStr = String(targetCanonOrHref || "").trim();
+    if (!rawStr) return;
+
+    if (cachedByCanon?.[rawStr]) {
+      doc = cachedByCanon[rawStr];
+      targetHref = doc.href;
+    } else {
+      try {
+        const u = new URL(rawStr, window.location.origin);
+        const maybeCanon = canonSlug(u.pathname);
+        if (cachedByCanon?.[maybeCanon]) {
+          doc = cachedByCanon[maybeCanon];
+        } else if (cachedDocs) {
+          doc = cachedDocs.find((d) => canonSlug(d.href) === maybeCanon) || null;
+        }
+        targetHref = u.href.split("#")[0];
+      } catch {
+        return;
+      }
+    }
+    if (!targetHref) return;
+    const fullUrl = new URL(targetHref, window.location.origin).href.split("#")[0];
+
+    if (pushHistory && state.popupOpen && state.popupUrl && state.popupUrl !== fullUrl) {
+      state.popupHistory.push({ canon: state.popupCanon, url: state.popupUrl });
+    } else if (!pushHistory && !preserveHistory) {
+      state.popupHistory = [];
+    }
+
+    state.popupOpen = true;
+    state.popupCanon = doc ? doc.canon : canonSlug(new URL(fullUrl).pathname);
+    state.popupUrl = fullUrl;
+    state.mobileInspOpen = false;
+    const inspEl = document.getElementById("sp-board-inspector");
+    if (inspEl) inspEl.classList.remove("is-mobile-open");
+
+    if (titleEl && doc) titleEl.textContent = doc.title;
+    syncPopupActions();
+    popup.hidden = false;
+
+    if (notePopupCache[fullUrl]) {
+      bodyEl.innerHTML = notePopupCache[fullUrl];
+      bodyEl.scrollTop = 0;
+      const h1Txt = bodyEl.querySelector("h1.article-title")?.textContent?.trim();
+      if (titleEl && h1Txt) titleEl.textContent = h1Txt;
+      loadTwitterInPopup(bodyEl);
+      return;
+    }
+
+    bodyEl.innerHTML = '<div class="sp-compare-loading">Caricamento nota...</div>';
+    try {
+      const res = await fetch(fullUrl, { credentials: "same-origin" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const html = await res.text();
+      if (!state.popupOpen || state.popupUrl !== fullUrl) return;
+
+      const parsed = new DOMParser().parseFromString(html, "text/html");
+      const center = parsed.querySelector(".center");
+      if (!center) throw new Error("Contenuto non trovato");
+
+      const wrapper = document.createElement("div");
+      wrapper.className = "sp-compare-fragment";
+
+      const bc = center.querySelector(".breadcrumb-container");
+      if (bc) {
+        const crumbs = Array.from(bc.querySelectorAll(".breadcrumb-element a"))
+          .map((a) => (a.textContent || "").trim())
+          .filter(Boolean);
+        if (crumbs.length > 1) {
+          const trail = document.createElement("div");
+          trail.className = "sp-compare-crumbs";
+          trail.textContent = crumbs.slice(0, -1).join(" › ");
+          wrapper.appendChild(trail);
+        }
+      }
+
+      const fetchedH1 = center.querySelector("h1.article-title");
+      if (fetchedH1) {
+        wrapper.appendChild(fetchedH1.cloneNode(true));
+        if (titleEl) titleEl.textContent = (fetchedH1.textContent || doc?.title || "Nota").trim();
+      }
+
+      const props = center.querySelector(".page-header .properties, .page-header .note-properties");
+      if (props) wrapper.appendChild(props.cloneNode(true));
+
+      const banner = center.querySelector(".sp-char-banner");
+      if (banner) wrapper.appendChild(banner.cloneNode(true));
+
+      const article = center.querySelector("article");
+      const backlinks = center.querySelector(".sp-backlinks-panel");
+      if (article) {
+        const clonedArticle = article.cloneNode(true);
+        const preview = clonedArticle.querySelector(".markdown-preview-view");
+        const hasRealArticle = Boolean(
+          preview &&
+          ((preview.textContent || "").trim().length > 0 ||
+            preview.querySelector("img, video, iframe, blockquote, ul, ol, pre, table, figure, embed, object, .external-embed"))
+        );
+        if (hasRealArticle || !backlinks) {
+          wrapper.appendChild(clonedArticle);
+        }
+      }
+      if (backlinks) wrapper.appendChild(backlinks.cloneNode(true));
+
+      resolvePopupUrlAttrs(wrapper, fullUrl);
+      notePopupCache[fullUrl] = wrapper.outerHTML;
+      bodyEl.innerHTML = notePopupCache[fullUrl];
+      bodyEl.scrollTop = 0;
+      loadTwitterInPopup(bodyEl);
+    } catch {
+      if (!state.popupOpen || state.popupUrl !== fullUrl) return;
+      bodyEl.innerHTML = '<div class="sp-compare-error">Impossibile caricare la nota in pop-up. <a href="' + escapeHtml(fullUrl) + '">Apri la nota direttamente</a></div>';
+    }
+  }
+
+  function closeNotePopup() {
+    const popup = document.getElementById("sp-board-note-popup");
+    state.popupOpen = false;
+    state.popupCanon = "";
+    state.popupUrl = "";
+    state.popupHistory = [];
+    if (popup) popup.hidden = true;
   }
 
   function selectNode(canon, openMobileDrawer) {
     state.selectedCanon = canon;
-    if (openMobileDrawer && window.innerWidth < 1024) {
+    if (openMobileDrawer && window.innerWidth < 1024 && !state.canvasFullscreen) {
       state.mobileInspOpen = true;
     }
     renderBoard();
+  }
+
+  function handleCardTap(canon) {
+    if (!canon) return;
+    const now = Date.now();
+    const isDouble = (lastCardTapCanon === canon && (now - lastCardTapTime) < 380);
+    lastCardTapCanon = canon;
+    lastCardTapTime = now;
+    if (isDouble) {
+      lastCardTapCanon = "";
+      lastCardTapTime = 0;
+      openNotePopup(canon, false);
+      return;
+    }
+    selectNode(canon, !state.canvasFullscreen);
   }
 
   function closeQuartzSearchModal() {
@@ -1848,6 +2290,16 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     state.selectedCanon = state.focusCanon || "";
     state.pinPositions = {};
     state.mobileInspOpen = false;
+    state.canvasFullscreen = false;
+    state.wasInspCollapsedBeforeFs = Boolean(state.desktopInspCollapsed);
+    state.popupOpen = false;
+    state.popupHistory = [];
+    lastCardTapCanon = "";
+    lastCardTapTime = 0;
+    const popupEl = document.getElementById("sp-board-note-popup");
+    if (popupEl) popupEl.hidden = true;
+    syncFullscreenHUD();
+    syncInspectorVisibility();
     state.zoom = (window.innerWidth < 680 || window.innerHeight < 560) ? 0.72 : (window.innerWidth < 1100 ? 0.85 : 1);
 
     const searchInput = document.getElementById("sp-board-search-input");
@@ -1877,8 +2329,16 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
   function closeBoard() {
     const modal = document.getElementById("sp-board-modal");
+    closeNotePopup();
+    if (state.canvasFullscreen) {
+      state.desktopInspCollapsed = Boolean(state.wasInspCollapsedBeforeFs);
+      state.canvasFullscreen = false;
+    }
+    syncFullscreenHUD();
+    syncInspectorVisibility();
     state.isOpen = false;
     state.mobileInspOpen = false;
+    lastCardTapCanon = "";
     if (modal) modal.hidden = true;
     document.documentElement.classList.remove("sp-board-locked");
   }
@@ -2080,6 +2540,38 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     window.__spBoardEventsBound = true;
 
     document.addEventListener("click", (e) => {
+      if (!state.isOpen || !state.popupOpen) return;
+      const target = e.target;
+      if (!(target instanceof Element)) return;
+      if (!target.closest("#sp-board-popup-body")) return;
+
+      const calloutTitle = target.closest("#sp-board-popup-body .callout.is-collapsible > .callout-title");
+      if (calloutTitle) {
+        e.preventDefault();
+        e.stopPropagation();
+        const callout = calloutTitle.closest(".callout");
+        if (callout) callout.classList.toggle("is-collapsed");
+        return;
+      }
+
+      const popupLink = target.closest("#sp-board-popup-body a[href]");
+      if (popupLink) {
+        const href = popupLink.getAttribute("href");
+        if (href && !href.startsWith("#")) {
+          try {
+            const url = new URL(href, window.location.origin);
+            const isImgFile = /\\.(jpe?g|png|gif|webp|svg|bmp|avif)(\\?.*)?$/i.test(url.pathname);
+            if (url.origin === window.location.origin && !isImgFile && !url.pathname.includes("/_multimedia/")) {
+              e.preventDefault();
+              e.stopPropagation();
+              openNotePopup(url.href, true);
+            }
+          } catch {}
+        }
+      }
+    }, true);
+
+    document.addEventListener("click", (e) => {
       const target = e.target;
       if (!(target instanceof Element)) return;
 
@@ -2111,20 +2603,27 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
       if (target.closest("#sp-board-insp-close-mobile")) {
         state.mobileInspOpen = false;
-        const inspEl = document.getElementById("sp-board-inspector");
-        if (inspEl) inspEl.classList.remove("is-mobile-open");
+        syncInspectorVisibility();
         return;
       }
 
       if (target.closest("#sp-board-insp-collapse")) {
         state.desktopInspCollapsed = true;
-        renderBoard();
+        syncInspectorVisibility();
+        applyBoardZoom();
         return;
       }
 
       if (target.closest("#sp-board-insp-reopen")) {
-        state.desktopInspCollapsed = false;
-        renderBoard();
+        if (window.innerWidth < 1024) {
+          state.mobileInspOpen = true;
+          renderInspector(null);
+          syncInspectorVisibility();
+        } else {
+          state.desktopInspCollapsed = false;
+          syncInspectorVisibility();
+          applyBoardZoom();
+        }
         return;
       }
 
@@ -2174,13 +2673,67 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
         return;
       }
 
-      if (target.closest("#sp-board-mode-timeline")) {
+      if (target.closest("#sp-board-fullscreen-btn") || target.closest("#sp-board-zoom-fs")) {
+        setCanvasFullscreen(!state.canvasFullscreen);
+        return;
+      }
+
+      if (target.closest("#sp-board-fullscreen-exit")) {
+        setCanvasFullscreen(false);
+        return;
+      }
+
+      if (target.closest("#sp-board-popup-close") || target.closest("[data-board-popup-close='1']")) {
+        closeNotePopup();
+        return;
+      }
+
+      if (target.closest("#sp-board-popup-back")) {
+        const prev = state.popupHistory.pop();
+        if (prev) openNotePopup(prev.canon || prev.url, false, true);
+        return;
+      }
+
+      if (target.closest("#sp-board-popup-focus")) {
+        const doc = state.popupCanon ? cachedByCanon?.[state.popupCanon] : null;
+        if (doc) {
+          closeNotePopup();
+          if (state.customMode) state.wasCustomBeforeFocus = true;
+          state.customMode = false;
+          state.focusCanon = doc.canon;
+          state.query = "";
+          state.seedCanons = [];
+          state.pinPositions = {};
+          const si = document.getElementById("sp-board-search-input");
+          if (si) si.value = "";
+          renderBoard();
+        }
+        return;
+      }
+
+      if (target.closest("#sp-board-popup-personal")) {
+        const doc = state.popupCanon ? cachedByCanon?.[state.popupCanon] : null;
+        if (doc) {
+          const added = toggleCustomCanon(doc.canon);
+          if (!added && state.customMode) {
+            const pos = loadCustomPositions();
+            delete pos[doc.canon];
+            saveCustomPositions(pos);
+            delete state.pinPositions[doc.canon];
+          }
+          renderBoard();
+          syncPopupActions();
+        }
+        return;
+      }
+
+      if (target.closest("#sp-board-mode-timeline") || target.closest("#sp-board-fs-mode-timeline")) {
         state.mode = "timeline";
         renderBoard();
         return;
       }
 
-      if (target.closest("#sp-board-mode-pinboard")) {
+      if (target.closest("#sp-board-mode-pinboard") || target.closest("#sp-board-fs-mode-pinboard")) {
         state.mode = "pinboard";
         state.pinPositions = {};
         renderBoard();
@@ -2259,7 +2812,22 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
       const cardEl = target.closest(".sp-board-timeline [data-board-canon]");
       if (cardEl) {
-        selectNode(cardEl.getAttribute("data-board-canon") || "", true);
+        handleCardTap(cardEl.getAttribute("data-board-canon") || "");
+        return;
+      }
+
+      const openPopupPage = target.closest("#sp-board-popup-open, #sp-board-popup-title");
+      if (openPopupPage) {
+        const href = openPopupPage.getAttribute("href");
+        if (href && href !== "#") {
+          e.preventDefault();
+          closeBoard();
+          if (typeof window.spaNavigate === "function") {
+            window.spaNavigate(new URL(href, window.location.origin), false);
+          } else {
+            window.location.href = href;
+          }
+        }
         return;
       }
 
@@ -2350,8 +2918,15 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && state.isOpen) {
+        if (document.querySelector(".sp-lightbox.active")) return;
         e.preventDefault();
-        closeBoard();
+        if (state.popupOpen) {
+          closeNotePopup();
+        } else if (state.canvasFullscreen) {
+          setCanvasFullscreen(false);
+        } else {
+          closeBoard();
+        }
       }
     });
 
