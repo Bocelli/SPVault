@@ -180,6 +180,17 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
                     <i class="sp-leg-swatch is-note"></i>
                     <span>Scheda testo</span>
                   </button>
+                  <button
+                    id="sp-board-filter-bridges"
+                    type="button"
+                    class="sp-board-filter-pill is-active is-bridge-filter"
+                    aria-pressed="true"
+                    title="Mostra o nascondi i collegamenti trovati automaticamente tra le tue note"
+                    hidden
+                  >
+                    <i class="sp-leg-swatch is-bridge"></i>
+                    <span id="sp-board-filter-bridges-label">Collegamenti trovati</span>
+                  </button>
                 </div>
               </div>
 
@@ -267,6 +278,9 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
                   <span>
                     <i class="sp-thread-sample is-gold"></i> Filo oro: #tag condiviso
                   </span>
+                  <span id="sp-board-foot-bridge-legend" hidden>
+                    <i class="sp-thread-sample is-bridge"></i> Filo rosso tratteggiato: collegamento trovato
+                  </span>
                 </div>
                 <span class="sp-board-pin-tip">Trascina le schede · Rotella/pinch per zoom</span>
               </div>
@@ -276,9 +290,14 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
             <aside id="sp-board-inspector" class="sp-board-inspector" aria-label="Dettaglio reperto">
               <div class="sp-board-insp-head">
                 <div class="sp-board-insp-meta">
-                  <span id="sp-board-insp-cat" class="sp-board-insp-cat">
-                    Scheda
-                  </span>
+                  <div class="sp-board-insp-badges">
+                    <span id="sp-board-insp-cat" class="sp-board-insp-cat">
+                      Scheda
+                    </span>
+                    <span id="sp-board-insp-bridge-pill" class="sp-board-insp-bridge-pill" hidden>
+                      Collegamento trovato
+                    </span>
+                  </div>
                   <h3 id="sp-board-insp-title" class="sp-board-insp-title">
                     Seleziona un nodo
                   </h3>
@@ -398,6 +417,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     showTagThreads: true,
     showPhotos: true,
     showTextCards: true,
+    showBridges: true,
     zoom: 1,
     tlNaturalW: 0,
     tlNaturalH: 0,
@@ -405,6 +425,9 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     clearArmed: false,
     boardNodes: [],
     boardEdges: [],
+    bridgeCanons: new Set(),
+    bridgeTotalCount: 0,
+    bridgeConnectionsByCanon: {},
     pinPositions: {},
     mobileInspOpen: false
   };
@@ -667,31 +690,98 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
   }
 
   function buildBoardGraph() {
-    if (!cachedDocs) return { center: null, nodes: [], edges: [] };
+    if (!cachedDocs) return { center: null, nodes: [], edges: [], bridgeCanons: new Set(), totalBridgeCount: 0, bridgeConnectionsByCanon: {} };
 
     if (state.customMode) {
       const saved = loadCustomCanons();
-      let nodes = saved
-        .map((c) => cachedByCanon[c])
-        .filter(Boolean)
-        .filter((n) => (n.thumb ? state.showPhotos : state.showTextCards));
+      const savedDocsAll = saved.map((c) => cachedByCanon[c]).filter(Boolean);
+      const savedSet = new Set(savedDocsAll.map((d) => d.canon));
+
+      const rawBridges = [];
+      const bridgeConnectionsByCanon = Object.create(null);
+
+      // Quando l'utente ha inserito almeno 2 note, individua i nodi ponte diretti che le connettono
+      if (savedDocsAll.length >= 2) {
+        const bridgeMap = Object.create(null);
+        for (const sDoc of savedDocsAll) {
+          const neighbors = new Set();
+          for (const outCanon of sDoc.links) {
+            if (!savedSet.has(outCanon) && cachedByCanon[outCanon] && !isExcludedSlug(outCanon)) {
+              neighbors.add(outCanon);
+            }
+          }
+          for (const inCanon of cachedInlinks[sDoc.canon] || []) {
+            if (!savedSet.has(inCanon) && cachedByCanon[inCanon] && !isExcludedSlug(inCanon)) {
+              neighbors.add(inCanon);
+            }
+          }
+          for (const nbrCanon of neighbors) {
+            if (!bridgeMap[nbrCanon]) {
+              bridgeMap[nbrCanon] = { doc: cachedByCanon[nbrCanon], hits: new Set() };
+            }
+            bridgeMap[nbrCanon].hits.add(sDoc.canon);
+          }
+        }
+
+        const qualified = Object.values(bridgeMap).filter((entry) => entry.hits.size >= 2);
+        qualified.sort((a, b) => {
+          if (b.hits.size !== a.hits.size) return b.hits.size - a.hits.size;
+          const aThumb = a.doc.thumb ? 1 : 0;
+          const bThumb = b.doc.thumb ? 1 : 0;
+          if (bThumb !== aThumb) return bThumb - aThumb;
+          const aStory = a.doc.group === "story" ? 1 : 0;
+          const bStory = b.doc.group === "story" ? 1 : 0;
+          if (aStory !== bStory) return aStory - bStory;
+          return a.doc.order - b.doc.order;
+        });
+
+        const MAX_BRIDGES = 8;
+        for (const entry of qualified.slice(0, MAX_BRIDGES)) {
+          rawBridges.push(entry.doc);
+          bridgeConnectionsByCanon[entry.doc.canon] = Array.from(entry.hits);
+        }
+      }
+
+      const visibleSaved = savedDocsAll.filter((n) => (n.thumb ? state.showPhotos : state.showTextCards));
+      const visibleBridges = state.showBridges
+        ? rawBridges.filter((n) => (n.thumb ? state.showPhotos : state.showTextCards))
+        : [];
+      const bridgeCanons = new Set(visibleBridges.map((d) => d.canon));
+      const nodes = visibleSaved.concat(visibleBridges);
 
       const edges = [];
       for (let i = 0; i < nodes.length; i++) {
         for (let j = i + 1; j < nodes.length; j++) {
           const a = nodes[i];
           const b = nodes[j];
-          if (isDirectlyLinked(a, b)) {
-            edges.push({ a: a.canon, b: b.canon, kind: "direct", label: "Link diretto" });
-          } else if (state.showTagThreads) {
-            const st = getSharedTags(a, b);
-            if (st.length >= 1) {
-              edges.push({ a: a.canon, b: b.canon, kind: "tag", label: "#" + st[0] });
+          const aBridge = bridgeCanons.has(a.canon);
+          const bBridge = bridgeCanons.has(b.canon);
+
+          if (aBridge && bBridge) continue;
+
+          if (!aBridge && !bBridge) {
+            if (isDirectlyLinked(a, b)) {
+              edges.push({ a: a.canon, b: b.canon, kind: "direct", label: "Link diretto" });
+            } else if (state.showTagThreads) {
+              const st = getSharedTags(a, b);
+              if (st.length >= 1) {
+                edges.push({ a: a.canon, b: b.canon, kind: "tag", label: "#" + st[0] });
+              }
             }
+          } else if (isDirectlyLinked(a, b)) {
+            edges.push({ a: a.canon, b: b.canon, kind: "bridge", label: "Collegamento trovato" });
           }
         }
       }
-      return { center: null, nodes, edges };
+
+      return {
+        center: null,
+        nodes,
+        edges,
+        bridgeCanons,
+        totalBridgeCount: rawBridges.length,
+        bridgeConnectionsByCanon
+      };
     }
 
     const q = (state.query || "").trim().toLowerCase();
@@ -893,18 +983,20 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
   function renderCardHtml(doc, tiltDeg, isPinboard, highlightTerms) {
     const isSel = state.selectedCanon === doc.canon;
+    const isBridge = state.customMode && state.bridgeCanons.has(doc.canon);
     const connected = !state.selectedCanon ||
       doc.canon === state.selectedCanon ||
       state.boardEdges.some((e) => (e.a === state.selectedCanon && e.b === doc.canon) || (e.b === state.selectedCanon && e.a === doc.canon));
     const dimCls = isSel || connected ? "" : " is-dimmed";
     const selCls = isSel ? " is-selected" : "";
+    const bridgeCls = isBridge ? " is-bridge" : "";
     const pinHtml = isPinboard
-      ? '<span class="sp-board-pin ' + (doc.group === "motive" ? "is-gold" : "is-red") + '"></span>'
+      ? '<span class="sp-board-pin ' + (isBridge ? "is-bridge" : (doc.group === "motive" ? "is-gold" : "is-red")) + '"></span>'
       : '<span class="sp-board-star"></span>';
 
     if (doc.thumb) {
       return (
-        '<button type="button" data-board-canon="' + escapeHtml(doc.canon) + '" style="transform:rotate(' + tiltDeg + 'deg)" class="sp-board-card is-photo' + selCls + dimCls + (isPinboard ? ' is-pin-card' : '') + '">' +
+        '<button type="button" data-board-canon="' + escapeHtml(doc.canon) + '" style="transform:rotate(' + tiltDeg + 'deg)" class="sp-board-card is-photo' + selCls + dimCls + bridgeCls + (isPinboard ? ' is-pin-card' : '') + '">' +
           pinHtml +
           '<div class="sp-board-card-photo' + (doc.isPortrait ? ' is-portrait' : '') + '">' +
             '<img src="' + escapeHtml(doc.thumb) + '" alt="' + escapeHtml(doc.title) + '" loading="lazy" />' +
@@ -919,7 +1011,7 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
     const shortTxt = extractSnippetForQuery(doc, highlightTerms);
     return (
-      '<button type="button" data-board-canon="' + escapeHtml(doc.canon) + '" style="transform:rotate(' + tiltDeg + 'deg)" class="sp-board-card is-paper' + selCls + dimCls + (isPinboard ? ' is-pin-card' : '') + '">' +
+      '<button type="button" data-board-canon="' + escapeHtml(doc.canon) + '" style="transform:rotate(' + tiltDeg + 'deg)" class="sp-board-card is-paper' + selCls + dimCls + bridgeCls + (isPinboard ? ' is-pin-card' : '') + '">' +
         pinHtml +
         '<div class="sp-board-paper-title">' + escapeHtml(doc.title) + '</div>' +
         '<div class="sp-board-paper-body">' + shortTxt + '</div>' +
@@ -943,11 +1035,18 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     const headingEl = document.getElementById("sp-board-tl-heading");
     if (!headingEl) return;
     if (state.customMode) {
-      const total = loadCustomCanons().length;
+      const totalSaved = loadCustomCanons().length;
+      const savedWord = totalSaved === 1 ? " scheda salvata" : " schede salvate";
+      let extra = "";
+      if (state.bridgeTotalCount > 0) {
+        extra = ' <span class="sp-board-focus-bridge-note">&middot; +' + state.bridgeTotalCount + (state.bridgeTotalCount === 1 ? " collegamento trovato" : " collegamenti trovati") + '</span>';
+      } else if (totalSaved === 1) {
+        extra = ' <span class="sp-board-focus-hint-note">&middot; aggiungi un&rsquo;altra nota per trovare collegamenti</span>';
+      }
       headingEl.innerHTML =
         '<span class="sp-board-focus-prefix">Bacheca Personale:</span> <span class="sp-board-focus-name">' +
-        total + (total === 1 ? " scheda salvata" : " schede salvate") +
-        '</span>';
+        totalSaved + savedWord +
+        '</span>' + extra;
       return;
     }
     const label = center
@@ -1131,14 +1230,17 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     }
 
     const terms = getActiveHighlightTerms(center);
-    const others = nodes.filter((n) => !center || n.canon !== center.canon);
+    const savedPool = state.customMode ? nodes.filter((n) => !state.bridgeCanons.has(n.canon)) : nodes;
+    const bridgePool = state.customMode ? nodes.filter((n) => state.bridgeCanons.has(n.canon)) : [];
+
+    const others = savedPool.filter((n) => !center || n.canon !== center.canon);
     const entities = others.filter((n) => n.group === "entity");
     const cases = others.filter((n) => n.group === "case");
     const stories = others.filter((n) => n.group === "story").sort((a, b) => a.order - b.order);
     const motives = others.filter((n) => n.group === "motive" || n.group === "source");
 
     const columns = [];
-    if (center && nodes.some((n) => n.canon === center.canon)) {
+    if (center && savedPool.some((n) => n.canon === center.canon)) {
       columns.push({ label: "Base", items: [center] });
     }
     if (cases.length) columns.push({ label: "Casi & Eventi", items: cases });
@@ -1160,16 +1262,29 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
       }
     }
     if (motives.length) columns.push({ label: "Motives, Concetti & Fonti", items: motives });
+    if (bridgePool.length) {
+      for (let i = 0; i < bridgePool.length; i += 4) {
+        columns.push({
+          label: i === 0 ? ("Collegamenti trovati (" + bridgePool.length + ")") : "Altri collegamenti",
+          items: bridgePool.slice(i, i + 4),
+          isBridgeCol: true
+        });
+      }
+    }
 
-    summaryEl.textContent = nodes.length + " prove · " + columns.length + " tappe";
+    if (state.customMode && bridgePool.length) {
+      summaryEl.textContent = savedPool.length + " salvate · +" + bridgePool.length + " trovati · " + columns.length + " tappe";
+    } else {
+      summaryEl.textContent = nodes.length + " prove · " + columns.length + " tappe";
+    }
 
     let html = '<div id="sp-board-tl-sizer" class="sp-board-tl-sizer"><div class="sp-board-tl-row">';
     columns.forEach((col, cIdx) => {
       if (cIdx > 0) {
-        html += '<div class="sp-board-connector-h"><span class="sp-board-dots-h"></span><span class="sp-board-bead"></span><span class="sp-board-dots-h"></span></div>';
+        html += '<div class="sp-board-connector-h' + (col.isBridgeCol ? ' is-bridge-conn' : '') + '"><span class="sp-board-dots-h"></span><span class="sp-board-bead"></span><span class="sp-board-dots-h"></span></div>';
       }
-      html += '<div class="sp-board-col">';
-      html += '<div class="sp-board-col-label">' + escapeHtml(col.label) + '</div>';
+      html += '<div class="sp-board-col' + (col.isBridgeCol ? ' is-bridge-col' : '') + '">';
+      html += '<div class="sp-board-col-label' + (col.isBridgeCol ? ' is-bridge-lbl' : '') + '">' + escapeHtml(col.label) + '</div>';
       if (col.items.length === 1) {
         const it = col.items[0];
         html += renderCardHtml(it, it.thumb ? 0 : -1, false, terms);
@@ -1202,6 +1317,95 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     const minDx = 198, minDy = 164;
     const minX = 108, maxX = W - 108;
     const minY = 96, maxY = H - 96;
+
+    const isCustomWithBridges = state.customMode && nodes.some((n) => state.bridgeCanons.has(n.canon));
+    if (isCustomWithBridges) {
+      const savedNodes = nodes.filter((n) => !state.bridgeCanons.has(n.canon));
+      const bridgeNodes = nodes.filter((n) => state.bridgeCanons.has(n.canon));
+      const savedPositions = loadCustomPositions();
+
+      if (savedNodes.length === 2) {
+        savedNodes.forEach((n, idx) => {
+          const sp = savedPositions[n.canon];
+          if (sp && typeof sp.x === "number" && typeof sp.y === "number") {
+            pos[n.canon] = { x: sp.x, y: sp.y };
+          } else {
+            pos[n.canon] = { x: idx === 0 ? 275 : 965, y: cy };
+          }
+        });
+      } else {
+        savedNodes.forEach((n, idx) => {
+          const sp = savedPositions[n.canon];
+          if (sp && typeof sp.x === "number" && typeof sp.y === "number") {
+            pos[n.canon] = { x: sp.x, y: sp.y };
+          } else {
+            const ang = (idx / Math.max(savedNodes.length, 1)) * Math.PI * 2 - Math.PI / 2;
+            const rx = savedNodes.length <= 5 ? 395 : 445;
+            const ry = savedNodes.length <= 5 ? 215 : 235;
+            pos[n.canon] = {
+              x: Math.max(minX, Math.min(maxX, Math.round(cx + Math.cos(ang) * rx))),
+              y: Math.max(minY, Math.min(maxY, Math.round(cy + Math.sin(ang) * ry)))
+            };
+          }
+        });
+      }
+
+      // Disponi i nodi ponte tra le schede salvate che collegano
+      const bTotal = bridgeNodes.length;
+      bridgeNodes.forEach((bn, bIdx) => {
+        const anchors = (state.bridgeConnectionsByCanon[bn.canon] || [])
+          .map((ac) => pos[ac])
+          .filter(Boolean);
+        let ax = cx, ay = cy;
+        if (anchors.length > 0) {
+          ax = anchors.reduce((s, p) => s + p.x, 0) / anchors.length;
+          ay = anchors.reduce((s, p) => s + p.y, 0) / anchors.length;
+        }
+        const spreadOffset = (bIdx - (bTotal - 1) / 2) * 145;
+        const spreadX = (bIdx % 2 === 0 ? -1 : 1) * Math.min(bTotal * 18, 80);
+        pos[bn.canon] = {
+          x: Math.max(minX, Math.min(maxX, Math.round(ax + spreadX))),
+          y: Math.max(minY, Math.min(maxY, Math.round(ay + spreadOffset)))
+        };
+      });
+
+      const ids = nodes.map((n) => n.canon);
+      for (let iter = 0; iter < 36; iter++) {
+        for (let i = 0; i < ids.length; i++) {
+          for (let j = i + 1; j < ids.length; j++) {
+            const a = pos[ids[i]], b = pos[ids[j]];
+            if (!a || !b) continue;
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const ox = minDx - Math.abs(dx);
+            const oy = minDy - Math.abs(dy);
+            if (ox > 0 && oy > 0) {
+              const aAnchored = !state.bridgeCanons.has(ids[i]);
+              const bAnchored = !state.bridgeCanons.has(ids[j]);
+              const pushAxisX = ox < oy;
+              const shift = (pushAxisX ? ox : oy) * 0.55;
+              const sx = (dx === 0 ? (i % 2 === 0 ? 1 : -1) : Math.sign(dx));
+              const sy = (dy === 0 ? (j % 2 === 0 ? 1 : -1) : Math.sign(dy));
+              if (aAnchored && !bAnchored) {
+                if (pushAxisX) b.x += sx * shift * 1.8;
+                else b.y += sy * shift * 1.8;
+              } else if (!aAnchored && bAnchored) {
+                if (pushAxisX) a.x -= sx * shift * 1.8;
+                else a.y -= sy * shift * 1.8;
+              } else {
+                if (pushAxisX) { a.x -= sx * shift; b.x += sx * shift; }
+                else { a.y -= sy * shift; b.y += sy * shift; }
+              }
+              a.x = Math.max(minX, Math.min(maxX, Math.round(a.x)));
+              a.y = Math.max(minY, Math.min(maxY, Math.round(a.y)));
+              b.x = Math.max(minX, Math.min(maxX, Math.round(b.x)));
+              b.y = Math.max(minY, Math.min(maxY, Math.round(b.y)));
+            }
+          }
+        }
+      }
+      return pos;
+    }
 
     const others = nodes.filter((n) => !center || n.canon !== center.canon);
     if (center) pos[center.canon] = { x: cx, y: cy };
@@ -1265,10 +1469,11 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
       const midX = (x1 + x2) / 2;
       const midY = (y1 + y2) / 2 + 18 + Math.abs(x1 - x2) * 0.035;
       const active = !sel || edge.a === sel || edge.b === sel;
-      const stroke = edge.kind === "direct" ? "#d64541" : "#d4af6a";
-      const op = active ? (edge.kind === "direct" ? "0.92" : "0.75") : "0.14";
-      const sw = active ? (edge.kind === "direct" ? "2.2" : "1.6") : "1.2";
-      const dash = edge.kind === "tag" ? ' stroke-dasharray="5 4"' : "";
+      const isBridgeEdge = edge.kind === "bridge";
+      const stroke = isBridgeEdge ? "#df645e" : (edge.kind === "direct" ? "#d64541" : "#d4af6a");
+      const op = active ? (edge.kind === "direct" ? "0.92" : (isBridgeEdge ? "0.88" : "0.75")) : "0.14";
+      const sw = active ? (edge.kind === "direct" ? "2.2" : (isBridgeEdge ? "2.0" : "1.6")) : "1.2";
+      const dash = edge.kind === "tag" ? ' stroke-dasharray="5 4"' : (isBridgeEdge ? ' stroke-dasharray="4 3"' : "");
       out += '<path d="M ' + x1 + ' ' + y1 + ' Q ' + midX + ' ' + midY + ' ' + x2 + ' ' + y2 + '" fill="none" stroke="' + stroke + '" stroke-width="' + sw + '" stroke-opacity="' + op + '"' + dash + ' />';
     }
     svg.innerHTML = out;
@@ -1351,8 +1556,12 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
         const onUp = () => {
           wrap.removeEventListener("pointermove", onMove);
           wrap.removeEventListener("pointerup", onUp);
-          if (moved && state.customMode) {
-            saveCustomPositions(state.pinPositions);
+          if (moved && state.customMode && isInCustomBoard(canon)) {
+            const savedOnly = {};
+            for (const sc of loadCustomCanons()) {
+              if (state.pinPositions[sc]) savedOnly[sc] = state.pinPositions[sc];
+            }
+            saveCustomPositions(savedOnly);
           } else if (!moved) {
             selectNode(canon, true);
           }
@@ -1383,8 +1592,12 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
     const personalBtn = document.getElementById("sp-board-btn-personal-toggle");
 
+    const inspBridgePill = document.getElementById("sp-board-insp-bridge-pill");
     if (inspEl) {
       inspEl.classList.toggle("is-mobile-open", Boolean(state.mobileInspOpen && doc));
+    }
+    if (inspBridgePill) {
+      inspBridgePill.hidden = !(doc && state.customMode && state.bridgeCanons.has(doc.canon));
     }
 
     if (!doc) {
@@ -1443,16 +1656,20 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     if (countEl) countEl.textContent = String(activeEdges.length);
     if (connsEl) {
       if (activeEdges.length === 0) {
+        const customEmptyConn = loadCustomCanons().length < 2
+          ? 'Aggiungi almeno un&rsquo;altra nota alla tua bacheca personale per scoprire automaticamente i collegamenti tra i tuoi appunti, oppure premi &ldquo;Imposta come Base&rdquo;.'
+          : 'Nessun legame diretto o #tag trovato con le altre schede della tua bacheca. Premi &ldquo;Imposta come Base&rdquo; per esplorare tutto il database.';
         connsEl.innerHTML = '<div class="sp-board-no-conn">' + (state.customMode
-          ? 'Nessun filo diretto o #tag con le altre schede della tua bacheca. Premi &ldquo;Imposta come Base&rdquo; per espandere tutti i collegamenti nel database.'
+          ? customEmptyConn
           : 'Nessun legame diretto visibile nei risultati attuali. Premi &ldquo;Imposta come Base&rdquo; per espandere tutti i suoi collegamenti.') + '</div>';
       } else {
         connsEl.innerHTML = activeEdges.map((edge) => {
           const otherCanon = edge.a === doc.canon ? edge.b : edge.a;
           const other = cachedByCanon[otherCanon];
           if (!other) return "";
+          const dotCls = edge.kind === "bridge" ? "is-bridge" : (edge.kind === "direct" ? "is-red" : "is-gold");
           return '<button type="button" class="sp-board-conn-row" data-board-jump="' + escapeHtml(other.canon) + '">' +
-            '<span class="sp-board-conn-name"><i class="sp-board-conn-dot ' + (edge.kind === "direct" ? "is-red" : "is-gold") + '"></i>' + escapeHtml(other.title) + '</span>' +
+            '<span class="sp-board-conn-name"><i class="sp-board-conn-dot ' + dotCls + '"></i>' + escapeHtml(other.title) + '</span>' +
             '<span class="sp-board-conn-lbl">' + escapeHtml(edge.label) + '</span>' +
           '</button>';
         }).join("");
@@ -1479,9 +1696,13 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
   }
 
   function renderBoard() {
-    const { center, nodes, edges } = buildBoardGraph();
+    const graph = buildBoardGraph();
+    const { center, nodes, edges } = graph;
     state.boardNodes = nodes;
     state.boardEdges = edges;
+    state.bridgeCanons = graph.bridgeCanons || new Set();
+    state.bridgeTotalCount = graph.totalBridgeCount || 0;
+    state.bridgeConnectionsByCanon = graph.bridgeConnectionsByCanon || {};
 
     if (!nodes.some((n) => n.canon === state.selectedCanon)) {
       state.selectedCanon = (center && nodes.some((n) => n.canon === center.canon))
@@ -1493,7 +1714,14 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     updatePersonalHeaderBadge();
 
     const countEl = document.getElementById("sp-board-count-badge");
-    if (countEl) countEl.textContent = nodes.length + (nodes.length === 1 ? " nota" : " note");
+    if (countEl) {
+      if (state.customMode && state.bridgeCanons.size > 0) {
+        const savedVisible = nodes.length - state.bridgeCanons.size;
+        countEl.textContent = savedVisible + " + " + state.bridgeCanons.size + " trovati";
+      } else {
+        countEl.textContent = nodes.length + (nodes.length === 1 ? " nota" : " note");
+      }
+    }
 
     const originBtn = document.getElementById("sp-board-back-origin");
     if (originBtn) {
@@ -1517,6 +1745,9 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
 
     const photoPill = document.getElementById("sp-board-filter-photo");
     const textPill = document.getElementById("sp-board-filter-text");
+    const bridgePill = document.getElementById("sp-board-filter-bridges");
+    const bridgeLbl = document.getElementById("sp-board-filter-bridges-label");
+    const footBridgeLegend = document.getElementById("sp-board-foot-bridge-legend");
     if (photoPill) {
       photoPill.classList.toggle("is-active", state.showPhotos);
       photoPill.setAttribute("aria-pressed", state.showPhotos ? "true" : "false");
@@ -1524,6 +1755,18 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
     if (textPill) {
       textPill.classList.toggle("is-active", state.showTextCards);
       textPill.setAttribute("aria-pressed", state.showTextCards ? "true" : "false");
+    }
+    if (bridgePill) {
+      const showBridgeFilter = state.customMode && state.bridgeTotalCount > 0;
+      bridgePill.hidden = !showBridgeFilter;
+      bridgePill.classList.toggle("is-active", state.showBridges);
+      bridgePill.setAttribute("aria-pressed", state.showBridges ? "true" : "false");
+      if (bridgeLbl) {
+        bridgeLbl.textContent = "Collegamenti trovati (" + state.bridgeTotalCount + ")";
+      }
+    }
+    if (footBridgeLegend) {
+      footBridgeLegend.hidden = !(state.customMode && state.bridgeCanons.size > 0);
     }
 
     const ws = document.getElementById("sp-board-workspace");
@@ -1900,6 +2143,14 @@ export default function InvestigationBoard(_props: QuartzComponentProps) {
         }
         state.showTextCards = !state.showTextCards;
         renderBoard();
+        return;
+      }
+
+      if (target.closest("#sp-board-filter-bridges")) {
+        state.showBridges = !state.showBridges;
+        state.pinPositions = {};
+        renderBoard();
+        framePinboardViewport();
         return;
       }
 

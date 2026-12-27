@@ -3404,6 +3404,18 @@ html.sp-board-locked body {
   color: #f4f7fc;
 }
 
+.sp-board-focus-bridge-note {
+  color: #f09590;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.sp-board-focus-hint-note {
+  color: #93a3bc;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
 .sp-board-origin-pill {
   padding: 0.16rem 0.55rem;
   border-radius: 999px;
@@ -3488,6 +3500,16 @@ html.sp-board-locked body {
 
 .sp-board-filter-pill:not(.is-active) span {
   text-decoration: line-through;
+}
+
+.sp-board-filter-pill[hidden] {
+  display: none !important;
+}
+
+.sp-board-filter-pill.is-bridge-filter.is-active {
+  border-color: rgba(224, 96, 92, 0.58);
+  background: rgba(214, 69, 65, 0.16);
+  color: #f7c7c4;
 }
 
 .sp-board-canvas-host {
@@ -3610,6 +3632,12 @@ html.sp-board-locked body {
   transform: rotate(7deg);
 }
 
+.sp-leg-swatch.is-bridge {
+  border-radius: 999px;
+  background: rgba(214, 69, 65, 0.25);
+  border: 1.5px dashed #df645e;
+}
+
 .sp-board-timeline-canvas {
   position: relative;
   z-index: 2;
@@ -3665,6 +3693,14 @@ html.sp-board-locked body {
   flex-shrink: 0;
 }
 
+.sp-board-connector-h.is-bridge-conn .sp-board-dots-h {
+  background-image: radial-gradient(circle, rgba(223, 100, 94, 0.78) 1.5px, transparent 1.7px);
+}
+
+.sp-board-connector-h.is-bridge-conn .sp-board-bead {
+  background: #df645e;
+}
+
 .sp-board-col {
   display: flex;
   flex-direction: column;
@@ -3681,6 +3717,12 @@ html.sp-board-locked body {
   font-size: 0.74rem;
   font-weight: 600;
   color: #c2cde0;
+}
+
+.sp-board-col-label.is-bridge-lbl {
+  background: rgba(214, 69, 65, 0.14);
+  border-color: rgba(224, 96, 92, 0.48);
+  color: #f3a4a0;
 }
 
 .sp-board-branch-group {
@@ -3935,6 +3977,59 @@ html.sp-board-locked body {
   background: radial-gradient(circle at 35% 30%, #ffefb5, #c89738 72%);
 }
 
+.sp-board-pin.is-bridge {
+  background: radial-gradient(circle at 35% 30%, #ff9f9b, #b93632 72%);
+}
+
+.sp-board-card.is-bridge.is-photo {
+  background: linear-gradient(180deg, #271a20 0%, #191116 100%);
+  color: #f5e9ea;
+  border: 1.5px dashed rgba(224, 96, 92, 0.74);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.62);
+}
+
+.sp-board-card.is-bridge.is-paper {
+  background: linear-gradient(165deg, #25191f 0%, #181014 100%);
+  color: #f5e9ea;
+  border: 1.5px dashed rgba(224, 96, 92, 0.74);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.56);
+}
+
+.sp-board-card.is-bridge:hover {
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.76), 0 0 0 2px rgba(232, 116, 111, 0.85);
+}
+
+.sp-board-card.is-bridge.is-selected {
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.82), 0 0 0 2.5px #df645e;
+}
+
+.sp-board-card.is-bridge .sp-board-star {
+  background: radial-gradient(circle, #ffaba7 0%, #b83a36 100%);
+}
+
+.sp-board-card.is-bridge .sp-board-card-photo {
+  border-color: rgba(224, 96, 92, 0.42);
+}
+
+.sp-board-card.is-bridge .sp-board-card-title,
+.sp-board-card.is-bridge .sp-board-paper-title {
+  color: #faeff0;
+}
+
+.sp-board-card.is-bridge .sp-board-paper-title {
+  border-bottom-color: rgba(224, 96, 92, 0.3);
+}
+
+.sp-board-card.is-bridge .sp-board-paper-body {
+  color: #dcc2c4;
+}
+
+.sp-board-card.is-bridge .sp-board-card-cat,
+.sp-board-card.is-bridge .sp-board-paper-cat {
+  color: #e8928e;
+  border-top-color: rgba(224, 96, 92, 0.28);
+}
+
 .sp-board-card-photo {
   width: 100%;
   height: 86px;
@@ -4066,6 +4161,10 @@ mark.sp-board-hl {
   gap: 0.4rem;
 }
 
+.sp-board-thread-legend span[hidden] {
+  display: none !important;
+}
+
 .sp-thread-sample {
   display: inline-block;
   width: 18px;
@@ -4078,6 +4177,11 @@ mark.sp-board-hl {
 
 .sp-thread-sample.is-gold {
   background: #d4af6a;
+}
+
+.sp-thread-sample.is-bridge {
+  border-top: 2px dashed #df645e;
+  background: transparent;
 }
 
 .sp-board-empty-msg {
@@ -4147,6 +4251,13 @@ mark.sp-board-hl {
   min-width: 0;
 }
 
+.sp-board-insp-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
 .sp-board-insp-cat {
   display: inline-block;
   padding: 0.14rem 0.45rem;
@@ -4156,6 +4267,21 @@ mark.sp-board-hl {
   background: rgba(212, 175, 106, 0.15);
   color: #e4c37d;
   border: 1px solid rgba(212, 175, 106, 0.35);
+}
+
+.sp-board-insp-bridge-pill {
+  display: inline-block;
+  padding: 0.14rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: rgba(214, 69, 65, 0.16);
+  color: #f3a4a0;
+  border: 1px dashed rgba(224, 96, 92, 0.55);
+}
+
+.sp-board-insp-bridge-pill[hidden] {
+  display: none !important;
 }
 
 .sp-board-insp-title {
@@ -4318,6 +4444,10 @@ mark.sp-board-hl {
 
 .sp-board-conn-dot.is-gold {
   background: #d4af6a;
+}
+
+.sp-board-conn-dot.is-bridge {
+  background: #df645e;
 }
 
 .sp-board-conn-lbl {
