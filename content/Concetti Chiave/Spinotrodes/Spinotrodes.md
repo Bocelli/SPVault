@@ -17,6 +17,8 @@ Gli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di [[Si
 Sono un enorme complesso di reattori interconnessi costruito dall'[[UMI]]. 
 È pieno di innumerevoli Voltacell, che sono Silverillia simili a meduse...
 
+![[Spinotrodes-1798350972235.webp]]
+
 ![[Spinotrodes-1797817273824.webp]]
 
 Queste celle sono impilate una sull'altra a formare una torre di spinotrodes... e innumerevoli spinotrodes costituiscono la rete, l'indispensabile infrastruttura elettrica che mantiene in funzione la città.

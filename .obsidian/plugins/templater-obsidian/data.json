@@ -28,7 +28,12 @@
   "syntax_highlighting_mobile": false,
   "enabled_templates_hotkeys": [
     "Template/Modello Tags.md",
-    "Template/Modello Base.md"
+    "Template/Modello Base.md",
+    {
+      "template": "content/Template/Blocco Traduzione.md",
+      "insert_enabled": true,
+      "create_enabled": false
+    }
   ],
   "startup_templates": [],
   "intellisense_render": "1",
