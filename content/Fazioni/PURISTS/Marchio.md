@@ -7,4 +7,4 @@ e presente sul proiettile sparato per assassinare il detective
 ![[marchio-1797328835583.webp|283]]![[marchio-1797328849673.webp|285]]
 
 ###### Tags
-#marchio #detective
+#marchio #detective #purists 

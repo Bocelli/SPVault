@@ -6,6 +6,7 @@ import CharacterBanner from "../CharacterBanner"
 import BacklinksPanel from "../BacklinksPanel"
 import DatabaseEnhancements from "../DatabaseEnhancements"
 import ComparePanel from "../ComparePanel"
+import InvestigationBoard from "../InvestigationBoard"
 import HomeHubCards from "../HomeHubCards"
 import HomePatchCalendar from "../HomePatchCalendar"
 import StoryStepper from "../StoryStepper"
@@ -92,6 +93,7 @@ export const DefaultFrame: PageFrame = {
         <ImageLightbox {...componentData} />
         <DatabaseEnhancements {...componentData} />
         <ComparePanel {...componentData} />
+        <InvestigationBoard {...componentData} />
       </>
     )
   },

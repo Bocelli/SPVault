@@ -11,6 +11,7 @@ import { i18n } from "../../i18n"
 import { FilePath, FullSlug, SimpleSlug, joinSegments, simplifySlug } from "../../util/path"
 import { ContentDetails, ContentIndexExtension, QuartzEmitterPlugin } from "../types"
 import { ProcessedContent, QuartzPluginData } from "../vfile"
+import { transparentArtMap } from "../../components/transparentArtMap"
 
 /**
  * Built-in content index (formerly `@quartz-community/content-index`).
@@ -251,6 +252,78 @@ export function serializeContentIndex(idx: ContentIndexMap): string {
   return JSON.stringify(simplified)
 }
 
+function findFirstContentImage(node: unknown): string | null {
+  if (!node || typeof node !== "object") return null
+  const el = node as {
+    type?: string
+    tagName?: string
+    properties?: Record<string, unknown>
+    children?: unknown[]
+  }
+  if (el.type === "element" && el.tagName === "img") {
+    const raw = typeof el.properties?.src === "string" ? el.properties.src.trim() : ""
+    if (
+      raw &&
+      !raw.startsWith("data:") &&
+      !raw.includes("/chibi/") &&
+      !raw.includes("static/icon")
+    ) {
+      return raw
+    }
+  }
+  if (Array.isArray(el.children)) {
+    for (const child of el.children) {
+      const found = findFirstContentImage(child)
+      if (found) return found
+    }
+  }
+  return null
+}
+
+function resolveBoardThumb(slug: string, rawSrc: string): string {
+  if (/^https?:\/\//i.test(rawSrc) || rawSrc.startsWith("/")) return rawSrc
+  try {
+    return new URL(rawSrc, "https://board.local/" + slug).pathname
+  } catch {
+    return rawSrc
+  }
+}
+
+function collectBoardThumbs(content: ProcessedContent[]): Record<string, string> {
+  const thumbs: Record<string, string> = {}
+  for (const [tree, file] of content) {
+    const data = (file.data ?? {}) as QuartzPluginData
+    if (data.unlisted === true) continue
+    const slug = data.slug as string | undefined
+    if (
+      !slug ||
+      slug === "index" ||
+      slug === "404" ||
+      slug === "tag/index" ||
+      slug === "note-recenti/index" ||
+      slug.startsWith("tags/") ||
+      slug.startsWith("_multimedia/")
+    ) {
+      continue
+    }
+
+    const imgSrc = findFirstContentImage(tree)
+    if (imgSrc) {
+      thumbs[slug] = resolveBoardThumb(slug, imgSrc)
+      continue
+    }
+
+    const charMatch = /^personaggi\/([^/]+)\/index$/i.exec(slug)
+    if (charMatch) {
+      const arts = transparentArtMap[charMatch[1].toLowerCase()]
+      if (arts && arts.length > 0 && arts[0]?.src) {
+        thumbs[slug] = arts[0].src
+      }
+    }
+  }
+  return thumbs
+}
+
 export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (userOpts) => {
   const opts = { ...contentIndexDefaults, ...userOpts }
   const emitAll = async (ctx: BuildCtx, content: ProcessedContent[]): Promise<FilePath[]> => {
@@ -278,6 +351,14 @@ export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (userOpts) 
         joinSegments("static", "contentIndex"),
         ".json",
         serializeContentIndex(index),
+      ),
+    )
+    outputs.push(
+      await write(
+        ctx,
+        joinSegments("static", "board-thumbs"),
+        ".json",
+        JSON.stringify(collectBoardThumbs(content)),
       ),
     )
     return outputs
