@@ -16,7 +16,7 @@ Terminato lo scontro ci risvegliamo da Firtho:
 Ashley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *"formiche"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.
 
 ###### Tags
-#ashley #purists #silverium #firtho #cinderella #crematorium #grimm #umi #rex #lorin #riverconstabulary #silvernia #detective
+#ashley #purists #silverium #firtho #crematorium #grimm #umi #rex #lorin #riverconstabulary #silvernia #detective
 
 *Data di creazione:*
 2026-12-20 00:48

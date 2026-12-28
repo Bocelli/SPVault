@@ -4,7 +4,7 @@ Of Tinkers and Tunes
 
 -- "People say Kabooms bring bad news, but that's not true. We're good kids, keeping things lit bright!" -- 
 
-The Kaboom Team are akin to a hive of industrious bees, buzzing tirelessly around Silvernia's Spinotrodes. They never turn down fresh milk and a coin or two for their purses, but most of all, it is the companionship of their beloved Kaboom Team fellows that they treasure. Children without a home, they often gather together, singing their motto as one: "Mind for shocks, check the cables; keep things clean, activate once stable!"
+The [[Kaboom Team]] are akin to a hive of industrious bees, buzzing tirelessly around Silvernia's Spinotrodes. They never turn down fresh milk and a coin or two for their purses, but most of all, it is the companionship of their beloved Kaboom Team fellows that they treasure. Children without a home, they often gather together, singing their motto as one: "Mind for shocks, check the cables; keep things clean, activate once stable!"
 
 ###### Traduzione
 
@@ -23,4 +23,4 @@ Il Team Kaboom è come un alveare di api operaie, che ronzano instancabili attor
 ![[Captain Kaboom Profile Art.jpg]]
 
 ###### Tags
-#captainkaboom #spinotrodes #teamkaboom #umi
+#captainkaboom #spinotrodes #umi

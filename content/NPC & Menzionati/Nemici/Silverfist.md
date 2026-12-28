@@ -12,5 +12,6 @@ Forza! Lunga vita a Silverfist!
 
 >[!quote]- Traduzione
 >Lord Silverfist è una leggenda, in tutto e per tutto! Non abbiamo bisogno di "ragioni" per venerarlo; seguire le sue orme è il modo in cui dimostriamo la nostra fede sconfinata! Intraprendete il pellegrinaggio, studiate il suo spirito, radunate fratelli che la pensano come voi per la nostra causa e, nel nome di Lord Silverfist, la vittoria sarà sempre dalla nostra parte giusta!
+
 ###### Tags
-#silverfist #pilgrimage
+#silverfist #pilgrimage #lorin 

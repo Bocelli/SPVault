@@ -46,4 +46,4 @@ E tra il gruppo, una ragazza dice che c'erano 6 di loro, ma Remi se ne è andato
 
 
 ###### Tags
-#ghostlycandle #ghosts #illuminumcathedral
+#ghosts #illuminumcathedral

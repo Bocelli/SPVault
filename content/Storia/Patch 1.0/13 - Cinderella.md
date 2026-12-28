@@ -12,7 +12,7 @@
 Scopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.
 
 ###### Tags
-#ashley #silverium #cinderella #cinderellacase #mindpalace #crematorium
+#ashley #silverium #cinderellacase #mindpalace #crematorium
 
 *Data di creazione:*
 2026-12-20 00:48

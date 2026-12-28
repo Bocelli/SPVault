@@ -16,4 +16,4 @@ Sono davvero degna di indossarlo, io che sono semplicemente sopravvissuta a quei
 ![](https://www.youtube.com/watch?v=wI83Kexa6UU)
 
 ###### Tags
-#ashley #cinderella 
+#ashley
