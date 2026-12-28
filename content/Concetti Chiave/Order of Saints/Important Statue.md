@@ -21,4 +21,4 @@ Membri della Saint Society vengono ancora a pregarlo
 Alla fine riporta sempre tutto ad una preghiera che sembra rivolta verso il sole, e si parla del dono del sole..? 
 Uova e Serpenti dovrebbero rappresentare la "speranza di una nuova vita"
 ###### Tags
-#devil #snakes #religione #sun #theorderslight 
+#devil #snakes #religione #sun #orderofsaints

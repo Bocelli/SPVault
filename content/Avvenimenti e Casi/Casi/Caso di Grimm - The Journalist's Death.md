@@ -41,4 +41,4 @@ La donna stava lavorando CON Grimm, e sono stati scoperti dal membro della gang
 Tutto questo è stato elaborato da Grimm e dalla Nobile per fingere la morte di Grimm stesso. Qualcuno lo stava inseguendo, probabilmente per via delle scoperte fatte per il [[Cinderella Case]] ed ha dovuto fingersi morto, utilizzando il cadavere che scopriremo essere di [[Evan King]]
 
 ###### Tags
-#grimm #cinderella #detective #indagini
+#grimm #cinderellacase #detective #indagini

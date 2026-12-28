@@ -2,7 +2,7 @@
 
 ![[Spinotrodes-1797816827319.webp]]
 
-Gli Spinotrodes costeggiano le nostre strade. Trasportano Voltacell e sono collegati a vari cavi per supportare l'intera rete elettrica della città.
+Gli Spinotrodes costeggiano le nostre strade. "Trasportano" Voltacell e sono collegati a vari cavi per supportare l'intera rete elettrica della città.
 
 ![[Spinotrodes-1797816892806.webp]]
 
@@ -15,7 +15,7 @@ Gli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di [[Si
 ![[Spinotrodes-1797817158141.webp]]
 
 Sono un enorme complesso di reattori interconnessi costruito dall'[[UMI]]. 
-È pieno di innumerevoli Voltacell, che sono Silverillia simili a meduse...
+È pieno di innumerevoli [[Voltacell]], che sono Silverillia simili a meduse...
 
 ![[Spinotrodes-1798350972235.webp]]
 

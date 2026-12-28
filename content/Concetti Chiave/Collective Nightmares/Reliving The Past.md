@@ -116,5 +116,5 @@ Raggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una sp
 
 Eliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello [[STATS]] e dei due corvi Hugin e Munin
 ###### Tags
-#queen #purists #marchio #fullmoon  #theorderslight #ancientorder #poemsofyore #edgarallanpoe #sunset #silvernia #silverium #oblivion  #sun #orderofsaints 
+#queen #purists #marchio #fullmoon #orderofsaints #poemsofyore #edgarallanpoe #sun #silvernia #silverium #oblivion
 

@@ -19,5 +19,5 @@ Non solo.. sembra ci sia un'ottava [[Secret Saint]]
 
 
 ###### Tags
-#saintsociety #orderofsaints #holysisters #theorderslight #king  #secretsaint
+#orderofsaints #holysisters #king #secretsaint
 

@@ -5,4 +5,4 @@ Da questo dialogo capiamo che [[Order of Saints]] probabilmente ha più di 500 a
 Uno studioso anziano si riferisce a loro come Saint Society
 
 ###### Tags
-#saintsociety
+#orderofsaints
