@@ -26,6 +26,8 @@ Incoronata di misericordia e con in mano uno scettro di giustizia, il regno dell
 Sebbene le costellazioni si spostino, i ruscelli serpeggiano e le nuvole si disperdano, la sua purezza e la sua leadership saranno per sempre cantate in lode.
 E cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.
 
+Riferimento ad una regina di [[House Luna]]? Patto Cremisi, forse [[Queen Rosemary]]? 
+
 
 ![[Reliving The Past-1797806326391.webp|305]]![[Reliving The Past-1797806326392.webp|305]]
 

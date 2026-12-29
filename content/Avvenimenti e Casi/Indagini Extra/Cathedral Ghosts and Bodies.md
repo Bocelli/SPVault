@@ -5,7 +5,7 @@ Sembra che all'interno della [[Illuminum Cathedral]] ci siano.. fantasmi?
 
 ![[Cathedral Ghosts and Bodies-1798289584870.webp|285]]![[Cathedral Ghosts and Bodies-1798289598705.webp|287]]
 
-La gente non gli crede, quindi ci lascia questa candela come prova che a mezzanotte ha effettivamente visto una "ragazza fantasma", che ha usato la candela per allontanarlo.
+La gente non gli crede, quindi ci lascia questa [[Ghostly Candle|candela]] come prova che a mezzanotte ha effettivamente visto una "ragazza fantasma", che ha usato la candela per allontanarlo.
 
 ![[Cathedral Ghosts and Bodies-1798289616012.webp]]
 

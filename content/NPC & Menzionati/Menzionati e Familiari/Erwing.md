@@ -1,4 +1,4 @@
-Studioso della Royal Academy, padre di Firtho.
+Studioso della [[Royal Academy]], padre di Firtho.
 
 ###### tags
 
