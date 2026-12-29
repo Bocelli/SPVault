@@ -7,7 +7,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 <details class="sp-tag-cloud-box">
   <summary><span class="sp-media-folder-name">Indice rapido per Tag</span><span class="sp-media-count">146 tag</span></summary>
   <div class="sp-tag-cloud">
-  <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">6</span></a>
+  <a href="#alf" class="sp-tag-cloud-pill" data-no-popover="true">#alf<span class="sp-tag-count">7</span></a>
   <a href="#arena" class="sp-tag-cloud-pill" data-no-popover="true">#arena<span class="sp-tag-count">1</span></a>
   <a href="#argos" class="sp-tag-cloud-pill" data-no-popover="true">#argos<span class="sp-tag-count">4</span></a>
   <a href="#art" class="sp-tag-cloud-pill" data-no-popover="true">#art<span class="sp-tag-count">1</span></a>
@@ -31,21 +31,21 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
   <a href="#crematorium" class="sp-tag-cloud-pill" data-no-popover="true">#crematorium<span class="sp-tag-count">6</span></a>
   <a href="#crown" class="sp-tag-cloud-pill" data-no-popover="true">#crown<span class="sp-tag-count">1</span></a>
   <a href="#cynthia" class="sp-tag-cloud-pill" data-no-popover="true">#cynthia<span class="sp-tag-count">9</span></a>
-  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">34</span></a>
+  <a href="#detective" class="sp-tag-cloud-pill" data-no-popover="true">#detective<span class="sp-tag-count">35</span></a>
   <a href="#devil" class="sp-tag-cloud-pill" data-no-popover="true">#devil<span class="sp-tag-count">1</span></a>
   <a href="#doppelganger" class="sp-tag-cloud-pill" data-no-popover="true">#doppelganger<span class="sp-tag-count">1</span></a>
   <a href="#edgarallanpoe" class="sp-tag-cloud-pill" data-no-popover="true">#edgarallanpoe<span class="sp-tag-count">2</span></a>
-  <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">1</span></a>
+  <a href="#erwing" class="sp-tag-cloud-pill" data-no-popover="true">#erwing<span class="sp-tag-count">3</span></a>
   <a href="#eternalsummer" class="sp-tag-cloud-pill" data-no-popover="true">#eternalsummer<span class="sp-tag-count">1</span></a>
   <a href="#evermore" class="sp-tag-cloud-pill" data-no-popover="true">#evermore<span class="sp-tag-count">4</span></a>
   <a href="#fableborne" class="sp-tag-cloud-pill" data-no-popover="true">#fableborne<span class="sp-tag-count">1</span></a>
   <a href="#fables" class="sp-tag-cloud-pill" data-no-popover="true">#fables<span class="sp-tag-count">4</span></a>
   <a href="#fate" class="sp-tag-cloud-pill" data-no-popover="true">#fate<span class="sp-tag-count">2</span></a>
   <a href="#feys" class="sp-tag-cloud-pill" data-no-popover="true">#feys<span class="sp-tag-count">3</span></a>
-  <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">13</span></a>
+  <a href="#firtho" class="sp-tag-cloud-pill" data-no-popover="true">#firtho<span class="sp-tag-count">16</span></a>
   <a href="#fullmoon" class="sp-tag-cloud-pill" data-no-popover="true">#fullmoon<span class="sp-tag-count">1</span></a>
   <a href="#gameguides" class="sp-tag-cloud-pill" data-no-popover="true">#gameguides<span class="sp-tag-count">2</span></a>
-  <a href="#ghosts" class="sp-tag-cloud-pill" data-no-popover="true">#ghosts<span class="sp-tag-count">2</span></a>
+  <a href="#ghosts" class="sp-tag-cloud-pill" data-no-popover="true">#ghosts<span class="sp-tag-count">3</span></a>
   <a href="#gourmetmarket" class="sp-tag-cloud-pill" data-no-popover="true">#gourmetmarket<span class="sp-tag-count">1</span></a>
   <a href="#gratia" class="sp-tag-cloud-pill" data-no-popover="true">#gratia<span class="sp-tag-count">8</span></a>
   <a href="#gravelkin" class="sp-tag-cloud-pill" data-no-popover="true">#gravelkin<span class="sp-tag-count">7</span></a>
@@ -57,15 +57,15 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
   <a href="#highpeers" class="sp-tag-cloud-pill" data-no-popover="true">#highpeers<span class="sp-tag-count">4</span></a>
   <a href="#hilbertshotel" class="sp-tag-cloud-pill" data-no-popover="true">#hilbertshotel<span class="sp-tag-count">1</span></a>
   <a href="#holysisters" class="sp-tag-cloud-pill" data-no-popover="true">#holysisters<span class="sp-tag-count">1</span></a>
-  <a href="#houseflora" class="sp-tag-cloud-pill" data-no-popover="true">#houseflora<span class="sp-tag-count">4</span></a>
+  <a href="#houseflora" class="sp-tag-cloud-pill" data-no-popover="true">#houseflora<span class="sp-tag-count">6</span></a>
   <a href="#houseluna" class="sp-tag-cloud-pill" data-no-popover="true">#houseluna<span class="sp-tag-count">3</span></a>
   <a href="#hugin" class="sp-tag-cloud-pill" data-no-popover="true">#hugin<span class="sp-tag-count">2</span></a>
   <a href="#humantrafficking" class="sp-tag-cloud-pill" data-no-popover="true">#humantrafficking<span class="sp-tag-count">1</span></a>
   <a href="#huntersguild" class="sp-tag-cloud-pill" data-no-popover="true">#huntersguild<span class="sp-tag-count">2</span></a>
   <a href="#hypnosgarden" class="sp-tag-cloud-pill" data-no-popover="true">#hypnosgarden<span class="sp-tag-count">1</span></a>
-  <a href="#illuminumcathedral" class="sp-tag-cloud-pill" data-no-popover="true">#illuminumcathedral<span class="sp-tag-count">1</span></a>
+  <a href="#illuminumcathedral" class="sp-tag-cloud-pill" data-no-popover="true">#illuminumcathedral<span class="sp-tag-count">2</span></a>
   <a href="#illusioni" class="sp-tag-cloud-pill" data-no-popover="true">#illusioni<span class="sp-tag-count">1</span></a>
-  <a href="#indagini" class="sp-tag-cloud-pill" data-no-popover="true">#indagini<span class="sp-tag-count">2</span></a>
+  <a href="#indagini" class="sp-tag-cloud-pill" data-no-popover="true">#indagini<span class="sp-tag-count">6</span></a>
   <a href="#ivorytower" class="sp-tag-cloud-pill" data-no-popover="true">#ivorytower<span class="sp-tag-count">2</span></a>
   <a href="#king" class="sp-tag-cloud-pill" data-no-popover="true">#king<span class="sp-tag-count">1</span></a>
   <a href="#littleredridinghood" class="sp-tag-cloud-pill" data-no-popover="true">#littleredridinghood<span class="sp-tag-count">1</span></a>
@@ -107,10 +107,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
   <a href="#redrose" class="sp-tag-cloud-pill" data-no-popover="true">#redrose<span class="sp-tag-count">14</span></a>
   <a href="#religione" class="sp-tag-cloud-pill" data-no-popover="true">#religione<span class="sp-tag-count">3</span></a>
   <a href="#rex" class="sp-tag-cloud-pill" data-no-popover="true">#rex<span class="sp-tag-count">8</span></a>
-  <a href="#riverconstabulary" class="sp-tag-cloud-pill" data-no-popover="true">#riverconstabulary<span class="sp-tag-count">11</span></a>
-  <a href="#royalacademy" class="sp-tag-cloud-pill" data-no-popover="true">#royalacademy<span class="sp-tag-count">2</span></a>
+  <a href="#riverconstabulary" class="sp-tag-cloud-pill" data-no-popover="true">#riverconstabulary<span class="sp-tag-count">12</span></a>
+  <a href="#royalacademy" class="sp-tag-cloud-pill" data-no-popover="true">#royalacademy<span class="sp-tag-count">5</span></a>
   <a href="#royalnavy" class="sp-tag-cloud-pill" data-no-popover="true">#royalnavy<span class="sp-tag-count">2</span></a>
-  <a href="#royaltyandaristocracy" class="sp-tag-cloud-pill" data-no-popover="true">#royaltyandaristocracy<span class="sp-tag-count">13</span></a>
+  <a href="#royaltyandaristocracy" class="sp-tag-cloud-pill" data-no-popover="true">#royaltyandaristocracy<span class="sp-tag-count">14</span></a>
   <a href="#sacredmother" class="sp-tag-cloud-pill" data-no-popover="true">#sacredmother<span class="sp-tag-count">1</span></a>
   <a href="#secretsaint" class="sp-tag-cloud-pill" data-no-popover="true">#secretsaint<span class="sp-tag-count">1</span></a>
   <a href="#securitybreach" class="sp-tag-cloud-pill" data-no-popover="true">#securitybreach<span class="sp-tag-count">2</span></a>
@@ -147,17 +147,18 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
   <a href="#trailer" class="sp-tag-cloud-pill" data-no-popover="true">#trailer<span class="sp-tag-count">13</span></a>
   <a href="#umi" class="sp-tag-cloud-pill" data-no-popover="true">#umi<span class="sp-tag-count">27</span></a>
   <a href="#unrulytrio" class="sp-tag-cloud-pill" data-no-popover="true">#unrulytrio<span class="sp-tag-count">1</span></a>
-  <a href="#vampiri" class="sp-tag-cloud-pill" data-no-popover="true">#vampiri<span class="sp-tag-count">1</span></a>
+  <a href="#vampiri" class="sp-tag-cloud-pill" data-no-popover="true">#vampiri<span class="sp-tag-count">5</span></a>
   <a href="#verdantvale" class="sp-tag-cloud-pill" data-no-popover="true">#verdantvale<span class="sp-tag-count">1</span></a>
   <a href="#victorian" class="sp-tag-cloud-pill" data-no-popover="true">#victorian<span class="sp-tag-count">1</span></a>
   <a href="#voltacell" class="sp-tag-cloud-pill" data-no-popover="true">#voltacell<span class="sp-tag-count">2</span></a>
   <a href="#voltoroid" class="sp-tag-cloud-pill" data-no-popover="true">#voltoroid<span class="sp-tag-count">2</span></a>
-  <a href="#werewolf" class="sp-tag-cloud-pill" data-no-popover="true">#werewolf<span class="sp-tag-count">2</span></a>
+  <a href="#werewolf" class="sp-tag-cloud-pill" data-no-popover="true">#werewolf<span class="sp-tag-count">4</span></a>
   </div>
 </details>
 
 
 ### #alf
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
 - [[Motives/The Curiosity Mystery|The Curiosity Mystery]]
 - [[Personaggi/Alf/Alf Character Introduction|Alf Character Introduction]]
 - [[Personaggi/Alf/Alf Drip Marketing|Alf Drip Marketing]]
@@ -303,6 +304,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 
 ### #detective
 - [[Avvenimenti e Casi/Casi/Caso di Grimm - The Journalist's Death|Caso di Grimm - The Journalist's Death]]
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
 - [[Avvenimenti e Casi/Casi/The Sleeping Beauty Mystery|The Sleeping Beauty Mystery]]
 - [[Concetti Chiave/Mind Palace/Cognito Sea|Cognito Sea]]
 - [[Concetti Chiave/Mind Palace/Mind Palace|Mind Palace]]
@@ -348,6 +350,8 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Post Ufficiali/Trailers/Lore/Secret Trailer|Secret Trailer]]
 
 ### #erwing
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
+- [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Academy|Royal Academy]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 
 ### #eternalsummer
@@ -378,11 +382,14 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Personaggi/Feys/Feys Drip Marketing|Feys Drip Marketing]]
 
 ### #firtho
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
+- [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Academy|Royal Academy]]
 - [[Mappe/Silvernia/High Peers/Dayfair Way/South Church Quarter/The Corner Clinic|The Corner Clinic]]
 - [[Motives/The Heart Rate Mystery|The Heart Rate Mystery]]
 - [[NPC & Menzionati/Comparse/Emily|Emily]]
 - [[NPC & Menzionati/Menzionati e Familiari/Erwing|Erwing]]
 - [[NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective|Sorella o Fratello del Detective]]
+- [[Oggetti e Documenti/Quest Item/Vampire Mask|Vampire Mask]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 - [[Personaggi/Firtho/Firtho Drip Marketing|Firtho Drip Marketing]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
@@ -402,6 +409,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 ### #ghosts
 - [[Avvenimenti e Casi/Indagini Extra/Cathedral Ghosts and Bodies|Cathedral Ghosts and Bodies]]
 - [[Avvenimenti e Casi/Indagini Extra/Ghosts and Nightmares|Ghosts and Nightmares]]
+- [[Oggetti e Documenti/Quest Item/Ghostly Candle|Ghostly Candle]]
 
 ### #gourmetmarket
 - [[Mappe/Silvernia/High Peers/Morgue Street/Felix/Gourmet Market|Gourmet Market]]
@@ -466,8 +474,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Concetti Chiave/Order of Saints/7 Apostles|7 Apostles]]
 
 ### #houseflora
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Flora|House Flora]]
 - [[Motives/The Bloodbath Mystery|The Bloodbath Mystery]]
+- [[Oggetti e Documenti/Quest Item/Rain's Remnant|Rain's Remnant]]
 - [[Personaggi/Red Rose/Red Rose Acquaintance Intel|Red Rose Acquaintance Intel]]
 - [[Storia/Patch 1.0/09 - Red Rose|09 - Red Rose]]
 
@@ -492,6 +502,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 
 ### #illuminumcathedral
 - [[Avvenimenti e Casi/Indagini Extra/Cathedral Ghosts and Bodies|Cathedral Ghosts and Bodies]]
+- [[Oggetti e Documenti/Quest Item/Ghostly Candle|Ghostly Candle]]
 
 ### #illusioni
 - [[Avvenimenti e Casi/Indagini Extra/Bambini Scomparsi|Bambini Scomparsi]]
@@ -499,6 +510,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 ### #indagini
 - [[Avvenimenti e Casi/Casi/Caso di Grimm - The Journalist's Death|Caso di Grimm - The Journalist's Death]]
 - [[Avvenimenti e Casi/Casi/Lorin's Trouble Case|Lorin's Trouble Case]]
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
+- [[Oggetti e Documenti/Quest Item/Ghostly Candle|Ghostly Candle]]
+- [[Oggetti e Documenti/Quest Item/Rain's Remnant|Rain's Remnant]]
+- [[Oggetti e Documenti/Quest Item/Vampire Mask|Vampire Mask]]
 
 ### #ivorytower
 - [[Motives/The Ivory Tower Mystery|The Ivory Tower Mystery]]
@@ -756,6 +771,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 
 ### #riverconstabulary
 - [[Avvenimenti e Casi/Casi/Lorin's Trouble Case|Lorin's Trouble Case]]
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
 - [[Fazioni/RIVER CONSTABULARY/ATOTS River Constabulary|ATOTS River Constabulary]]
 - [[Fazioni/RIVER CONSTABULARY/Logo|Logo]]
 - [[Fazioni/RIVER CONSTABULARY/River Constabulary|River Constabulary]]
@@ -768,7 +784,10 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Storia/Patch 1.0/14 - I Puristi|14 - I Puristi]]
 
 ### #royalacademy
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
+- [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Academy|Royal Academy]]
 - [[NPC & Menzionati/Menzionati e Familiari/Erwing|Erwing]]
+- [[Oggetti e Documenti/Quest Item/Vampire Mask|Vampire Mask]]
 - [[Personaggi/Firtho/Firtho Character Introduction|Firtho Character Introduction]]
 
 ### #royalnavy
@@ -779,6 +798,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Concetti Chiave/Silverium/Reactor|Reactor]]
 - [[Fazioni/RIVER CONSTABULARY/River Constabulary|River Constabulary]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/House Luna|House Luna]]
+- [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Academy|Royal Academy]]
 - [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Navy|Royal Navy]]
 - [[Fazioni/UMI/Evermore|Evermore]]
 - [[NPC & Menzionati/Royals/Queen Auguria|Queen Auguria]]
@@ -1015,7 +1035,11 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Personaggi/Cordelia/Cordelia Acquaintance Intel|Cordelia Acquaintance Intel]]
 
 ### #vampiri
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
+- [[Fazioni/ROYALTY AND ARISTOCRACY/Royal Academy|Royal Academy]]
 - [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
+- [[Oggetti e Documenti/Quest Item/Rain's Remnant|Rain's Remnant]]
+- [[Oggetti e Documenti/Quest Item/Vampire Mask|Vampire Mask]]
 
 ### #verdantvale
 - [[Mappe/Silvernia/Verdant Vale/Verdant Vale|Verdant Vale]]
@@ -1032,5 +1056,7 @@ Elenco dinamico di tutti i contenuti del vault organizzati per tag (146 tag tota
 - [[Concetti Chiave/Spinotrodes/Voltacell|Voltacell]]
 
 ### #werewolf
+- [[Avvenimenti e Casi/Casi/The Resurrection Mystery|The Resurrection Mystery]]
 - [[NPC & Menzionati/Royals/Queen Rosemary|Queen Rosemary]]
+- [[Oggetti e Documenti/Quest Item/Rain's Remnant|Rain's Remnant]]
 - [[Storia/Patch 1.0/04 - Il caso di Ashley e Grimm|04 - Il caso di Ashley e Grimm]]
