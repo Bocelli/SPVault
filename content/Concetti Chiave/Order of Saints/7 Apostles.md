@@ -17,6 +17,18 @@ Tra le 7 Sante, quella dell'umiltà sembra più rara? qua fa riferimento alle Fi
 
 Non solo.. sembra ci sia un'ottava [[Secret Saint]] 
 
+---
+
+### Immagini
+
+Illustrazioni dei murales delle 7 Sante realizzate da **Kuri Huang** ([Post su X](https://x.com/kuri_huang/status/2137902182397874207) · [Profilo X](https://x.com/kuri_huang)).
+
+![[7 Apostles-KuriHuang-00.webp|600]]
+
+![[7 Apostles-KuriHuang-01.webp|295]]![[7 Apostles-KuriHuang-02.webp|295]]
+![[7 Apostles-KuriHuang-03.webp|295]]![[7 Apostles-KuriHuang-04.webp|295]]
+![[7 Apostles-KuriHuang-05.webp|295]]![[7 Apostles-KuriHuang-06.webp|295]]
+![[7 Apostles-KuriHuang-07.webp|295]]
 
 ###### Tags
 #orderofsaints #holysisters #king #secretsaint
